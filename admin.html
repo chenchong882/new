@@ -60,7 +60,12 @@
       border: 1px solid rgba(250,204,21,.35); border-radius: 12px;
       background: rgba(30,27,10,.55); padding: 16px 18px; margin-bottom: 26px;
     }
-    .mkey h2 { margin: 0 0 6px; }
+    .mkey > summary { min-height: 44px; padding: 8px 0; color: #facc15; cursor: pointer; }
+    .mkey > summary h2 { display: inline; margin: 0; color: inherit; }
+    .panel-toggle-hint { margin-left: 12px; color: #cbd5e1; font-size: 13px; font-weight: normal; white-space: nowrap; }
+    .panel-toggle-hint::after { content: "點擊展開"; }
+    .mkey[open] > summary { margin-bottom: 14px; }
+    .mkey[open] > summary .panel-toggle-hint::after { content: "點擊收合"; }
     .mkey-lead { margin: 0 0 14px; color: #cbd5e1; font-size: 13px; line-height: 1.6; }
     .mkey-controls label { font-size: 14px; font-weight: 700; color: #e2e8f0; }
     .mkey-controls select {
@@ -84,7 +89,7 @@
 
     /* 跨學生文法教材搜尋 */
     .grammar-panel { border-color: rgba(196,181,253,.4); background: rgba(36,27,57,.7); }
-    .grammar-panel h2 { color: #ddd6fe; }
+    .grammar-panel > summary { color: #ddd6fe; }
     .grammar-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
     .grammar-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; font-size: 14px; font-weight: 700; }
     .grammar-field.search { flex: 1 1 280px; }
@@ -121,13 +126,7 @@
 
     /* 老師教材匯出 */
     .export-panel { border-color: rgba(34,211,238,.35); background: rgba(8,35,48,.65); }
-    .export-panel summary { min-height: 44px; padding: 8px 0; color: #67e8f9; cursor: pointer; }
-    .export-panel summary h2 { display: inline; margin: 0; color: inherit; }
-    .export-panel summary .export-toggle-hint { margin-left: 12px; color: #cbd5e1; font-size: 13px; }
-    .export-panel .export-collapse-hint { display: none; }
-    .export-panel[open] > summary { margin-bottom: 14px; }
-    .export-panel[open] .export-expand-hint { display: none; }
-    .export-panel[open] .export-collapse-hint { display: inline; }
+    .export-panel > summary { color: #67e8f9; }
     .export-controls, .export-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .export-panel button, .export-panel select {
       min-height: 44px; max-width: 100%; padding: 9px 12px; border-radius: 8px;
@@ -170,8 +169,10 @@
     <h1>👩‍🏫 學生總覽</h1>
     <p class="lead">這頁只給老師自己用：每個學生練哪幾課、一鍵複製他專屬的遊戲連結。學生只會拿到自己那條連結，看不到別人。</p>
 
-    <section class="mkey grammar-panel" aria-labelledby="grammar-heading">
-      <h2 id="grammar-heading">依文法找教材</h2>
+    <details class="mkey grammar-panel" aria-labelledby="grammar-heading">
+      <summary>
+        <h2 id="grammar-heading">依文法找教材<span class="panel-toggle-hint" aria-hidden="true"></span></h2>
+      </summary>
       <p class="mkey-lead" id="grammar-help">搜尋所有學生的新舊教材，例如「過去式」、「間接問句」或「present perfect」。找到後可直接開啟給學生練習。</p>
       <form id="grammar-form" class="grammar-controls" role="search">
         <label class="grammar-field search" for="grammar-query">文法、學生或課程代號
@@ -187,10 +188,12 @@
       <button id="grammar-retry" type="button" hidden>重新載入</button>
       <ul id="grammar-results" class="grammar-results" aria-label="教材搜尋結果"></ul>
       <button id="grammar-more" class="grammar-more" type="button" hidden>顯示更多教材</button>
-    </section>
+    </details>
 
-    <section class="mkey">
-      <h2>🔑 臨時展示（萬用鑰匙）</h2>
+    <details class="mkey" aria-labelledby="mkey-heading">
+      <summary>
+        <h2 id="mkey-heading">🔑 臨時展示（萬用鑰匙）<span class="panel-toggle-hint" aria-hidden="true"></span></h2>
+      </summary>
       <p class="mkey-lead">臨時叫出任何學生做過的任何一課給人看——<b>不會動到學生的固定連結，也不改任何檔案</b>。選來源學生 → 點要看的課（★ 是本次段考）→ 複製或開啟連結。</p>
       <div class="mkey-controls">
         <label>來源學生
@@ -203,12 +206,11 @@
         <button type="button" id="mk-copy">複製</button>
         <button type="button" class="open" id="mk-open">開啟</button>
       </div>
-    </section>
+    </details>
 
     <details class="mkey export-panel" aria-labelledby="export-heading">
       <summary>
-        <h2 id="export-heading">教材匯出</h2>
-        <span class="export-toggle-hint" aria-hidden="true"><span class="export-expand-hint">點擊展開</span><span class="export-collapse-hint">點擊收合</span></span>
+        <h2 id="export-heading">教材匯出<span class="panel-toggle-hint" aria-hidden="true"></span></h2>
       </summary>
       <p class="mkey-lead">選學生與課次，拿取網站已收錄的單字、片語、例句與文法，方便備課或交給 AI 製作教材。保留原有分類，不含測驗題與答案。</p>
       <div class="export-controls">
