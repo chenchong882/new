@@ -2,6 +2,7 @@
   "units": {
     "h1-3-u1": {
       "title": "U1",
+      "grammar_tags": ["can't help but＋原形動詞"],
       "vocab": [
         {"id":"h1-3-u1-v001","word":"endless","part_of_speech":"形","chinese":"無盡的；無休止的","sentence":"The annual meeting seemed endless, and everyone was tired.","sentence_chinese":"年度會議似乎沒完沒了，每個人都累了。"},
         {"id":"h1-3-u1-v002","word":"dull","part_of_speech":"形","chinese":"乏味的；無聊的","sentence":"The major general's speech was so dull that many soldiers felt sleepy.","sentence_chinese":"少將的演講非常無聊，許多士兵都昏昏欲睡。"},

@@ -2,6 +2,7 @@
   "units": {
     "h1-3-u6": {
       "title": "U6",
+      "grammar_tags": [],
       "vocab": [
         {"id":"h1-3-u6-v001","word":"tourist","part_of_speech":"名","chinese":"遊客；觀光客","sentence":"Every summer, many tourists visit the island for its beautiful beaches.","sentence_chinese":"每年夏天，許多遊客因為美麗的海灘而造訪這座島。"},
         {"id":"h1-3-u6-v002","word":"register","part_of_speech":"動","chinese":"登記；註冊","sentence":"Students who are interested in this course need to register for it by the end of September.","sentence_chinese":"對這門課有興趣的學生必須在九月底前完成註冊。"},

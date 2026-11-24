@@ -2,6 +2,7 @@
   "units": {
     "m3-1-u1": {
       "title": "U1",
+      "grammar_tags": ["現在完成式", "for 與 since", "been to 與 gone to"],
       "vocab": [
         {"option_group": "meaning-m3-1-u1-v001", "id":"m3-1-u1-v001","word":"subject","part_of_speech":"名","chinese":"學科","sentence":"History has always been my favorite subject.","sentence_chinese":"歷史一直是我最喜歡的學科。"},
         {"id":"m3-1-u1-v002","word":"history","part_of_speech":"名","chinese":"歷史","sentence":"We have studied history for two weeks.","sentence_chinese":"我們已經讀歷史兩週了。"},

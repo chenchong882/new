@@ -2,6 +2,7 @@
   "units": {
     "m1-1-u1": {
       "title": "U1",
+      "grammar_tags": ["名詞所有格", "be 動詞", "否定疑問句", "Who 問句"],
       "vocab": [
         {
           "id": "m1-1-u1-v001",

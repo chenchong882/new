@@ -2,6 +2,7 @@
   "units": {
     "m2-3-u6": {
       "title": "U6",
+      "grammar_tags": ["未來式", "There be 存在句", "現在進行式表未來", "反身代名詞"],
       "vocab": [
         {
           "word": "simple",

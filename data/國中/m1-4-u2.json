@@ -2,6 +2,7 @@
     "units": {
         "m1-4-u2": {
             "title": "U2",
+            "grammar_tags": ["頻率副詞", "How often 頻率問句"],
             "vocab": [
                 {
                     "id": "m1-4-u2-v001",

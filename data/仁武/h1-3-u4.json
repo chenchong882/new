@@ -2,6 +2,7 @@
   "units": {
     "h1-3-u4": {
       "title": "U4",
+      "grammar_tags": [],
       "vocab": [
         {"id":"h1-3-u4-v001","word":"custom","part_of_speech":"名","chinese":"習慣；傳統","sentence":"Giving red envelopes is an important custom during the Lunar New Year.","sentence_chinese":"農曆新年期間送紅包是一項重要傳統。"},
         {"id":"h1-3-u4-v002","word":"exchange","part_of_speech":"動；名","chinese":"交換","sentence":"At the Christmas party, students happily exchanged gifts and had a good time.","sentence_chinese":"在聖誕派對上，學生們開心地交換禮物，度過了愉快的時光。"},

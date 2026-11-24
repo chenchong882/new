@@ -2,6 +2,7 @@
   "units": {
     "gd-u4": {
       "title": "U4",
+      "grammar_tags": ["What 問句", "可數與不可數名詞", "不定冠詞", "數量詞與單位量詞"],
       "vocab": [
         { "id": "gd-u4-v001", "word": "hot dog", "part_of_speech": "名", "chinese": "熱狗", "sentence": "I want a hot dog for lunch.", "sentence_chinese": "我午餐想要一個熱狗。" },
         { "id": "gd-u4-v002", "word": "egg", "part_of_speech": "名", "chinese": "雞蛋", "sentence": "I want two eggs, please.", "sentence_chinese": "請給我兩個雞蛋。" },

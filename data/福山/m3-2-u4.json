@@ -2,6 +2,7 @@
   "units": {
     "m3-2-u4": {
       "title": "U4",
+      "grammar_tags": ["間接問句", "名詞子句", "疑問詞＋不定詞", "whether 與 if"],
       "vocab": [
         {
           "id": "m3-2-u4-v001",

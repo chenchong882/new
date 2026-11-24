@@ -2,6 +2,7 @@
   "units": {
     "h2-1-u1": {
       "title": "U1",
+      "grammar_tags": ["關係副詞", "虛主詞 it", "It is…of／for 人 to V"],
       "vocab": [
         {
           "word": "expression",

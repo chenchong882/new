@@ -2,6 +2,7 @@
   "units": {
     "m1-1-u2": {
       "title": "U2",
+      "grammar_tags": ["可數名詞單複數", "指示詞", "be 動詞", "What 問句", "人稱代名詞所有格", "名詞所有格"],
       "vocab": [
         {"id":"m1-1-u2-v001","word":"monkey","part_of_speech":"名","chinese":"猴子","sentence":"What are these? They are monkeys.","sentence_chinese":"這些是什麼？牠們是猴子。"},
         {"id":"m1-1-u2-v002","word":"fox","part_of_speech":"名","chinese":"狐狸","sentence":"That is a fox.","sentence_chinese":"那是一隻狐狸。"},

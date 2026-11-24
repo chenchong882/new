@@ -2,6 +2,7 @@
     "units": {
         "h1-4-u3": {
             "title": "U3",
+            "grammar_tags": ["使役動詞", "if 條件句"],
             "vocab": [
                 {
                     "id": "h1-4-u3-v001",

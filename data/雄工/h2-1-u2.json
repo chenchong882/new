@@ -2,6 +2,7 @@
   "units": {
     "h2-1-u2": {
       "title": "U2",
+      "grammar_tags": ["because 與 because of", "非限定關係子句"],
       "vocab": [
         {
           "word": "grocery",

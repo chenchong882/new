@@ -2,6 +2,7 @@
   "units": {
     "m1-2-u4": {
       "title": "U4",
+      "grammar_tags": ["情態助動詞 can", "否定疑問句", "疑問詞問句"],
       "vocab": [
         {
           "option_group": "meaning-m1-2-u4-v001",

@@ -2,6 +2,7 @@
   "units": {
     "h1-3-u3": {
       "title": "U3",
+      "grammar_tags": ["連綴動詞"],
       "vocab": [
         {"id":"h1-3-u3-v001","word":"understandable","part_of_speech":"形","chinese":"可理解的；能懂的","sentence":"The teacher explains scientific laws with simple words to make them more understandable.","sentence_chinese":"老師用簡單的文字解釋科學定律，使它們更容易理解。"},
         {"id":"h1-3-u3-v002","word":"term","part_of_speech":"名","chinese":"用語；措辭","sentence":"The user's manual of this new oven is hard to understand due to all the technical terms in it.","sentence_chinese":"這台新烤箱的使用手冊因為有許多專業術語而難以理解。"},

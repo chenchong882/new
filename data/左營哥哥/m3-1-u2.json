@@ -2,6 +2,7 @@
   "units": {
     "m3-1-u2": {
       "title": "U2",
+      "grammar_tags": ["情緒動詞與分詞形容詞", "that 名詞子句"],
       "vocab": [
         {
           "id": "m3-1-u2-v001",

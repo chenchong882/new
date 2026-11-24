@@ -2,6 +2,7 @@
   "units": {
     "m1-1-u1": {
       "title": "U1",
+      "grammar_tags": ["不定冠詞", "人稱代名詞", "be 動詞", "形容詞的位置", "Who 問句"],
       "vocab": [
         { "id": "m1-1-u1-v001", "word": "family", "part_of_speech": "名", "chinese": "家人；家庭", "sentence": "My family is warm and happy.", "sentence_chinese": "我的家庭溫暖又快樂。" },
         { "id": "m1-1-u1-v002", "word": "husband", "part_of_speech": "名", "chinese": "丈夫", "sentence": "That man is her husband.", "sentence_chinese": "那位男士是她的丈夫。" },

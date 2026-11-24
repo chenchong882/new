@@ -2,6 +2,7 @@
   "units": {
     "m2-3-u5": {
       "title": "U5",
+      "grammar_tags": ["花費動詞", "How long 時間長度問句", "How much 價錢問句"],
       "vocab": [
         {
           "id": "m2-3-u5-v001",

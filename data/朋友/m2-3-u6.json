@@ -2,6 +2,7 @@
   "units": {
     "m2-3-u6": {
       "title": "U6",
+      "grammar_tags": ["Where 位置問句", "地方介系詞", "問路與指路", "祈使句", "交通方式"],
       "vocab": [
         {
           "word": "airplane (plane)",

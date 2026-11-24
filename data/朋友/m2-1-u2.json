@@ -2,6 +2,7 @@
   "units": {
     "m2-1-u2": {
       "title": "U2",
+      "grammar_tags": ["授與動詞", "Why 原因問句", "因果連接詞", "because 與 because of"],
       "vocab": [
         {
           "id": "m2-1-u2-v001",

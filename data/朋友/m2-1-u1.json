@@ -2,6 +2,7 @@
   "units": {
     "m2-1-u1": {
       "title": "U1",
+      "grammar_tags": ["天氣問答", "雨雪句型", "There be 存在句"],
       "vocab": [
         {
           "id": "m2-1-u1-v001",

@@ -2,6 +2,7 @@
   "units": {
     "h1-3-u5": {
       "title": "U5",
+      "grammar_tags": ["主詞動詞一致", "the following 的單複數"],
       "vocab": [
         {"id":"h1-3-u5-v001","word":"capacity","part_of_speech":"名","chinese":"職位；身分；容量","sentence":"The stadium has a seating capacity of ten thousand people.","sentence_chinese":"這座體育場可容納一萬名觀眾。"},
         {"id":"h1-3-u5-v002","word":"independently","part_of_speech":"副","chinese":"獨立地；自主地","sentence":"Roger teaches his children to think independently.","sentence_chinese":"Roger 教導孩子們獨立思考。"},

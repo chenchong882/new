@@ -78,6 +78,46 @@
     .mkey-chip .star { color: #fbbf24; margin-right: 3px; }
     .mkey-chip.sel .star { color: #92400e; }
     .mkey-empty { color: #94a3b8; font-size: 13px; }
+    button.mkey-chip { font-family: inherit; text-align: left; min-height: 44px; max-width: 100%; }
+    .mkey-chip .mkey-topics { display: block; margin-top: 5px; font-size: 12px; font-weight: 400; line-height: 1.5; overflow-wrap: anywhere; }
+    .mkey-chip:focus-visible { outline: 3px solid #67e8f9; outline-offset: 3px; }
+
+    /* 跨學生文法教材搜尋 */
+    .grammar-panel { border-color: rgba(196,181,253,.4); background: rgba(36,27,57,.7); }
+    .grammar-panel h2 { color: #ddd6fe; }
+    .grammar-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+    .grammar-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; font-size: 14px; font-weight: 700; }
+    .grammar-field.search { flex: 1 1 280px; }
+    .grammar-field.source { flex: 0 1 180px; }
+    .grammar-panel input, .grammar-panel select, .grammar-panel button, .grammar-open {
+      min-height: 44px; max-width: 100%; padding: 10px 12px; border: 1px solid #64748b; border-radius: 8px;
+      background: #0f172a; color: #f8fafc; font: inherit;
+    }
+    .grammar-panel input, .grammar-panel select { width: 100%; font-size: 16px; }
+    .grammar-panel input::placeholder { color: #94a3b8; }
+    .grammar-panel button { cursor: pointer; }
+    .grammar-panel button:disabled, .grammar-panel input:disabled, .grammar-panel select:disabled { opacity: .5; cursor: not-allowed; }
+    .grammar-panel :focus-visible { outline: 3px solid #facc15; outline-offset: 3px; }
+    .grammar-panel button:not(:disabled):hover, .grammar-open:hover { border-color: #c4b5fd; background: #252342; }
+    .grammar-panel button:not(:disabled):active, .grammar-open:active { background: #39305a; }
+    .grammar-status { margin: 14px 0 10px; color: #cbd5e1; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+    .grammar-status.error { color: #fca5a5; }
+    .grammar-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; margin: 0; list-style: none; }
+    .grammar-result { display: flex; flex-direction: column; min-width: 0; padding: 14px; border: 1px solid rgba(196,181,253,.22); border-radius: 10px; background: rgba(15,23,42,.8); }
+    .grammar-result h3 { margin: 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere; }
+    .grammar-code { margin: 4px 0 10px; color: #94a3b8; font-size: 13px; overflow-wrap: anywhere; }
+    .grammar-tags { display: flex; flex-wrap: wrap; align-content: start; gap: 6px; margin-bottom: 14px; }
+    .grammar-tag { padding: 4px 8px; border: 1px solid rgba(196,181,253,.3); border-radius: 6px; color: #ddd6fe; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+    .grammar-no-topics { color: #cbd5e1; font-size: 13px; }
+    .grammar-open { align-self: flex-start; margin-top: auto; color: #ddd6fe; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .grammar-more { display: block; margin: 14px auto 0; }
+    .grammar-panel [hidden] { display: none !important; }
+    @media (max-width: 640px) {
+      .grammar-results { grid-template-columns: minmax(0, 1fr); }
+      .grammar-field.search { flex-basis: 100%; }
+      .grammar-field.source { flex: 1 1 140px; }
+      .grammar-open { width: 100%; text-align: center; }
+    }
 
     /* 老師教材匯出 */
     .export-panel { border-color: rgba(34,211,238,.35); background: rgba(8,35,48,.65); }
@@ -129,6 +169,25 @@
   <main>
     <h1>👩‍🏫 學生總覽</h1>
     <p class="lead">這頁只給老師自己用：每個學生練哪幾課、一鍵複製他專屬的遊戲連結。學生只會拿到自己那條連結，看不到別人。</p>
+
+    <section class="mkey grammar-panel" aria-labelledby="grammar-heading">
+      <h2 id="grammar-heading">依文法找教材</h2>
+      <p class="mkey-lead" id="grammar-help">搜尋所有學生的新舊教材，例如「過去式」、「間接問句」或「present perfect」。找到後可直接開啟給學生練習。</p>
+      <form id="grammar-form" class="grammar-controls" role="search">
+        <label class="grammar-field search" for="grammar-query">文法、學生或課程代號
+          <input id="grammar-query" type="search" placeholder="輸入文法名稱或關鍵字" aria-describedby="grammar-help" autocomplete="off" disabled>
+        </label>
+        <label class="grammar-field source" for="grammar-source">來源學生
+          <select id="grammar-source" disabled><option value="">全部學生</option></select>
+        </label>
+        <button id="grammar-browse" type="button" disabled>瀏覽全部</button>
+        <button id="grammar-clear" type="button" disabled>清除篩選</button>
+      </form>
+      <p id="grammar-status" class="grammar-status" role="status" aria-live="polite">載入文法教材中…</p>
+      <button id="grammar-retry" type="button" hidden>重新載入</button>
+      <ul id="grammar-results" class="grammar-results" aria-label="教材搜尋結果"></ul>
+      <button id="grammar-more" class="grammar-more" type="button" hidden>顯示更多教材</button>
+    </section>
 
     <section class="mkey">
       <h2>🔑 臨時展示（萬用鑰匙）</h2>
@@ -242,6 +301,7 @@
       const copyBtn = document.getElementById('mk-copy');
       const openBtn = document.getElementById('mk-open');
       let currentSrc = null;
+      let chapterVersion = 0;
 
       students.forEach(s => {
         const opt = document.createElement('option');
@@ -257,6 +317,7 @@
       }
 
       async function loadChapters(id) {
+        const version = ++chapterVersion;
         currentSrc = id;
         linkrow.style.display = 'none';
         chipsEl.innerHTML = '<span class="mkey-empty">載入中…</span>';
@@ -265,25 +326,47 @@
           const m = await (await fetch(encodeURI(dir + '/lessons.json'), { cache: 'no-store' })).json();
           const all = m.all || m.units || [];
           const current = new Set(m.units || []);
-          const titles = await Promise.all(all.map(async code => {
+          const chapters = await Promise.all(all.map(async code => {
             try {
               const d = await (await fetch(encodeURI(dir + '/' + code + '.json'), { cache: 'no-store' })).json();
               const unit = (d.units || {})[code] || Object.values(d.units || {})[0] || {};
-              return unit.title || code;
-            } catch { return code; }
+              return { title: unit.title || code, tags: unit.grammar_tags };
+            } catch { return { title: code }; }
           }));
+          if (version !== chapterVersion) return;
           if (!all.length) { chipsEl.innerHTML = '<span class="mkey-empty">這個資料夾沒有課程檔</span>'; return; }
           chipsEl.innerHTML = '';
           all.forEach((code, i) => {
-            const chip = document.createElement('span');
+            const chip = document.createElement('button');
+            chip.type = 'button';
             chip.className = 'mkey-chip';
             chip.dataset.code = code;
-            chip.innerHTML = (current.has(code) ? '<span class="star">★</span>' : '') + titles[i];
-            chip.title = code;
-            chip.addEventListener('click', () => { chip.classList.toggle('sel'); refreshLink(); });
+            chip.setAttribute('aria-pressed', 'false');
+            const label = document.createElement('span');
+            label.textContent = chapters[i].title;
+            if (current.has(code)) {
+              const star = document.createElement('span');
+              star.className = 'star'; star.textContent = '★';
+              chip.appendChild(star);
+            }
+            chip.appendChild(label);
+            const tags = chapters[i].tags;
+            const topicText = Array.isArray(tags) ? (tags.length ? tags.join('、') : '無文法專項') : '待標註';
+            const topics = document.createElement('span');
+            topics.className = 'mkey-topics';
+            topics.textContent = Array.isArray(tags) && tags.length > 3 ? tags.slice(0, 3).join('、') + ` ＋${tags.length - 3}` : topicText;
+            chip.appendChild(topics);
+            chip.title = `${code}｜${topicText}`;
+            chip.setAttribute('aria-label', `${chapters[i].title}，${code}，${topicText}${current.has(code) ? '，本次段考' : ''}`);
+            chip.addEventListener('click', () => {
+              const selected = chip.classList.toggle('sel');
+              chip.setAttribute('aria-pressed', String(selected));
+              refreshLink();
+            });
             chipsEl.appendChild(chip);
           });
         } catch (err) {
+          if (version !== chapterVersion) return;
           chipsEl.innerHTML = '<span class="mkey-empty" style="color:#fca5a5">讀取失敗：' + err.message + '</span>';
         }
       }
@@ -515,5 +598,6 @@
     }
     if (sessionStorage.getItem('admin_ok') === '1') boot();
   </script>
+  <script src="grammar-search.js"></script>
 </body>
 </html>
