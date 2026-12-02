@@ -1,0 +1,2080 @@
+{
+  "units": {
+    "m1-3-u5": {
+      "title": "U5",
+      "grammar_tags": [
+        "現在進行式",
+        "現在分詞",
+        "疑問詞問句",
+        "What time 時刻問句",
+        "What day 星期問句",
+        "時間介系詞"
+      ],
+      "vocab": [
+        {
+          "id": "m1-3-u5-v001",
+          "word": "week",
+          "part_of_speech": "名",
+          "chinese": "星期",
+          "sentence": "Our English class is at nine this week.",
+          "sentence_chinese": "我們這星期的英文課在九點。"
+        },
+        {
+          "id": "m1-3-u5-v002",
+          "word": "Monday",
+          "part_of_speech": "名",
+          "chinese": "星期一",
+          "sentence": "The class meeting is on Monday.",
+          "sentence_chinese": "班會在星期一。"
+        },
+        {
+          "id": "m1-3-u5-v003",
+          "word": "Tuesday",
+          "part_of_speech": "名",
+          "chinese": "星期二",
+          "sentence": "Our group chat is at six on Tuesday.",
+          "sentence_chinese": "我們在星期二六點進行團體談話。"
+        },
+        {
+          "id": "m1-3-u5-v004",
+          "word": "Wednesday",
+          "part_of_speech": "名",
+          "chinese": "星期三",
+          "sentence": "Is the party on Wednesday?",
+          "sentence_chinese": "派對是在星期三嗎？"
+        },
+        {
+          "id": "m1-3-u5-v005",
+          "word": "basketball",
+          "part_of_speech": "名",
+          "chinese": "籃球",
+          "sentence": "The girls are playing basketball in the park now.",
+          "sentence_chinese": "那些女孩正在公園裡打籃球。"
+        },
+        {
+          "id": "m1-3-u5-v006",
+          "word": "Thursday",
+          "part_of_speech": "名",
+          "chinese": "星期四",
+          "sentence": "The school party is on Thursday.",
+          "sentence_chinese": "學校的派對在星期四。"
+        },
+        {
+          "id": "m1-3-u5-v007",
+          "word": "Friday",
+          "part_of_speech": "名",
+          "chinese": "星期五",
+          "sentence": "The basketball game is on Friday afternoon.",
+          "sentence_chinese": "籃球比賽在星期五下午。"
+        },
+        {
+          "id": "m1-3-u5-v008",
+          "word": "Saturday",
+          "part_of_speech": "名",
+          "chinese": "星期六",
+          "sentence": "The game is at noon on Saturday.",
+          "sentence_chinese": "比賽在星期六中午。"
+        },
+        {
+          "id": "m1-3-u5-v009",
+          "word": "birthday",
+          "part_of_speech": "名",
+          "chinese": "生日",
+          "sentence": "Leo is making a card for his mom's birthday.",
+          "sentence_chinese": "Leo 正在為媽媽的生日做卡片。"
+        },
+        {
+          "id": "m1-3-u5-v010",
+          "word": "party",
+          "part_of_speech": "名",
+          "chinese": "派對",
+          "sentence": "We're preparing for a party now.",
+          "sentence_chinese": "我們正在準備一場派對。"
+        },
+        {
+          "id": "m1-3-u5-v011",
+          "word": "Sunday",
+          "part_of_speech": "名",
+          "chinese": "星期日",
+          "sentence": "Today is Sunday, and we're having lunch at home.",
+          "sentence_chinese": "今天是星期日，我們正在家裡吃午餐。"
+        },
+        {
+          "id": "m1-3-u5-v012",
+          "word": "day",
+          "part_of_speech": "名",
+          "chinese": "日",
+          "sentence": "What day is the school show?",
+          "sentence_chinese": "學校的表演在星期幾？"
+        },
+        {
+          "id": "m1-3-u5-v013",
+          "word": "weekend",
+          "part_of_speech": "名",
+          "chinese": "週末",
+          "sentence": "Our family dinner is this weekend.",
+          "sentence_chinese": "我們家的聚餐在這個週末。"
+        },
+        {
+          "id": "m1-3-u5-v014",
+          "word": "noon",
+          "part_of_speech": "名",
+          "chinese": "中午",
+          "sentence": "The birthday party is at noon.",
+          "sentence_chinese": "生日派對在中午。"
+        },
+        {
+          "id": "m1-3-u5-v015",
+          "word": "wake up",
+          "part_of_speech": "片",
+          "chinese": "醒來",
+          "sentence": "I wake up at seven on school days.",
+          "sentence_chinese": "我上學日都在七點醒來。",
+          "option_group": "meaning-m1-3-u5-wake-up"
+        },
+        {
+          "id": "m1-3-u5-v016",
+          "word": "look for",
+          "part_of_speech": "片",
+          "chinese": "尋找",
+          "sentence": "What are you looking for under the bed?",
+          "sentence_chinese": "你正在床底下找什麼？",
+          "option_group": "meaning-m1-3-u5-look-for"
+        },
+        {
+          "id": "m1-3-u5-v017",
+          "word": "Hurry up.",
+          "part_of_speech": "片",
+          "chinese": "快一點。",
+          "sentence": "Hurry up! The game is at six.",
+          "sentence_chinese": "快一點！比賽在六點。",
+          "option_group": "meaning-m1-3-u5-hurry-up"
+        },
+        {
+          "id": "m1-3-u5-v018",
+          "word": "by the way",
+          "part_of_speech": "片",
+          "chinese": "順帶一提",
+          "sentence": "By the way, what time is your English class?",
+          "sentence_chinese": "順帶一提，你的英文課在幾點？",
+          "option_group": "meaning-m1-3-u5-by-the-way"
+        },
+        {
+          "id": "m1-3-u5-v019",
+          "word": "join",
+          "part_of_speech": "動",
+          "chinese": "參加；加入",
+          "sentence": "Is Mia joining the meeting right now?",
+          "sentence_chinese": "Mia 現在正在加入會議嗎？"
+        },
+        {
+          "id": "m1-3-u5-v020",
+          "word": "group",
+          "part_of_speech": "名",
+          "chinese": "團體",
+          "sentence": "Our group is meeting in the library right now.",
+          "sentence_chinese": "我們的團體正在圖書館開會。"
+        },
+        {
+          "id": "m1-3-u5-v021",
+          "word": "chat",
+          "part_of_speech": "名／動",
+          "chinese": "談話",
+          "sentence": "Are the boys chatting in the hallway?",
+          "sentence_chinese": "那些男孩正在走廊上聊天嗎？",
+          "option_group": "meaning-m1-3-u5-chat"
+        },
+        {
+          "id": "m1-3-u5-v022",
+          "word": "tonight",
+          "part_of_speech": "副",
+          "chinese": "今晚",
+          "sentence": "The meeting is at eight tonight.",
+          "sentence_chinese": "會議在今晚八點。"
+        },
+        {
+          "id": "m1-3-u5-v023",
+          "word": "meeting",
+          "part_of_speech": "名",
+          "chinese": "會議",
+          "sentence": "What time is the team meeting?",
+          "sentence_chinese": "團隊會議在幾點？"
+        },
+        {
+          "id": "m1-3-u5-v024",
+          "word": "p.m.",
+          "part_of_speech": "副",
+          "chinese": "下午；晚上",
+          "sentence": "The meeting is at 4 p.m. on Thursday.",
+          "sentence_chinese": "會議在星期四下午四點。"
+        },
+        {
+          "id": "m1-3-u5-v025",
+          "word": "life",
+          "part_of_speech": "名",
+          "chinese": "生活",
+          "sentence": "Ben is writing about his life in the city.",
+          "sentence_chinese": "Ben 正在寫他在城市裡的生活。"
+        },
+        {
+          "id": "m1-3-u5-v026",
+          "word": "prepare",
+          "part_of_speech": "動",
+          "chinese": "準備",
+          "sentence": "Are you preparing dinner for your family?",
+          "sentence_chinese": "你正在為家人準備晚餐嗎？",
+          "option_group": "meaning-m1-3-u5-prepare"
+        },
+        {
+          "id": "m1-3-u5-v027",
+          "word": "o'clock",
+          "part_of_speech": "副",
+          "chinese": "……點鐘",
+          "sentence": "It's nine o'clock, and everyone is in class.",
+          "sentence_chinese": "現在是九點鐘，大家都在上課。"
+        },
+        {
+          "id": "m1-3-u5-v028",
+          "word": "everyone",
+          "part_of_speech": "代",
+          "chinese": "每個人；各位",
+          "sentence": "Everyone is helping with the party now.",
+          "sentence_chinese": "大家現在都在幫忙籌備派對。"
+        },
+        {
+          "id": "m1-3-u5-v029",
+          "word": "a.m.",
+          "part_of_speech": "副",
+          "chinese": "上午；凌晨",
+          "sentence": "Our class is at 9 a.m. on Friday.",
+          "sentence_chinese": "我們的課在星期五上午九點。"
+        },
+        {
+          "id": "m1-3-u5-v030",
+          "word": "city",
+          "part_of_speech": "名",
+          "chinese": "城市",
+          "sentence": "My sister is taking pictures of the city now.",
+          "sentence_chinese": "我姊姊正在拍這座城市的照片。"
+        },
+        {
+          "id": "m1-3-u5-v031",
+          "word": "say",
+          "part_of_speech": "動",
+          "chinese": "說",
+          "sentence": "What is your teacher saying to the class?",
+          "sentence_chinese": "你們老師正在對全班說什麼？"
+        },
+        {
+          "id": "m1-3-u5-v032",
+          "word": "sun",
+          "part_of_speech": "名",
+          "chinese": "太陽",
+          "sentence": "The sun is coming up now.",
+          "sentence_chinese": "太陽正在升起。"
+        },
+        {
+          "id": "m1-3-u5-v033",
+          "word": "rise",
+          "part_of_speech": "動",
+          "chinese": "上升",
+          "sentence": "Look! The sun is rising over the hills.",
+          "sentence_chinese": "看！太陽正在小山上方升起。"
+        },
+        {
+          "id": "m1-3-u5-v034",
+          "word": "shine",
+          "part_of_speech": "動",
+          "chinese": "照耀；發光",
+          "sentence": "The sun is shining through the window.",
+          "sentence_chinese": "陽光正透過窗戶照進來。"
+        },
+        {
+          "id": "m1-3-u5-v035",
+          "word": "dinner",
+          "part_of_speech": "名",
+          "chinese": "晚餐",
+          "sentence": "Mom and Dad are making dinner now.",
+          "sentence_chinese": "爸爸和媽媽正在準備晚餐。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "m1-3-u5-p001",
+          "phrase": "wake up",
+          "chinese": "醒來",
+          "sentence": "I always wake up at six.",
+          "sentence_chinese": "我總是在六點醒來。",
+          "option_group": "meaning-m1-3-u5-wake-up"
+        },
+        {
+          "id": "m1-3-u5-p002",
+          "phrase": "look for",
+          "chinese": "尋找",
+          "sentence": "Helen is looking for her key in the living room.",
+          "sentence_chinese": "Helen 正在客廳裡找她的鑰匙。",
+          "option_group": "meaning-m1-3-u5-look-for"
+        },
+        {
+          "id": "m1-3-u5-p003",
+          "phrase": "Hurry up.",
+          "chinese": "快一點。",
+          "sentence": "Hurry up! We're late for class.",
+          "sentence_chinese": "快一點！我們上課遲到了。",
+          "option_group": "meaning-m1-3-u5-hurry-up"
+        },
+        {
+          "id": "m1-3-u5-p004",
+          "phrase": "by the way",
+          "chinese": "順帶一提",
+          "sentence": "Everything here is great. By the way, how is your father?",
+          "sentence_chinese": "這裡的一切都很好。順帶一提，你父親好嗎？",
+          "option_group": "meaning-m1-3-u5-by-the-way"
+        },
+        {
+          "id": "m1-3-u5-p005",
+          "phrase": "group chat",
+          "chinese": "團體談話",
+          "sentence": "We have a group chat on Tuesday mornings.",
+          "sentence_chinese": "我們每週二早上進行團體談話。",
+          "option_group": "meaning-m1-3-u5-chat"
+        },
+        {
+          "id": "m1-3-u5-p006",
+          "phrase": "prepare for",
+          "chinese": "準備……",
+          "sentence": "The players are preparing for a basketball game.",
+          "sentence_chinese": "球員們正在為一場籃球比賽做準備。",
+          "option_group": "meaning-m1-3-u5-prepare"
+        },
+        {
+          "id": "m1-3-u5-p007",
+          "phrase": "on one's way to",
+          "chinese": "在去……的路上",
+          "sentence": "Laura is on her way to the train station.",
+          "sentence_chinese": "Laura 在去火車站的路上。"
+        }
+      ],
+      "grammar": {
+        "tips": [
+          {
+            "label": "說正在做的事",
+            "text": "I am、he／she／it is、you／we／they are，後面接 V-ing。要否定就在 am、is、are 後面加 not。"
+          },
+          {
+            "label": "同時做兩個動作",
+            "text": "同一個主詞的兩個動作都正在進行時，可用 be + V-ing + and + V-ing。"
+          },
+          {
+            "label": "先看動詞的字尾",
+            "text": "多數直接加 -ing。字尾是不發音的 e，通常先去 e。chat、run、sit 這類動詞會雙寫末子音。"
+          },
+          {
+            "label": "問正在做什麼",
+            "text": "What + am／is／are + 主詞 + doing? 可用完整進行式回答，也可以只說動作，例如 Playing basketball."
+          },
+          {
+            "label": "問現在幾點或事情在幾點",
+            "text": "What time is it? → It's six.／What time is the meeting? → It's at six."
+          },
+          {
+            "label": "問今天星期幾或事情在星期幾",
+            "text": "What day is it today? → It's Friday.／What day is the party? → It's on Friday."
+          },
+          {
+            "label": "先辨認時間是哪一種",
+            "text": "鐘點或中午用 at，星期和指定星期的早午晚用 on。泛指早上、下午、傍晚用 in the morning／afternoon／evening，晚上也常用 at night。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "現在進行式的肯定與否定",
+            "rule": "主詞 + am／is／are + (not) + V-ing。",
+            "description": "描述說話當下正在進行的動作。I 搭 am，單數第三人稱搭 is，you 和複數主詞搭 are。everyone 和 everybody 都搭 is。否定時把 not 放在 be 動詞後面。Look!、Listen! 和 right now 常提示動作正在發生。句子若在下指令，即使有 now，祈使句仍用原形。",
+            "examples": [
+              "Everyone is looking for the key.（大家正在找鑰匙。）",
+              "I'm not watching TV now.（我現在沒有在看電視。）",
+              "Please wait here now.（現在請在這裡等。）"
+            ]
+          },
+          {
+            "title": "現在分詞拼字",
+            "rule": "直接加 -ing、去掉不發音的 e 再加 -ing，或雙寫末子音再加 -ing。",
+            "description": "play、say 直接加 -ing，字尾 y 保留。prepare、take、rise、shine 的字尾 e 不發音，要先去 e。run、sit、chat 這類單音節動詞末尾是短母音再接單一子音，須雙寫末子音。字尾 w、x、y 不雙寫。",
+            "examples": [
+              "play → playing，say → saying",
+              "prepare → preparing，rise → rising",
+              "run → running，chat → chatting"
+            ]
+          },
+          {
+            "title": "用 and 連接兩個正在做的動作",
+            "rule": "主詞 + am／is／are + V-ing + and + V-ing。",
+            "description": "同一個人一邊做 A、一邊做 B 時，兩個動作都用 V-ing，前面可共用同一個 be 動詞。",
+            "examples": [
+              "Grandpa is washing the dishes and singing.（爺爺正在一邊洗碗，一邊唱歌。）",
+              "The children are singing and clapping.（孩子們正在一邊唱歌，一邊拍手。）"
+            ]
+          },
+          {
+            "title": "現在進行式的 Yes／No 問答",
+            "rule": "Am／Is／Are + 主詞 + V-ing?／Yes, 代名詞 + be.／No, 代名詞 + be + not.",
+            "description": "把 be 移到主詞前面就能問對方是否正在做某事。簡答時把名詞換成適當的代名詞。對方問 Are you …?，自己答 I am。肯定簡答句末的 am、is、are 要寫完整，否定可用 isn't 或 aren't。第一人稱單數可答 No, I'm not.",
+            "examples": [
+              "Are you preparing dinner? — Yes, I am.（你正在做晚餐嗎？——對。）",
+              "Is Mia looking for her bag? — No, she isn't.（Mia 正在找她的包包嗎？——沒有。）"
+            ]
+          },
+          {
+            "title": "Wh- 問答與現在進行式",
+            "rule": "What + be + 主詞 + doing／V-ing?／Who + is + V-ing?",
+            "description": "問對方在做的事用 doing，回答可說 I am reading. 或直接說 Reading.。若已知道動作，例如 reading，可用 What are you reading? 問正在讀什麼，回答可直接給讀的東西。Who 作主詞問誰在做時常用 is，回答再按實際人數使用 is 或 are。",
+            "examples": [
+              "What are they doing? — Playing basketball.（他們正在做什麼？——正在打籃球。）",
+              "What are you writing? — A card.（你正在寫什麼？——一張卡片。）",
+              "Who is preparing dinner? — Dad and Mom are.（誰正在準備晚餐？——爸爸和媽媽。）"
+            ]
+          },
+          {
+            "title": "詢問現在時間與事件時間",
+            "rule": "What time is it? → It's + 時刻。／What time is + 事件? → It's at + 時刻。",
+            "description": "在報現在時間的 It's 後直接接鐘點。用完整句說某事件在幾點時，在鐘點前用 at。at noon 和 at midnight 也把時間當成一個點。",
+            "examples": [
+              "What time is it? — It's seven thirty.（現在幾點？——七點半。）",
+              "What time is the party? — It's at seven thirty.（派對幾點？——七點半。）",
+              "The meeting is at noon.（會議在中午。）"
+            ]
+          },
+          {
+            "title": "整點、分鐘與 a.m.／p.m.",
+            "rule": "整點用 six 或 six o'clock。非整點可直接讀 six twenty-five。a.m.／p.m. 前的小時用 1 到 12。",
+            "description": "用 o'clock 表整點，和 a.m.／p.m. 擇一使用。直接讀鐘點時，小時和分鐘分開寫，像 twenty-five 這種兩字組成的分鐘數在中間加連字號。a.m. 指凌晨到中午前，p.m. 指中午到午夜前。課本以 12 a.m. 表午夜、12 p.m. 表中午，直接寫 midnight 或 noon 也很清楚。",
+            "examples": [
+              "It's four thirty-five.（現在四點三十五分。）",
+              "Dinner is at 6 p.m.（晚餐在晚上六點。）",
+              "It's seven o'clock in the morning.（現在是早上七點。）"
+            ]
+          },
+          {
+            "title": "補充｜用 past、after 和 to 報時間",
+            "rule": "過了幾分用 past／after，還差幾分用 to。a quarter 表 15 分鐘，half 表半小時。",
+            "description": "分鐘在 1 到 30 時，用已過的分鐘數加 past 或 after，再接已經過了的鐘點。分鐘在 31 到 59 時，也可用離下一個整點還差幾分加 to，再接下一個鐘點。半點可用 half past。",
+            "examples": [
+              "9:10 → ten past nine／ten after nine",
+              "3:45 → a quarter to four",
+              "6:30 → half past six"
+            ]
+          },
+          {
+            "title": "詢問今天星期幾與事件在星期幾",
+            "rule": "What day is it (today)? → It's Friday.／What day is + 事件? → It's on Friday.",
+            "description": "直接說今天是星期幾時，把星期名稱直接放在 be 後面。說事件在星期幾時，在星期名稱前加 on。這類問答裡用字首大寫的星期全名，如 Friday。星期名稱可直接使用，前面省略冠詞。",
+            "examples": [
+              "What day is today? — Today is Wednesday.（今天星期幾？——今天星期三。）",
+              "What day is the basketball game? — It's on Saturday.（籃球比賽在星期幾？——在星期六。）"
+            ]
+          },
+          {
+            "title": "星期、一天的時段與每週活動",
+            "rule": "at + 鐘點、on + 星期或特定一天的時段、in + 泛指一天的時段。",
+            "description": "泛指早上、下午、傍晚用 in the morning／afternoon／evening，晚上用 at night。星期和時段一起說，例如星期一早上，用 on Monday morning。用 every Monday 或 on Mondays 可表每週一。用 every weekend 或 on weekends 可表每個週末。說每週二早上可用 on Tuesday mornings。",
+            "examples": [
+              "The party is at seven on Friday night.（派對在星期五晚上七點。）",
+              "Our meeting is in the afternoon.（我們的會議在下午。）",
+              "We have a group chat on Tuesday mornings.（我們每週二早上進行團體談話。）"
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "id": "m1-3-u5-q001",
+            "question": "Look! The two teams ______ warming up for the game right now.",
+            "options": [
+              "A. is",
+              "B. are",
+              "C. am",
+              "D. be"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "The two teams 是複數主詞，正在進行的動作用 are + warming up。"
+          },
+          {
+            "id": "m1-3-u5-q002",
+            "question": "I can see May in the kitchen. She ______ in the living room right now.",
+            "options": [
+              "A. not sitting",
+              "B. is sitting",
+              "C. isn't sitting",
+              "D. doesn't sitting"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "May 現在在廚房，所以她沒有坐在客廳。現在進行式的否定用 is not + sitting。"
+          },
+          {
+            "id": "m1-3-u5-q003",
+            "question": "Listen! Dad is ______ the names of the players.",
+            "options": [
+              "A. sayying",
+              "B. saying",
+              "C. saing",
+              "D. say"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "Dad is 後面需要現在分詞。say 字尾的 y 保留，直接加 -ing 成為 saying。"
+          },
+          {
+            "id": "m1-3-u5-q004",
+            "question": "Kai is ______ his backpack for the trip right now.",
+            "options": [
+              "A. prepareing",
+              "B. prepare",
+              "C. preparing",
+              "D. prepares"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "prepare 字尾的 e 不發音，先去掉 e，再加 -ing。"
+          },
+          {
+            "id": "m1-3-u5-q005",
+            "question": "The fans are ______ by the door right now.",
+            "options": [
+              "A. chating",
+              "B. chat",
+              "C. chats",
+              "D. chatting"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "chat 的 a 是短母音，後面接單一子音 t，所以先雙寫 t，再加 -ing。"
+          },
+          {
+            "id": "m1-3-u5-q006",
+            "question": "Look at Zoe in the video. She's smiling and ______ to us at the same time.",
+            "options": [
+              "A. wave",
+              "B. waving",
+              "C. waves",
+              "D. to wave"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "at the same time 表示兩個動作同時進行。smiling 和 waving 共用一個 is，兩個動詞都用 V-ing。〔參考第 187 頁語法第 4 題〕"
+          },
+          {
+            "id": "m1-3-u5-q007",
+            "question": "A: ______ the boys looking for the ball?\nB: Yes, they are.",
+            "options": [
+              "A. Do",
+              "B. Is",
+              "C. Am",
+              "D. Are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "the boys 是複數，are 移到主詞前形成進行式問句。簡答 they are 也提示用 Are。"
+          },
+          {
+            "id": "m1-3-u5-q008",
+            "question": "A: Is Dana shining a light under the bed?\nB: Yes, ______. She is looking for her key.",
+            "options": [
+              "A. she's",
+              "B. she is",
+              "C. she does",
+              "D. she are"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "把 Dana 換成 she。肯定簡答結尾的 is 要寫完整，可以答「Yes, she is.」。〔參考第 187 頁語法第 7 題〕"
+          },
+          {
+            "id": "m1-3-u5-q009",
+            "question": "A: Are the players preparing for the game?\nB: No, ______. They're playing it right now.",
+            "options": [
+              "A. they don't",
+              "B. it isn't",
+              "C. they aren't",
+              "D. he isn't"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "the players 用 they 代替。以 Are 開頭的問句用對應的 be 簡答，No 後用 they aren't。"
+          },
+          {
+            "id": "m1-3-u5-q010",
+            "question": "A: What ______ now?\nB: They are putting the chairs near the door.",
+            "options": [
+              "A. your friends are doing",
+              "B. are your friends doing",
+              "C. do your friends doing",
+              "D. are doing your friends"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "問複數主詞正在做什麼，句型是「What + are + 主詞 + doing?」。"
+          },
+          {
+            "id": "m1-3-u5-q011",
+            "question": "A: What are you ______?\nB: A blue jacket over my T-shirt.",
+            "options": [
+              "A. wear",
+              "B. doing",
+              "C. wearing",
+              "D. do"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "答句給的是身上穿的東西，所以問「What are you wearing?」。wear 接在 are 後要用 wearing。〔參考第 173 頁測驗第 3 題〕"
+          },
+          {
+            "id": "m1-3-u5-q012",
+            "question": "A: What is your brother doing in the kitchen?\nB: He ______ dinner for our family.",
+            "options": [
+              "A. are making",
+              "B. is making",
+              "C. making",
+              "D. is make"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "問題問哥哥正在做什麼，答句主詞 He 搭配 is + making 形成進行式。〔參考第 187 頁語法第 11 題〕"
+          },
+          {
+            "id": "m1-3-u5-q013",
+            "question": "A: Who is preparing the room for the meeting?\nB: Amy and Max ______.",
+            "options": [
+              "A. is",
+              "B. am",
+              "C. do",
+              "D. are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "回答時看實際人數。Amy and Max 是兩個人，用 are 代替前面提過的 are preparing。"
+          },
+          {
+            "id": "m1-3-u5-q014",
+            "question": "A: Is the clock right? It says 9:25.\nB: Yes. It's ______ now.",
+            "options": [
+              "A. nine twenty-five",
+              "B. at nine twenty-five",
+              "C. on nine twenty-five",
+              "D. in nine twenty-five"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "報現在鐘點時直接把時間放在 It's 後面。說活動在幾點則使用 at。"
+          },
+          {
+            "id": "m1-3-u5-q015",
+            "question": "A: ______ is the school show?\nB: At 6:10 p.m.",
+            "options": [
+              "A. Where",
+              "B. What day",
+              "C. What",
+              "D. What time"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "6:10 p.m. 提供具體鐘點，所以用 What time 問幾點。〔參考第 187 頁語法第 8 題〕"
+          },
+          {
+            "id": "m1-3-u5-q016",
+            "question": "A: What time is lunch at your school?\nB: It's ______ twelve thirty.",
+            "options": [
+              "A. on",
+              "B. at",
+              "C. in",
+              "D. to"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "這裡的 It 指午餐。用完整句說午餐安排在幾點，鐘點 twelve thirty 前面用 at。"
+          },
+          {
+            "id": "m1-3-u5-q017",
+            "question": "A: ______ is the art show?\nB: It's on Tuesday morning.",
+            "options": [
+              "A. What time",
+              "B. What day",
+              "C. What",
+              "D. Where"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "Tuesday morning 指出是哪一天早上，答句沒有提供鐘點，所以用 What day 問星期幾。"
+          },
+          {
+            "id": "m1-3-u5-q018",
+            "question": "Check the calendar. Today is ______, so tomorrow is Saturday.",
+            "options": [
+              "A. on Friday",
+              "B. at Friday",
+              "C. Friday",
+              "D. in Friday"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "直接說今天是星期幾時，用 Today is + 星期名稱。星期五是 Friday。"
+          },
+          {
+            "id": "m1-3-u5-q019",
+            "question": "A: Is the group chat today?\nB: No, it's ______ Monday morning.",
+            "options": [
+              "A. in",
+              "B. at",
+              "C. to",
+              "D. on"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "Monday morning 指星期一早上。指定到某一天的時段，前面用 on。"
+          },
+          {
+            "id": "m1-3-u5-q020",
+            "question": "The sign says the library is open on Tuesdays. We can go there every ______.",
+            "options": [
+              "A. Tuesday",
+              "B. Tuesdays",
+              "C. on Tuesday",
+              "D. Tuesday's"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "on Tuesdays 表示每個星期二。改成 every 時直接接單數 Tuesday。"
+          },
+          {
+            "id": "m1-3-u5-q021",
+            "question": "The meeting starts at 4:20. That's ______.",
+            "options": [
+              "A. four twenty",
+              "B. four twenty o'clock",
+              "C. four o'clock twenty",
+              "D. forty-two o'clock"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "4:20 可先讀小時 four，再讀分鐘 twenty。o'clock 用於整點。"
+          },
+          {
+            "id": "m1-3-u5-q022",
+            "question": "The school show starts at seven in the evening. Please be there by ______ tonight.",
+            "options": [
+              "A. 7 a.m.",
+              "B. 7 o'clock p.m.",
+              "C. 7 p.m.",
+              "D. 19 p.m."
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "in the evening 表示晚上，對應 p.m.。十二小時制寫 7 p.m.，其中不用再加 o'clock。"
+          },
+          {
+            "id": "m1-3-u5-q023",
+            "question": "Listen! My little sister ______ the piano right now.",
+            "options": [
+              "A. are playing",
+              "B. is playing",
+              "C. am playing",
+              "D. is play"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "My little sister 是單數主詞，right now 顯示她正在彈鋼琴，所以用 is playing。"
+          },
+          {
+            "id": "m1-3-u5-q024",
+            "question": "A: The party is in ten minutes. Where are all the guests?\nB: Everyone ______ waiting outside.",
+            "options": [
+              "A. am",
+              "B. is",
+              "C. are",
+              "D. be"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "everyone 表示每個人，文法上當成單數，所以搭配 is waiting。"
+          },
+          {
+            "id": "m1-3-u5-q025",
+            "question": "A: Are you preparing for the party?\nB: Yes, ______. I'm making a cake right now.",
+            "options": [
+              "A. I am",
+              "B. you are",
+              "C. I'm",
+              "D. I do"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "對方用 Are you 問你，回答要換成 I am。肯定簡答在 am 結束時用完整式。"
+          },
+          {
+            "id": "m1-3-u5-q026",
+            "question": "There is only one map, but both of us need it. Max ______ for it now, and I am, too.",
+            "options": [
+              "A. looks",
+              "B. can look",
+              "C. is looking",
+              "D. looking"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "「I am, too.」省略了 am 後相同的 looking for it，所以前句的 Max 要搭配 is looking。〔參考第 187 頁語法第 3 題〕"
+          },
+          {
+            "id": "m1-3-u5-q027",
+            "question": "A: The movie starts at 8:45. What time is that?\nB: It's at ______.",
+            "options": [
+              "A. a quarter past eight",
+              "B. a quarter to eight",
+              "C. a quarter past nine",
+              "D. a quarter to nine"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "8:45 距離九點還差 15 分鐘。a quarter 是 15 分鐘，to 後面接即將到的九點。"
+          },
+          {
+            "id": "m1-3-u5-q028",
+            "question": "The school play is on ______ evening.",
+            "options": [
+              "A. Friday",
+              "B. friday",
+              "C. Fridays",
+              "D. Fridays'"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "星期名稱字首要大寫。單次的星期五晚上寫 Friday evening。"
+          },
+          {
+            "id": "m1-3-u5-q029",
+            "question": "A: Ella, please ______ the door now. The baby is sleeping.\nB: OK, Mom.",
+            "options": [
+              "A. closing",
+              "B. is closing",
+              "C. close",
+              "D. closes"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "稱呼 Ella 並加上 please 是在請她關門。即使有 now，祈使句的動詞仍用原形 close。〔參考第 187 頁語法第 5 題〕"
+          },
+          {
+            "id": "m1-3-u5-q030",
+            "question": "Look! The sun is ______ behind the trees right now.",
+            "options": [
+              "A. riseing",
+              "B. rissing",
+              "C. rise",
+              "D. rising"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "is 後要接現在分詞。rise 字尾的不發音 e 去掉後加 -ing，變成 rising。"
+          },
+          {
+            "id": "m1-3-u5-q031",
+            "question": "My brother ______ dinner right now. He's still on his way home.",
+            "options": [
+              "A. not is preparing",
+              "B. doesn't preparing",
+              "C. not preparing",
+              "D. is not preparing"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "哥哥還在回家路上。用單數主詞的進行式否定時，順序為 is + not + preparing。"
+          },
+          {
+            "id": "m1-3-u5-q032",
+            "question": "A: ______ for the party right now?\nB: Yes, she is, and her sister is helping.",
+            "options": [
+              "A. Is getting Maya ready",
+              "B. Does Maya getting ready",
+              "C. Is Maya getting ready",
+              "D. Is Maya get ready"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "進行式問句的順序是 Is + 單數主詞 Maya + V-ing。Yes, she is 也提示問句需要 Is。"
+          },
+          {
+            "id": "m1-3-u5-q033",
+            "question": "A: What ______ right now?\nB: I'm looking for my notebook.",
+            "options": [
+              "A. are you doing",
+              "B. you are doing",
+              "C. are doing you",
+              "D. is you doing"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "回答用 I'm looking，所以問句用 you 問對方。What 後接 are + you + doing。"
+          },
+          {
+            "id": "m1-3-u5-q034",
+            "question": "A: ______ is talking to Dad at the door?\nB: Our teacher is.",
+            "options": [
+              "A. What time",
+              "B. Where",
+              "C. Who",
+              "D. How old"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "Our teacher 指出正在說話的人。Who 在問句中當主詞，接 is talking。"
+          },
+          {
+            "id": "m1-3-u5-q035",
+            "question": "A: Is the party in the morning?\nB: No, it's ______ noon today.",
+            "options": [
+              "A. at",
+              "B. on",
+              "C. in",
+              "D. to"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "noon 是正午這個時間點，和鐘點一樣，用 at noon。〔參考第 187 頁語法第 12 題〕"
+          },
+          {
+            "id": "m1-3-u5-q036",
+            "question": "Our basketball team practices ______ Sunday mornings. Come watch us this Sunday!",
+            "options": [
+              "A. on",
+              "B. in",
+              "C. at",
+              "D. to"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "Sunday mornings 表示每個星期日早上，指定了星期幾，用 on。〔參考第 176 頁測驗第 2 題及第 175 頁補充〕"
+          },
+          {
+            "id": "m1-3-u5-q037",
+            "question": "The meeting is at 4:15 ______ the afternoon.",
+            "options": [
+              "A. at",
+              "B. on",
+              "C. to",
+              "D. in"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "the afternoon 泛指下午這段時間，固定說 in the afternoon。前面的 at 4:15 則用在鐘點。"
+          },
+          {
+            "id": "m1-3-u5-q038",
+            "question": "A: My watch says 2:38. What does yours say?\nB: Mine says ______, too.",
+            "options": [
+              "A. two thirty-eight",
+              "B. two-thirty eight",
+              "C. two thirty eight",
+              "D. two-thirty-eight"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "2:38 寫成文字時，小時 two 和分鐘分開。分鐘 thirty-eight 是兩部分組成的數字，中間加連字號。〔參考第 174 頁測驗第 4 題〕"
+          },
+          {
+            "id": "m1-3-u5-q039",
+            "question": "The school serves lunch at noon. Lunch is at ______ today.",
+            "options": [
+              "A. 12 a.m.",
+              "B. 12 p.m.",
+              "C. 0 p.m.",
+              "D. 12 o'clock p.m."
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "題幹說 at noon，時刻表可寫 12 p.m.。12 a.m. 指午夜，p.m. 前使用 1 到 12，也不再加 o'clock。"
+          },
+          {
+            "id": "m1-3-u5-q040",
+            "question": "The library is open every Saturday. The sign says, 'Open ______.'",
+            "options": [
+              "A. on Saturday's",
+              "B. in Saturdays",
+              "C. at Saturdays",
+              "D. on Saturdays"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "every Saturday 表每個星期六。用 on 時可接複數 Saturdays，表示固定每週發生。"
+          },
+          {
+            "id": "m1-3-u5-q041",
+            "question": "A: Can I talk to your parents?\nB: Just a minute. They ______ with the teacher right now.",
+            "options": [
+              "A. are chat",
+              "B. is chatting",
+              "C. are chatting",
+              "D. chatting"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "right now 和 Just a minute 提示動作還在進行。They 搭配 are，再用 chatting。"
+          },
+          {
+            "id": "m1-3-u5-q042",
+            "question": "The lamp is off, but the sun is ______ on the pages of my book.",
+            "options": [
+              "A. shining",
+              "B. shineing",
+              "C. shinning",
+              "D. shines"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "shine 的字尾是個不發音的 e，先去 e 再加 -ing，末子音 n 保留一個。"
+          },
+          {
+            "id": "m1-3-u5-q043",
+            "question": "Our bus leaves at 7:00. That is seven ______ in the morning.",
+            "options": [
+              "A. o'clock",
+              "B. thirty",
+              "C. a.m. o'clock",
+              "D. p.m."
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "7:00 是整點，可說 seven o'clock in the morning。o'clock 和 a.m. 不放在一起。"
+          },
+          {
+            "id": "m1-3-u5-q044",
+            "question": "A: What is Lila doing with her new guitar?\nB: ______ it.",
+            "options": [
+              "A. Plays",
+              "B. Play",
+              "C. Playing",
+              "D. To play"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "問現在正在做什麼時，可以完整回答「She is playing it.」，也可簡答「Playing it.」。"
+          },
+          {
+            "id": "m1-3-u5-q045",
+            "question": "The school bus leaves at 7:30. Be there at ______.",
+            "options": [
+              "A. half to seven",
+              "B. a quarter past seven",
+              "C. half past seven",
+              "D. half past eight"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "7:30 是過七點 30 分鐘。half 代表半小時，因此用 half past seven。"
+          },
+          {
+            "id": "m1-3-u5-q046",
+            "question": "A: What day is it today?\nB: ______ Tuesday. We have art class in an hour.",
+            "options": [
+              "A. They are",
+              "B. It is",
+              "C. We are",
+              "D. There is"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "it 可作為表示星期的主詞。今天星期二可說「It is Tuesday.」。"
+          },
+          {
+            "id": "m1-3-u5-q047",
+            "question": "Every chair here is full. My cousins ______ for another place to sit right now.",
+            "options": [
+              "A. looking",
+              "B. is looking",
+              "C. are look",
+              "D. are looking"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "My cousins 是複數，right now 表示他們正在找座位，用 are looking。"
+          },
+          {
+            "id": "m1-3-u5-q048",
+            "question": "Nina is cutting the cake and ______ plates to her friends at the same time.",
+            "options": [
+              "A. giving",
+              "B. give",
+              "C. gives",
+              "D. to give"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "at the same time 表示切蛋糕和發盤子同時進行。cutting 與 giving 都用 V-ing，共用 is。〔參考第 176 頁 Challenge 一第 1 題〕"
+          },
+          {
+            "id": "m1-3-u5-q049",
+            "question": "The school show is ______ night, after dinner.",
+            "options": [
+              "A. at",
+              "B. on",
+              "C. in",
+              "D. to"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "泛指晚上用 at night。after dinner 也說明時段在晚餐之後。"
+          },
+          {
+            "id": "m1-3-u5-q050",
+            "question": "A: The calendar says today is Friday, and the clock says 7:35.\nB: Right. It's seven thirty-five ______.",
+            "options": [
+              "A. at Friday",
+              "B. in Friday",
+              "C. on Fridays",
+              "D. on Friday"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "在報現在鐘點後可再用 on Friday 補充是哪一天。on Fridays 表每個星期五，題目只在說今天。〔參考第 187 頁語法第 15 題〕"
+          }
+        ]
+      },
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "m1-3-u5-sv001",
+            "vocab_id": "m1-3-u5-v001",
+            "sentence": "Our English class is at nine this week.",
+            "sentence_chinese": "我們這星期的英文課在九點。"
+          },
+          {
+            "id": "m1-3-u5-sv002",
+            "vocab_id": "m1-3-u5-v002",
+            "sentence": "The class meeting is on Monday.",
+            "sentence_chinese": "班會在星期一。"
+          },
+          {
+            "id": "m1-3-u5-sv003",
+            "vocab_id": "m1-3-u5-v003",
+            "sentence": "Our group chat is at six on Tuesday.",
+            "sentence_chinese": "我們在星期二六點進行團體談話。"
+          },
+          {
+            "id": "m1-3-u5-sv004",
+            "vocab_id": "m1-3-u5-v004",
+            "sentence": "Is the party on Wednesday?",
+            "sentence_chinese": "派對是在星期三嗎？"
+          },
+          {
+            "id": "m1-3-u5-sv005",
+            "vocab_id": "m1-3-u5-v005",
+            "sentence": "The girls are playing basketball in the park now.",
+            "sentence_chinese": "那些女孩正在公園裡打籃球。"
+          },
+          {
+            "id": "m1-3-u5-sv006",
+            "vocab_id": "m1-3-u5-v006",
+            "sentence": "The school party is on Thursday.",
+            "sentence_chinese": "學校的派對在星期四。"
+          },
+          {
+            "id": "m1-3-u5-sv007",
+            "vocab_id": "m1-3-u5-v007",
+            "sentence": "The basketball game is on Friday afternoon.",
+            "sentence_chinese": "籃球比賽在星期五下午。"
+          },
+          {
+            "id": "m1-3-u5-sv008",
+            "vocab_id": "m1-3-u5-v008",
+            "sentence": "The game is at noon on Saturday.",
+            "sentence_chinese": "比賽在星期六中午。"
+          },
+          {
+            "id": "m1-3-u5-sv009",
+            "vocab_id": "m1-3-u5-v009",
+            "sentence": "Leo is making a card for his mom's birthday.",
+            "sentence_chinese": "Leo 正在為媽媽的生日做卡片。"
+          },
+          {
+            "id": "m1-3-u5-sv010",
+            "vocab_id": "m1-3-u5-v010",
+            "sentence": "We're preparing for a party now.",
+            "sentence_chinese": "我們正在準備一場派對。"
+          },
+          {
+            "id": "m1-3-u5-sv011",
+            "vocab_id": "m1-3-u5-v011",
+            "sentence": "Today is Sunday, and we're having lunch at home.",
+            "sentence_chinese": "今天是星期日，我們正在家裡吃午餐。"
+          },
+          {
+            "id": "m1-3-u5-sv012",
+            "vocab_id": "m1-3-u5-v012",
+            "sentence": "What day is the school show?",
+            "sentence_chinese": "學校的表演在星期幾？"
+          },
+          {
+            "id": "m1-3-u5-sv013",
+            "vocab_id": "m1-3-u5-v013",
+            "sentence": "Our family dinner is this weekend.",
+            "sentence_chinese": "我們家的聚餐在這個週末。"
+          },
+          {
+            "id": "m1-3-u5-sv014",
+            "vocab_id": "m1-3-u5-v014",
+            "sentence": "The birthday party is at noon.",
+            "sentence_chinese": "生日派對在中午。"
+          },
+          {
+            "id": "m1-3-u5-sv015",
+            "vocab_id": "m1-3-u5-v015",
+            "sentence": "I wake up at seven on school days.",
+            "sentence_chinese": "我上學日都在七點醒來。"
+          },
+          {
+            "id": "m1-3-u5-sv016",
+            "vocab_id": "m1-3-u5-v016",
+            "sentence": "What are you looking for under the bed?",
+            "sentence_chinese": "你正在床底下找什麼？"
+          },
+          {
+            "id": "m1-3-u5-sv017",
+            "vocab_id": "m1-3-u5-v017",
+            "sentence": "Hurry up! The game is at six.",
+            "sentence_chinese": "快一點！比賽在六點。"
+          },
+          {
+            "id": "m1-3-u5-sv018",
+            "vocab_id": "m1-3-u5-v018",
+            "sentence": "By the way, what time is your English class?",
+            "sentence_chinese": "順帶一提，你的英文課在幾點？"
+          },
+          {
+            "id": "m1-3-u5-sv019",
+            "vocab_id": "m1-3-u5-v019",
+            "sentence": "Is Mia joining the meeting right now?",
+            "sentence_chinese": "Mia 現在正在加入會議嗎？"
+          },
+          {
+            "id": "m1-3-u5-sv020",
+            "vocab_id": "m1-3-u5-v020",
+            "sentence": "Our group is meeting in the library right now.",
+            "sentence_chinese": "我們的團體正在圖書館開會。"
+          },
+          {
+            "id": "m1-3-u5-sv021",
+            "vocab_id": "m1-3-u5-v021",
+            "sentence": "Are the boys chatting in the hallway?",
+            "sentence_chinese": "那些男孩正在走廊上聊天嗎？"
+          },
+          {
+            "id": "m1-3-u5-sv022",
+            "vocab_id": "m1-3-u5-v022",
+            "sentence": "The meeting is at eight tonight.",
+            "sentence_chinese": "會議在今晚八點。"
+          },
+          {
+            "id": "m1-3-u5-sv023",
+            "vocab_id": "m1-3-u5-v023",
+            "sentence": "What time is the team meeting?",
+            "sentence_chinese": "團隊會議在幾點？"
+          },
+          {
+            "id": "m1-3-u5-sv024",
+            "vocab_id": "m1-3-u5-v024",
+            "sentence": "The meeting is at 4 p.m. on Thursday.",
+            "sentence_chinese": "會議在星期四下午四點。"
+          },
+          {
+            "id": "m1-3-u5-sv025",
+            "vocab_id": "m1-3-u5-v025",
+            "sentence": "Ben is writing about his life in the city.",
+            "sentence_chinese": "Ben 正在寫他在城市裡的生活。"
+          },
+          {
+            "id": "m1-3-u5-sv026",
+            "vocab_id": "m1-3-u5-v026",
+            "sentence": "Are you preparing dinner for your family?",
+            "sentence_chinese": "你正在為家人準備晚餐嗎？"
+          },
+          {
+            "id": "m1-3-u5-sv027",
+            "vocab_id": "m1-3-u5-v027",
+            "sentence": "It's nine o'clock, and everyone is in class.",
+            "sentence_chinese": "現在是九點鐘，大家都在上課。"
+          },
+          {
+            "id": "m1-3-u5-sv028",
+            "vocab_id": "m1-3-u5-v028",
+            "sentence": "Everyone is helping with the party now.",
+            "sentence_chinese": "大家現在都在幫忙籌備派對。"
+          },
+          {
+            "id": "m1-3-u5-sv029",
+            "vocab_id": "m1-3-u5-v029",
+            "sentence": "Our class is at 9 a.m. on Friday.",
+            "sentence_chinese": "我們的課在星期五上午九點。"
+          },
+          {
+            "id": "m1-3-u5-sv030",
+            "vocab_id": "m1-3-u5-v030",
+            "sentence": "My sister is taking pictures of the city now.",
+            "sentence_chinese": "我姊姊正在拍這座城市的照片。"
+          },
+          {
+            "id": "m1-3-u5-sv031",
+            "vocab_id": "m1-3-u5-v031",
+            "sentence": "What is your teacher saying to the class?",
+            "sentence_chinese": "你們老師正在對全班說什麼？"
+          },
+          {
+            "id": "m1-3-u5-sv032",
+            "vocab_id": "m1-3-u5-v032",
+            "sentence": "The sun is coming up now.",
+            "sentence_chinese": "太陽正在升起。"
+          },
+          {
+            "id": "m1-3-u5-sv033",
+            "vocab_id": "m1-3-u5-v033",
+            "sentence": "Look! The sun is rising over the hills.",
+            "sentence_chinese": "看！太陽正在小山上方升起。"
+          },
+          {
+            "id": "m1-3-u5-sv034",
+            "vocab_id": "m1-3-u5-v034",
+            "sentence": "The sun is shining through the window.",
+            "sentence_chinese": "陽光正透過窗戶照進來。"
+          },
+          {
+            "id": "m1-3-u5-sv035",
+            "vocab_id": "m1-3-u5-v035",
+            "sentence": "Mom and Dad are making dinner now.",
+            "sentence_chinese": "爸爸和媽媽正在準備晚餐。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "m1-3-u5-sp001",
+            "phrase_id": "m1-3-u5-p001",
+            "sentence": "I always wake up at six.",
+            "sentence_chinese": "我總是在六點醒來。"
+          },
+          {
+            "id": "m1-3-u5-sp002",
+            "phrase_id": "m1-3-u5-p002",
+            "sentence": "Helen is looking for her key in the living room.",
+            "sentence_chinese": "Helen 正在客廳裡找她的鑰匙。"
+          },
+          {
+            "id": "m1-3-u5-sp003",
+            "phrase_id": "m1-3-u5-p003",
+            "sentence": "Hurry up! We're late for class.",
+            "sentence_chinese": "快一點！我們上課遲到了。"
+          },
+          {
+            "id": "m1-3-u5-sp004",
+            "phrase_id": "m1-3-u5-p004",
+            "sentence": "Everything here is great. By the way, how is your father?",
+            "sentence_chinese": "這裡的一切都很好。順帶一提，你父親好嗎？"
+          },
+          {
+            "id": "m1-3-u5-sp005",
+            "phrase_id": "m1-3-u5-p005",
+            "sentence": "We have a group chat on Tuesday mornings.",
+            "sentence_chinese": "我們每週二早上進行團體談話。"
+          },
+          {
+            "id": "m1-3-u5-sp006",
+            "phrase_id": "m1-3-u5-p006",
+            "sentence": "The players are preparing for a basketball game.",
+            "sentence_chinese": "球員們正在為一場籃球比賽做準備。"
+          },
+          {
+            "id": "m1-3-u5-sp007",
+            "phrase_id": "m1-3-u5-p007",
+            "sentence": "Laura is on her way to the train station.",
+            "sentence_chinese": "Laura 在去火車站的路上。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "m1-3-u5-sg001",
+            "sentence": "The boys are looking for their basketball now.",
+            "sentence_chinese": "那些男孩正在找他們的籃球。"
+          },
+          {
+            "id": "m1-3-u5-sg002",
+            "sentence": "What time is the school meeting today?",
+            "sentence_chinese": "今天的學校會議在幾點？"
+          },
+          {
+            "id": "m1-3-u5-sg003",
+            "sentence": "My birthday party is on Sunday afternoon.",
+            "sentence_chinese": "我的生日派對在星期日下午。"
+          },
+          {
+            "id": "m1-3-u5-sg004",
+            "sentence": "Is your sister preparing dinner in the kitchen?",
+            "sentence_chinese": "你姊姊正在廚房準備晚餐嗎？"
+          },
+          {
+            "id": "m1-3-u5-sg005",
+            "sentence": "I am not talking on the phone now.",
+            "sentence_chinese": "我現在沒有在講電話。"
+          },
+          {
+            "id": "m1-3-u5-sg006",
+            "sentence": "The basketball game is at seven thirty.",
+            "sentence_chinese": "籃球比賽在七點半。"
+          },
+          {
+            "id": "m1-3-u5-sg007",
+            "sentence": "What are you doing in the living room?",
+            "sentence_chinese": "你正在客廳做什麼？"
+          },
+          {
+            "id": "m1-3-u5-sg008",
+            "sentence": "Everyone is helping Dad in the kitchen now.",
+            "sentence_chinese": "大家正在廚房裡幫爸爸的忙。"
+          },
+          {
+            "id": "m1-3-u5-sg009",
+            "sentence": "What day is the new group's first meeting?",
+            "sentence_chinese": "新團體的第一次會議在星期幾？"
+          },
+          {
+            "id": "m1-3-u5-sg010",
+            "sentence": "The students are drawing and chatting at the same time.",
+            "sentence_chinese": "學生們正在一邊畫畫，一邊聊天。"
+          },
+          {
+            "id": "m1-3-u5-sg011",
+            "sentence": "Our group chat is at noon on Monday.",
+            "sentence_chinese": "我們在星期一中午進行團體談話。"
+          },
+          {
+            "id": "m1-3-u5-sg012",
+            "sentence": "Who is playing basketball with your brother?",
+            "sentence_chinese": "誰正在和你哥哥打籃球？"
+          },
+          {
+            "id": "m1-3-u5-sg013",
+            "sentence": "It is six twenty-five in the morning.",
+            "sentence_chinese": "現在是早上六點二十五分。"
+          },
+          {
+            "id": "m1-3-u5-sg014",
+            "sentence": "The sun is rising behind the tall buildings.",
+            "sentence_chinese": "太陽正在那些高樓後方升起。"
+          },
+          {
+            "id": "m1-3-u5-sg015",
+            "sentence": "We play basketball at school on Fridays.",
+            "sentence_chinese": "我們每個星期五都在學校打籃球。"
+          },
+          {
+            "id": "m1-3-u5-sg016",
+            "sentence": "What are the students writing on the board?",
+            "sentence_chinese": "學生們正在黑板上寫什麼？"
+          },
+          {
+            "id": "m1-3-u5-sg017",
+            "sentence": "Mia isn't looking for her bag right now.",
+            "sentence_chinese": "Mia 現在沒有在找她的包包。"
+          },
+          {
+            "id": "m1-3-u5-sg018",
+            "sentence": "The bus is at a quarter to eight.",
+            "sentence_chinese": "公車在七點四十五分發車。"
+          },
+          {
+            "id": "m1-3-u5-sg019",
+            "sentence": "Is your dad taking pictures of the city?",
+            "sentence_chinese": "你爸爸正在拍這座城市的照片嗎？"
+          },
+          {
+            "id": "m1-3-u5-sg020",
+            "sentence": "They are walking to the meeting right now.",
+            "sentence_chinese": "他們正走路去開會。"
+          },
+          {
+            "id": "m1-3-u5-sg021",
+            "sentence": "Our music class is in the afternoon.",
+            "sentence_chinese": "我們的音樂課在下午。"
+          },
+          {
+            "id": "m1-3-u5-sg022",
+            "sentence": "What day is it where you are?",
+            "sentence_chinese": "你那裡今天是星期幾？"
+          },
+          {
+            "id": "m1-3-u5-sg023",
+            "sentence": "The girls are laughing and clapping right now.",
+            "sentence_chinese": "那些女孩正在一邊笑，一邊拍手。"
+          },
+          {
+            "id": "m1-3-u5-sg024",
+            "sentence": "We are not preparing for the party yet.",
+            "sentence_chinese": "我們還沒有在為派對做準備。"
+          },
+          {
+            "id": "m1-3-u5-sg025",
+            "sentence": "The game is at 9 a.m. on Saturday.",
+            "sentence_chinese": "比賽在星期六上午九點。"
+          },
+          {
+            "id": "m1-3-u5-sg026",
+            "sentence": "Are the children watching TV in the bedroom?",
+            "sentence_chinese": "孩子們正在臥室裡看電視嗎？"
+          },
+          {
+            "id": "m1-3-u5-sg027",
+            "sentence": "My dad wakes up at six every weekend.",
+            "sentence_chinese": "我爸爸每個週末都在六點醒來。"
+          },
+          {
+            "id": "m1-3-u5-sg028",
+            "sentence": "The sun is shining on the wet road.",
+            "sentence_chinese": "陽光正照在濕濕的路面上。"
+          },
+          {
+            "id": "m1-3-u5-sg029",
+            "sentence": "What are your friends doing on the court now?",
+            "sentence_chinese": "你的朋友們現在正在球場上做什麼？"
+          },
+          {
+            "id": "m1-3-u5-sg030",
+            "sentence": "The team meeting is at half past four.",
+            "sentence_chinese": "團隊會議在四點半。"
+          }
+        ]
+      },
+      "cloze_quiz": [
+        {
+          "id": "m1-3-u5-cq001",
+          "vocab_id": "m1-3-u5-v001",
+          "question": "The trip lasts seven days, from Monday through Sunday. That's one full ___.",
+          "options": [
+            "day",
+            "month",
+            "week",
+            "year"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "seven days 和 Monday through Sunday 表示連續七天，也就是一星期。month 是一個月，時間比一週長。",
+          "sentence_chinese": "這趟旅行從星期一到星期日，共七天，剛好一個星期。"
+        },
+        {
+          "id": "m1-3-u5-cq002",
+          "vocab_id": "m1-3-u5-v002",
+          "question": "The library is closed on Sunday and opens again the very next day. It opens on ___.",
+          "options": [
+            "Tuesday",
+            "Monday",
+            "Friday",
+            "Saturday"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "the very next day 指緊接著的隔天。星期日的隔天是 Monday，Tuesday 還要再晚一天。",
+          "sentence_chinese": "圖書館星期日休館，隔天重新開放，也就是星期一。"
+        },
+        {
+          "id": "m1-3-u5-cq003",
+          "vocab_id": "m1-3-u5-v003",
+          "question": "Our trip lasts three days, starting on Monday and ending on Wednesday. We visit the zoo on the middle day, ___.",
+          "options": [
+            "Monday",
+            "Wednesday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "the middle day 是三天行程的中間一天。Monday 是第一天，Wednesday 是最後一天，中間是 Tuesday。",
+          "sentence_chinese": "我們的旅行為期三天，星期一出發，星期三結束。我們在中間那天，也就是星期二去動物園。"
+        },
+        {
+          "id": "m1-3-u5-cq004",
+          "vocab_id": "m1-3-u5-v004",
+          "question": "The game is tomorrow, and tomorrow is Thursday. Today is ___.",
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Friday",
+            "Wednesday"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "tomorrow is Thursday 表示明天是星期四，因此今天是 Wednesday。Thursday 是明天。",
+          "sentence_chinese": "比賽在明天，而明天是星期四。今天是星期三。"
+        },
+        {
+          "id": "m1-3-u5-cq005",
+          "vocab_id": "m1-3-u5-v005",
+          "question": "The players bounce a ball as they run and throw it into a high basket to score. They're playing ___.",
+          "options": [
+            "basketball",
+            "soccer",
+            "baseball",
+            "tennis"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "bounce a ball 和 throw it into a high basket 描述運球、把球投進籃框得分，因此是 basketball。soccer 是把球踢進球門得分。",
+          "sentence_chinese": "球員們一邊跑一邊運球，再把球投進高處的籃框得分。他們正在打籃球。"
+        },
+        {
+          "id": "m1-3-u5-cq006",
+          "vocab_id": "m1-3-u5-v006",
+          "question": "Today is Tuesday. My piano class is two days from today, on ___.",
+          "options": [
+            "Wednesday",
+            "Friday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "two days from today 指今天之後兩天。從星期二往後數，星期三是第一天，Thursday 是第二天。",
+          "sentence_chinese": "今天是星期二。我的鋼琴課在兩天後，也就是星期四。"
+        },
+        {
+          "id": "m1-3-u5-cq007",
+          "vocab_id": "m1-3-u5-v007",
+          "question": "Mia's birthday is on Saturday. Her friends are giving her a card one day early, on ___.",
+          "options": [
+            "Thursday",
+            "Saturday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "one day early 表示比星期六提早一天，所以是 Friday。Saturday 是生日當天。",
+          "sentence_chinese": "Mia 的生日在星期六。她的朋友們提前一天，也就是星期五送她卡片。"
+        },
+        {
+          "id": "m1-3-u5-cq008",
+          "vocab_id": "m1-3-u5-v008",
+          "question": "It is Friday evening. Dad says, \"Let's go to the zoo tomorrow.\" We are going on ___.",
+          "options": [
+            "Thursday",
+            "Friday",
+            "Sunday",
+            "Saturday"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "Dad 在星期五晚上說 tomorrow，指星期五的下一天 Saturday。Sunday 是再下一天。",
+          "sentence_chinese": "現在是星期五晚上。爸爸說：「我們明天去動物園吧。」所以我們星期六要去。"
+        },
+        {
+          "id": "m1-3-u5-cq009",
+          "vocab_id": "m1-3-u5-v009",
+          "question": "May 6 is the date I was born. That's why I celebrate my ___ on May 6 every year.",
+          "options": [
+            "birthday",
+            "graduation",
+            "wedding",
+            "first day of school"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "the date I was born 指出生的日期，每年在這天慶祝的是 birthday。graduation 是畢業，和出生日期無關。",
+          "sentence_chinese": "5 月 6 日是我出生的日期，所以我每年都在 5 月 6 日慶祝生日。"
+        },
+        {
+          "id": "m1-3-u5-cq010",
+          "vocab_id": "m1-3-u5-v010",
+          "question": "We're getting together to celebrate Nina's birthday. There will be cake and games, with no schoolwork. We're having a ___.",
+          "options": [
+            "test",
+            "class",
+            "practice",
+            "party"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "celebrate Nina's birthday、cake 和 games 是生日派對的線索。practice 指練習或訓練，並非這次聚會的目的。",
+          "sentence_chinese": "我們要聚在一起慶祝 Nina 的生日。會有蛋糕和遊戲，沒有課業。我們要辦一場派對。"
+        },
+        {
+          "id": "m1-3-u5-cq011",
+          "vocab_id": "m1-3-u5-v011",
+          "question": "The fair is two days after Friday. It's on ___.",
+          "options": [
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "從 Friday 往後數兩天，先到 Saturday，再到 Sunday。",
+          "sentence_chinese": "園遊會在星期五的兩天後，也就是星期日。"
+        },
+        {
+          "id": "m1-3-u5-cq012",
+          "vocab_id": "m1-3-u5-v012",
+          "question": "A ___ has 24 hours. There are seven of them in a week.",
+          "options": [
+            "minute",
+            "day",
+            "month",
+            "year"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "24 hours 和 a week has seven 都指出答案為 day。minute 只有 60 秒。",
+          "sentence_chinese": "一天有 24 小時，一星期有七天。"
+        },
+        {
+          "id": "m1-3-u5-cq013",
+          "vocab_id": "m1-3-u5-v013",
+          "question": "After school on Friday, we get two full days off, Saturday and Sunday. We call those two days the ___.",
+          "options": [
+            "weekend",
+            "week",
+            "school year",
+            "lunch break"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "題目說的是 Saturday and Sunday 這兩天，合起來是 weekend。整個 week 則有七天。",
+          "sentence_chinese": "星期五放學後，我們有星期六和星期日兩整天的假。我們稱這兩天為週末。"
+        },
+        {
+          "id": "m1-3-u5-cq014",
+          "vocab_id": "m1-3-u5-v014",
+          "question": "It's 12:00 in the middle of the day. It's ___, and we're just starting lunch.",
+          "options": [
+            "sunrise",
+            "noon",
+            "midnight",
+            "sunset"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "12:00 搭配 in the middle of the day 指中午 noon。midnight 雖然也是十二點，但在半夜。",
+          "sentence_chinese": "現在是一天正中間的十二點。現在是中午，我們正要開始吃午餐。"
+        },
+        {
+          "id": "m1-3-u5-cq015",
+          "vocab_id": "m1-3-u5-v015",
+          "question": "My alarm rings at 6:30 every morning. That's when I stop sleeping and open my eyes. I ___ at that time.",
+          "options": [
+            "fall asleep",
+            "wake up",
+            "eat lunch",
+            "go to bed"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "stop sleeping and open my eyes 表示醒來，用 wake up。fall asleep 則是開始睡著。",
+          "sentence_chinese": "我的鬧鐘每天早上六點半響。我在那一刻睜開眼睛，醒了過來。"
+        },
+        {
+          "id": "m1-3-u5-cq016",
+          "vocab_id": "m1-3-u5-v016",
+          "question": "My key is missing. I'm going to ___ it by checking under the bed and behind the door until I find it.",
+          "options": [
+            "look at",
+            "look after",
+            "look for",
+            "look like"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "missing 和 until I find it 說明鑰匙還沒找到，用 look for 表示尋找。look at 表示看著眼前的東西。",
+          "sentence_chinese": "我的鑰匙不見了。我要到床底和門後找它，直到找到為止。"
+        },
+        {
+          "id": "m1-3-u5-cq017",
+          "vocab_id": "m1-3-u5-v017",
+          "question": "The bus leaves in one minute. My brother is walking too slowly. To tell him to move faster, I say, \"___\"",
+          "options": [
+            "Hurry up.",
+            "Slow down.",
+            "Sit down.",
+            "Go to sleep."
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "one minute 和 move faster 表示要催對方加快腳步，可以說「Hurry up.」。如果說「Slow down.」，就是在請對方放慢速度。",
+          "sentence_chinese": "公車再一分鐘就要開了，我弟弟走得太慢。為了叫他加快腳步，我說：「快一點。」"
+        },
+        {
+          "id": "m1-3-u5-cq018",
+          "vocab_id": "m1-3-u5-v018",
+          "question": "Thanks for telling me about the game. ___, I have a question about something else. Where did you get that backpack?",
+          "options": [
+            "By the way",
+            "For example",
+            "As a result",
+            "In other words"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "a question about something else 和 backpack 顯示說話者從比賽轉到另一個話題，用 By the way。For example 則用來舉出前面那件事的例子。",
+          "sentence_chinese": "謝謝你告訴我比賽的事。順帶一提，我想問另一件事。你在哪裡買到那個背包的？"
+        },
+        {
+          "id": "m1-3-u5-cq019",
+          "vocab_id": "m1-3-u5-v019",
+          "question": "The art club already has ten members. I want to be its eleventh member, so I'm going to ___ the club.",
+          "options": [
+            "start",
+            "join",
+            "leave",
+            "close"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "be its eleventh member 表示要成為第十一位成員，所以用 join。社團已經有十位成員，start 是創立新的社團。",
+          "sentence_chinese": "美術社已經有十位成員。我想成為第十一位，所以我要加入這個社團。"
+        },
+        {
+          "id": "m1-3-u5-cq020",
+          "vocab_id": "m1-3-u5-v020",
+          "question": "The teacher divides our class of 28 into teams of four. Each ___ has four students and makes one poster.",
+          "options": [
+            "pair",
+            "class",
+            "school",
+            "group"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "teams of four 指四人一組，因此用 group。pair 只有兩人，而題目的整班有 28 人。",
+          "sentence_chinese": "老師把我們班的 28 位學生分成四人一組。每一組有四位學生，做一張海報。"
+        },
+        {
+          "id": "m1-3-u5-cq021",
+          "vocab_id": "m1-3-u5-v021",
+          "question": "Mia and I took turns talking about our pets just for fun. We had a friendly ___.",
+          "options": [
+            "speech",
+            "chat",
+            "race",
+            "concert"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "took turns talking 和 just for fun 描述兩人為了好玩而輪流說話，所以是 chat。speech 通常是一個人對聽眾發表演說。",
+          "sentence_chinese": "Mia 和我輪流聊自己的寵物，純粹是聊好玩的。我們愉快地聊了一會兒。"
+        },
+        {
+          "id": "m1-3-u5-cq022",
+          "vocab_id": "m1-3-u5-v022",
+          "question": "It's Monday afternoon. I'll call you at eight this evening. I'll call you ___.",
+          "options": [
+            "tomorrow",
+            "yesterday",
+            "tonight",
+            "this morning"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "this evening 指今天晚上，用 tonight。tomorrow 指隔天。",
+          "sentence_chinese": "現在是星期一下午。我今天晚上八點會打給你，所以我們今晚再聊。"
+        },
+        {
+          "id": "m1-3-u5-cq023",
+          "vocab_id": "m1-3-u5-v023",
+          "question": "The club members will sit down together to talk about the trip and vote on the plan. They're having a ___.",
+          "options": [
+            "race",
+            "meeting",
+            "party",
+            "test"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "sit down together、talk about the trip 和 vote on the plan 表示成員集體討論並決定事情，所以是 meeting。party 主要是慶祝或交際。",
+          "sentence_chinese": "社團成員會一起坐下來討論旅行，並投票決定計畫。他們要開會。"
+        },
+        {
+          "id": "m1-3-u5-cq024",
+          "vocab_id": "m1-3-u5-v024",
+          "question": "The TV news starts at seven in the evening. Our 12-hour clock shows '7:00 ___' when it starts.",
+          "options": [
+            "a.m.",
+            "p.m.",
+            "min.",
+            "sec."
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "seven in the evening 是晚上七點，十二小時制寫作「7:00 p.m.」。a.m. 用於上午或凌晨，min. 和 sec. 分別是分鐘和秒的縮寫。",
+          "sentence_chinese": "電視新聞在晚上七點開始。節目開始時，我們的十二小時制時鐘顯示「7:00 p.m.」。"
+        },
+        {
+          "id": "m1-3-u5-cq025",
+          "vocab_id": "m1-3-u5-v025",
+          "question": "Grandma's book starts with the day she was born. It tells about her childhood, her work, and her old age. It's the story of her whole ___.",
+          "options": [
+            "life",
+            "job",
+            "birthday",
+            "weekend"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "從 the day she was born 一直寫到 her old age，涵蓋奶奶一生的不同階段，答案是 life。job 只能指她從事的工作。",
+          "sentence_chinese": "奶奶的書從她出生的那天寫起，談到她的童年、工作和晚年。這是她一生的故事。"
+        },
+        {
+          "id": "m1-3-u5-cq026",
+          "vocab_id": "m1-3-u5-v026",
+          "question": "The guests haven't arrived yet. Before they come, we need to get the room, food, and music ready. We have an hour to ___ everything for them.",
+          "options": [
+            "taste",
+            "lend",
+            "prepare",
+            "sell"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "get the room, food, and music ready 是把東西準備好，因此用 prepare。taste 只適用於可以品嘗的食物。",
+          "sentence_chinese": "客人還沒到。在他們來之前，我們要把房間、食物和音樂準備好。我們有一小時準備一切。"
+        },
+        {
+          "id": "m1-3-u5-cq027",
+          "vocab_id": "m1-3-u5-v027",
+          "question": "It's nine ___ sharp. The clock reads 9:00, and the minute hand is on 12.",
+          "options": [
+            "thirty",
+            "fifteen",
+            "forty-five",
+            "o'clock"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "9:00 和分針指到 12 表示九點整，說 nine o'clock。nine thirty 則是九點半。",
+          "sentence_chinese": "現在是九點整。時鐘顯示 9:00，分針指著 12。"
+        },
+        {
+          "id": "m1-3-u5-cq028",
+          "vocab_id": "m1-3-u5-v028",
+          "question": "All 30 students in the class get a pencil. No student is left out. ___ gets one.",
+          "options": [
+            "Everyone",
+            "No one",
+            "Only our teacher",
+            "Only one student"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "All 30 和 No student is left out 都表示班上每位學生都有拿到，因此選 Everyone。Only one student 則只有一個人。",
+          "sentence_chinese": "全班 30 位學生都拿到一枝鉛筆。每一位都有拿到，沒有漏掉任何人。"
+        },
+        {
+          "id": "m1-3-u5-cq029",
+          "vocab_id": "m1-3-u5-v029",
+          "question": "My alarm shows '5:00 ___' for five in the morning. It uses a 12-hour clock.",
+          "options": [
+            "p.m.",
+            "min.",
+            "sec.",
+            "a.m."
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "five in the morning 是早上五點，十二小時制寫成「5:00 a.m.」。p.m. 則是下午或晚上。",
+          "sentence_chinese": "鬧鐘用十二小時制，早上五點顯示「5:00 a.m.」。"
+        },
+        {
+          "id": "m1-3-u5-cq030",
+          "vocab_id": "m1-3-u5-v030",
+          "question": "We moved to a big ___ with a million people, many tall buildings, and hundreds of streets.",
+          "options": [
+            "city",
+            "village",
+            "park",
+            "farm"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "a million people、many tall buildings 和 hundreds of streets 描述人口與規模都很大的城市 city。village 是小村落。",
+          "sentence_chinese": "我們搬到一座大城市，那裡有一百萬人口、許多高樓和幾百條街道。"
+        },
+        {
+          "id": "m1-3-u5-cq031",
+          "vocab_id": "m1-3-u5-v031",
+          "question": "I heard my sister's voice on the phone, but I couldn't hear her words clearly. What did she ___?",
+          "options": [
+            "say",
+            "write",
+            "type",
+            "draw"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "voice on the phone 和 hear her words 表示想知道她口頭說了什麼，選 say。write 是用筆寫。",
+          "sentence_chinese": "我聽到了姊姊在電話裡的聲音，但沒聽清楚她說的話。她說了什麼？"
+        },
+        {
+          "id": "m1-3-u5-cq032",
+          "vocab_id": "m1-3-u5-v032",
+          "question": "The star that gives Earth light and keeps us warm in the daytime is the ___.",
+          "options": [
+            "moon",
+            "cloud",
+            "streetlight",
+            "sun"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "the star 和 in the daytime 指白天照亮地球的太陽 sun。moon 並非恆星。",
+          "sentence_chinese": "白天照亮地球、帶給我們溫暖的那顆恆星就是太陽。"
+        },
+        {
+          "id": "m1-3-u5-cq033",
+          "vocab_id": "m1-3-u5-v033",
+          "question": "I pour more water into the tank. The water level will ___. It will go from 20 cm up to 30 cm.",
+          "options": [
+            "fall",
+            "stay the same",
+            "rise",
+            "freeze"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "from 20 cm up to 30 cm 表示水位上升，用 rise。fall 指向下，方向相反。",
+          "sentence_chinese": "我把更多水倒進水箱。水位會上升，從 20 公分升到 30 公分。"
+        },
+        {
+          "id": "m1-3-u5-cq034",
+          "vocab_id": "m1-3-u5-v034",
+          "question": "When I press this button, my flashlight will ___ brightly. I use its light to see the stairs.",
+          "options": [
+            "shake",
+            "beep",
+            "shine",
+            "spin"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "brightly 和 use its light 表示手電筒會發光，用 shine。beep 指發出嗶聲。",
+          "sentence_chinese": "按下這個按鈕，手電筒就會發出亮光。我靠它的光看清楚樓梯。"
+        },
+        {
+          "id": "m1-3-u5-cq035",
+          "vocab_id": "m1-3-u5-v035",
+          "question": "It's 7 p.m. We already had breakfast and lunch. Now it's time for our main evening meal, ___.",
+          "options": [
+            "breakfast",
+            "dinner",
+            "lunch",
+            "dessert"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "7 p.m. 和 main evening meal 指晚餐 dinner。dessert 是餐後甜點。",
+          "sentence_chinese": "現在是晚上七點。我們已經吃過早餐和午餐，接下來要吃晚上這一餐，也就是晚餐。"
+        }
+      ]
+    }
+  }
+}

@@ -1105,6 +1105,274 @@
       ]
     },
     {
+      "file": "data/大寮/m1-3-u5.json",
+      "unit": "m1-3-u5",
+      "vocab_count": 35,
+      "phrase_count": 7,
+      "groups": [
+        {
+          "option_group": "meaning-m1-3-u5-wake-up",
+          "members": [
+            {
+              "id": "m1-3-u5-v015",
+              "word": "wake up",
+              "chinese": "醒來"
+            },
+            {
+              "id": "m1-3-u5-p001",
+              "word": "wake up",
+              "chinese": "醒來"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "meaning-m1-3-u5-look-for",
+          "members": [
+            {
+              "id": "m1-3-u5-v016",
+              "word": "look for",
+              "chinese": "尋找"
+            },
+            {
+              "id": "m1-3-u5-p002",
+              "word": "look for",
+              "chinese": "尋找"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "meaning-m1-3-u5-hurry-up",
+          "members": [
+            {
+              "id": "m1-3-u5-v017",
+              "word": "Hurry up.",
+              "chinese": "快一點。"
+            },
+            {
+              "id": "m1-3-u5-p003",
+              "word": "Hurry up.",
+              "chinese": "快一點。"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "meaning-m1-3-u5-by-the-way",
+          "members": [
+            {
+              "id": "m1-3-u5-v018",
+              "word": "by the way",
+              "chinese": "順帶一提"
+            },
+            {
+              "id": "m1-3-u5-p004",
+              "word": "by the way",
+              "chinese": "順帶一提"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "meaning-m1-3-u5-chat",
+          "members": [
+            {
+              "id": "m1-3-u5-v021",
+              "word": "chat",
+              "chinese": "談話"
+            },
+            {
+              "id": "m1-3-u5-p005",
+              "word": "group chat",
+              "chinese": "團體談話"
+            }
+          ],
+          "reasons": [
+            "談話的意思涵蓋團體談話"
+          ]
+        },
+        {
+          "option_group": "meaning-m1-3-u5-prepare",
+          "members": [
+            {
+              "id": "m1-3-u5-v026",
+              "word": "prepare",
+              "chinese": "準備"
+            },
+            {
+              "id": "m1-3-u5-p006",
+              "word": "prepare for",
+              "chinese": "準備……"
+            }
+          ],
+          "reasons": [
+            "單獨的中譯無法區分動詞與片語"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "data/大寮/m1-3-u6.json",
+      "unit": "m1-3-u6",
+      "vocab_count": 36,
+      "phrase_count": 7,
+      "groups": [
+        {
+          "option_group": "school-play-area",
+          "members": [
+            {
+              "id": "m1-3-u6-v002",
+              "word": "sports field",
+              "chinese": "運動場、操場"
+            },
+            {
+              "id": "m1-3-u6-v006",
+              "word": "playground",
+              "chinese": "遊樂場"
+            }
+          ],
+          "reasons": [
+            "校園情境中，「操場」與「遊樂場」有語意重疊"
+          ]
+        },
+        {
+          "option_group": "show-someone-around",
+          "members": [
+            {
+              "id": "m1-3-u6-v013",
+              "word": "show ... around",
+              "chinese": "帶……參觀"
+            },
+            {
+              "id": "m1-3-u6-p002",
+              "word": "show ... around",
+              "chinese": "帶……參觀"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "exercise",
+          "members": [
+            {
+              "id": "m1-3-u6-v016",
+              "word": "work out",
+              "chinese": "鍛鍊身體"
+            },
+            {
+              "id": "m1-3-u6-p003",
+              "word": "work out",
+              "chinese": "鍛鍊身體"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "after-school",
+          "members": [
+            {
+              "id": "m1-3-u6-v017",
+              "word": "after school",
+              "chinese": "放學後"
+            },
+            {
+              "id": "m1-3-u6-p004",
+              "word": "after school",
+              "chinese": "放學後"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "large-quantity",
+          "members": [
+            {
+              "id": "m1-3-u6-v018",
+              "word": "large",
+              "chinese": "大的、大量的"
+            },
+            {
+              "id": "m1-3-u6-v033",
+              "word": "a lot of",
+              "chinese": "許多的"
+            }
+          ],
+          "reasons": [
+            "large 的「大量的」與 a lot of 的「許多的」詞義重疊"
+          ]
+        },
+        {
+          "option_group": "worry",
+          "members": [
+            {
+              "id": "m1-3-u6-v023",
+              "word": "worry",
+              "chinese": "擔心"
+            },
+            {
+              "id": "m1-3-u6-p007",
+              "word": "worry about",
+              "chinese": "擔心"
+            }
+          ],
+          "reasons": [
+            "兩項都譯為「擔心」"
+          ]
+        },
+        {
+          "option_group": "find-ones-feet",
+          "members": [
+            {
+              "id": "m1-3-u6-v030",
+              "word": "find one's feet",
+              "chinese": "適應新環境"
+            },
+            {
+              "id": "m1-3-u6-p005",
+              "word": "find one's feet",
+              "chinese": "適應新環境"
+            }
+          ],
+          "reasons": [
+            "字詞表與片語表收錄相同片語"
+          ]
+        },
+        {
+          "option_group": "thinking",
+          "members": [
+            {
+              "id": "m1-3-u6-v032",
+              "word": "think",
+              "chinese": "想起、思考、認為"
+            },
+            {
+              "id": "m1-3-u6-p006",
+              "word": "think about",
+              "chinese": "考慮、思考、想起"
+            }
+          ],
+          "reasons": [
+            "兩項都可譯為「思考」或「想起」"
+          ]
+        }
+      ]
+    },
+    {
       "file": "data/左營哥哥/m3-1-u1.json",
       "unit": "m3-1-u1",
       "vocab_count": 28,

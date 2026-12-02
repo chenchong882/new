@@ -1,0 +1,2091 @@
+{
+  "units": {
+    "m1-3-u6": {
+      "title": "U6",
+      "grammar_tags": [
+        "There be 存在句",
+        "可數與不可數名詞",
+        "數量詞與單位量詞",
+        "疑問詞問句"
+      ],
+      "vocab": [
+        {
+          "id": "m1-3-u6-v001",
+          "word": "gate",
+          "part_of_speech": "名",
+          "chinese": "大門",
+          "sentence": "There is a big tree by the school gate.",
+          "sentence_chinese": "學校大門旁有一棵大樹。"
+        },
+        {
+          "id": "m1-3-u6-v002",
+          "word": "sports field",
+          "part_of_speech": "名",
+          "chinese": "運動場、操場",
+          "sentence": "There is a sports field behind the gym.",
+          "sentence_chinese": "體育館後方有一座運動場。",
+          "option_group": "school-play-area"
+        },
+        {
+          "id": "m1-3-u6-v003",
+          "word": "basketball court",
+          "part_of_speech": "名",
+          "chinese": "籃球場",
+          "sentence": "There are two basketball courts at our school.",
+          "sentence_chinese": "我們學校有兩座籃球場。"
+        },
+        {
+          "id": "m1-3-u6-v004",
+          "word": "restroom",
+          "part_of_speech": "名",
+          "chinese": "廁所",
+          "sentence": "Is there a restroom near the library?",
+          "sentence_chinese": "圖書館附近有廁所嗎？"
+        },
+        {
+          "id": "m1-3-u6-v005",
+          "word": "library",
+          "part_of_speech": "名",
+          "chinese": "圖書館",
+          "sentence": "There are many books in the school library.",
+          "sentence_chinese": "學校圖書館裡有許多書。"
+        },
+        {
+          "id": "m1-3-u6-v006",
+          "word": "playground",
+          "part_of_speech": "名",
+          "chinese": "遊樂場",
+          "sentence": "There is a new playground next to our school.",
+          "sentence_chinese": "我們學校旁有一座新的遊樂場。",
+          "option_group": "school-play-area"
+        },
+        {
+          "id": "m1-3-u6-v007",
+          "word": "swing",
+          "part_of_speech": "名",
+          "chinese": "鞦韆",
+          "sentence": "There are two swings in the playground.",
+          "sentence_chinese": "遊樂場裡有兩座鞦韆。"
+        },
+        {
+          "id": "m1-3-u6-v008",
+          "word": "slide",
+          "part_of_speech": "名",
+          "chinese": "滑梯",
+          "sentence": "There is a slide next to the swings.",
+          "sentence_chinese": "鞦韆旁有一座滑梯。"
+        },
+        {
+          "id": "m1-3-u6-v009",
+          "word": "garden",
+          "part_of_speech": "名",
+          "chinese": "花園",
+          "sentence": "There are many flowers in the garden.",
+          "sentence_chinese": "花園裡有許多花。"
+        },
+        {
+          "id": "m1-3-u6-v010",
+          "word": "seesaw",
+          "part_of_speech": "名",
+          "chinese": "蹺蹺板",
+          "sentence": "Is there a seesaw behind the slide?",
+          "sentence_chinese": "滑梯後方有蹺蹺板嗎？"
+        },
+        {
+          "id": "m1-3-u6-v011",
+          "word": "basket",
+          "part_of_speech": "名",
+          "chinese": "籃子",
+          "sentence": "There are some sandwiches in the basket.",
+          "sentence_chinese": "籃子裡有一些三明治。"
+        },
+        {
+          "id": "m1-3-u6-v012",
+          "word": "rest",
+          "part_of_speech": "名／動",
+          "chinese": "休息",
+          "sentence": "Let's take a rest under the tree.",
+          "sentence_chinese": "我們到樹下休息一下吧。"
+        },
+        {
+          "id": "m1-3-u6-v013",
+          "word": "show ... around",
+          "part_of_speech": "片",
+          "chinese": "帶……參觀",
+          "sentence": "Mia can show you around our school.",
+          "sentence_chinese": "Mia 可以帶你參觀我們學校。",
+          "option_group": "show-someone-around"
+        },
+        {
+          "id": "m1-3-u6-v014",
+          "word": "building",
+          "part_of_speech": "名",
+          "chinese": "建築物",
+          "sentence": "There are three school buildings near the gate.",
+          "sentence_chinese": "大門附近有三棟校舍。"
+        },
+        {
+          "id": "m1-3-u6-v015",
+          "word": "gym",
+          "part_of_speech": "名",
+          "chinese": "體育館",
+          "sentence": "There is a gym next to the sports field.",
+          "sentence_chinese": "運動場旁有一座體育館。"
+        },
+        {
+          "id": "m1-3-u6-v016",
+          "word": "work out",
+          "part_of_speech": "片",
+          "chinese": "鍛鍊身體",
+          "sentence": "Leo and I work out in the gym.",
+          "sentence_chinese": "Leo 和我在體育館鍛鍊身體。",
+          "option_group": "exercise"
+        },
+        {
+          "id": "m1-3-u6-v017",
+          "word": "after school",
+          "part_of_speech": "片",
+          "chinese": "放學後",
+          "sentence": "We play basketball in the gym after school.",
+          "sentence_chinese": "放學後我們在體育館打籃球。",
+          "option_group": "after-school"
+        },
+        {
+          "id": "m1-3-u6-v018",
+          "word": "large",
+          "part_of_speech": "形",
+          "chinese": "大的、大量的",
+          "sentence": "There is a large shelf outside our classroom.",
+          "sentence_chinese": "我們教室外面有一個大架子。",
+          "option_group": "large-quantity"
+        },
+        {
+          "id": "m1-3-u6-v019",
+          "word": "classmate",
+          "part_of_speech": "名",
+          "chinese": "同班同學",
+          "sentence": "My classmates and I play on the sports field.",
+          "sentence_chinese": "我和同班同學在運動場上玩。"
+        },
+        {
+          "id": "m1-3-u6-v020",
+          "word": "put",
+          "part_of_speech": "動",
+          "chinese": "放置",
+          "sentence": "Please put your lunch on the shelf.",
+          "sentence_chinese": "請把你的午餐放在架子上。"
+        },
+        {
+          "id": "m1-3-u6-v021",
+          "word": "shelf",
+          "part_of_speech": "名",
+          "chinese": "架子",
+          "sentence": "There are some books on the top shelf.",
+          "sentence_chinese": "最上層的架子上有一些書。"
+        },
+        {
+          "id": "m1-3-u6-v022",
+          "word": "outside",
+          "part_of_speech": "介／副",
+          "chinese": "在……外面、在室外",
+          "sentence": "There are two baskets outside the door.",
+          "sentence_chinese": "門外有兩個籃子。"
+        },
+        {
+          "id": "m1-3-u6-v023",
+          "word": "worry",
+          "part_of_speech": "動",
+          "chinese": "擔心",
+          "sentence": "Don't worry. There is a restroom near here.",
+          "sentence_chinese": "別擔心。這附近有廁所。",
+          "option_group": "worry"
+        },
+        {
+          "id": "m1-3-u6-v024",
+          "word": "wear",
+          "part_of_speech": "動",
+          "chinese": "穿、戴",
+          "sentence": "We wear our school hats on the sports field.",
+          "sentence_chinese": "我們在運動場上戴著學校的帽子。"
+        },
+        {
+          "id": "m1-3-u6-v025",
+          "word": "still",
+          "part_of_speech": "副",
+          "chinese": "仍然",
+          "sentence": "There are still some people in the gym.",
+          "sentence_chinese": "體育館裡還有一些人。"
+        },
+        {
+          "id": "m1-3-u6-v026",
+          "word": "find",
+          "part_of_speech": "動",
+          "chinese": "找到、發現",
+          "sentence": "I can't find my lunch bag.",
+          "sentence_chinese": "我找不到我的午餐袋。"
+        },
+        {
+          "id": "m1-3-u6-v027",
+          "word": "feet",
+          "part_of_speech": "名",
+          "chinese": "腳（foot 的複數）",
+          "sentence": "Put both feet on the floor.",
+          "sentence_chinese": "把雙腳放在地板上。"
+        },
+        {
+          "id": "m1-3-u6-v028",
+          "word": "hungry",
+          "part_of_speech": "形",
+          "chinese": "飢餓的",
+          "sentence": "There are two sandwiches for the hungry children.",
+          "sentence_chinese": "有兩個三明治要給肚子餓的孩子。"
+        },
+        {
+          "id": "m1-3-u6-v029",
+          "word": "sandwich",
+          "part_of_speech": "名",
+          "chinese": "三明治",
+          "sentence": "Is there a sandwich in your lunch bag?",
+          "sentence_chinese": "你的午餐袋裡有三明治嗎？"
+        },
+        {
+          "id": "m1-3-u6-v030",
+          "word": "find one's feet",
+          "part_of_speech": "片",
+          "chinese": "適應新環境",
+          "sentence": "A friendly classmate can help you find your feet.",
+          "sentence_chinese": "友善的同班同學可以幫助你適應新環境。",
+          "option_group": "find-ones-feet"
+        },
+        {
+          "id": "m1-3-u6-v031",
+          "word": "meaning",
+          "part_of_speech": "名",
+          "chinese": "意思、意義",
+          "sentence": "Do you know the meaning of this word?",
+          "sentence_chinese": "你知道這個字的意思嗎？"
+        },
+        {
+          "id": "m1-3-u6-v032",
+          "word": "think",
+          "part_of_speech": "動",
+          "chinese": "想起、思考、認為",
+          "sentence": "I think there are two gyms near our school.",
+          "sentence_chinese": "我覺得我們學校附近有兩座體育館。",
+          "option_group": "thinking"
+        },
+        {
+          "id": "m1-3-u6-v033",
+          "word": "a lot of",
+          "part_of_speech": "片",
+          "chinese": "許多的",
+          "sentence": "There are a lot of people outside the building.",
+          "sentence_chinese": "那棟建築物外面有很多人。",
+          "option_group": "large-quantity"
+        },
+        {
+          "id": "m1-3-u6-v034",
+          "word": "thing",
+          "part_of_speech": "名",
+          "chinese": "事、物",
+          "sentence": "There are many things in my schoolbag.",
+          "sentence_chinese": "我書包裡有許多東西。"
+        },
+        {
+          "id": "m1-3-u6-v035",
+          "word": "however",
+          "part_of_speech": "副",
+          "chinese": "然而",
+          "sentence": "The gym is large. However, there aren't any windows.",
+          "sentence_chinese": "體育館很大，不過沒有窗戶。"
+        },
+        {
+          "id": "m1-3-u6-v036",
+          "word": "friendly",
+          "part_of_speech": "形",
+          "chinese": "友善的",
+          "sentence": "There is a friendly dog near the gate.",
+          "sentence_chinese": "大門附近有一隻友善的狗。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "m1-3-u6-p001",
+          "phrase": "go for a walk",
+          "chinese": "去散步",
+          "sentence": "Let's go for a walk near the sports field.",
+          "sentence_chinese": "我們去運動場附近散散步吧。"
+        },
+        {
+          "id": "m1-3-u6-p002",
+          "phrase": "show ... around",
+          "chinese": "帶……參觀",
+          "sentence": "Can you show me around the school?",
+          "sentence_chinese": "你可以帶我參觀這所學校嗎？",
+          "option_group": "show-someone-around"
+        },
+        {
+          "id": "m1-3-u6-p003",
+          "phrase": "work out",
+          "chinese": "鍛鍊身體",
+          "sentence": "We work out at the gym on Fridays.",
+          "sentence_chinese": "我們每週五在體育館鍛鍊身體。",
+          "option_group": "exercise"
+        },
+        {
+          "id": "m1-3-u6-p004",
+          "phrase": "after school",
+          "chinese": "放學後",
+          "sentence": "There are many students in the gym after school.",
+          "sentence_chinese": "放學後體育館裡有許多學生。",
+          "option_group": "after-school"
+        },
+        {
+          "id": "m1-3-u6-p005",
+          "phrase": "find one's feet",
+          "chinese": "適應新環境",
+          "sentence": "A new student may need time to find their feet.",
+          "sentence_chinese": "新同學可能需要時間適應新環境。",
+          "option_group": "find-ones-feet"
+        },
+        {
+          "id": "m1-3-u6-p006",
+          "phrase": "think about",
+          "chinese": "考慮、思考、想起",
+          "sentence": "Think about your answer before you speak.",
+          "sentence_chinese": "開口前先想一下你的答案。",
+          "option_group": "thinking"
+        },
+        {
+          "id": "m1-3-u6-p007",
+          "phrase": "worry about",
+          "chinese": "擔心",
+          "sentence": "Don't worry about the test.",
+          "sentence_chinese": "別擔心那場考試。",
+          "option_group": "worry"
+        }
+      ],
+      "grammar": {
+        "tips": [
+          {
+            "label": "某地有什麼",
+            "text": "用 There is／are 介紹某地有某人或某物。說某人擁有某物時，用主詞 + have／has。"
+          },
+          {
+            "label": "先看後面的名詞",
+            "text": "單數可數名詞或不可數名詞用 is。複數名詞用 are。"
+          },
+          {
+            "label": "否定的寫法",
+            "text": "not 放在 is／are 後面。not any 和 no 都可表示數量為零，例如 There aren't any books 或 There are no books。"
+          },
+          {
+            "label": "Is there／Are there 問答",
+            "text": "把 is／are 移到 there 前來提問。簡答保留 there。肯定簡答完整寫成 Yes, there is 或 Yes, there are。"
+          },
+          {
+            "label": "some、any 和 many",
+            "text": "some 常用於肯定句，any 常用於否定句與中性問句。many 後面要接複數可數名詞。"
+          },
+          {
+            "label": "詢問某地有什麼",
+            "text": "用 What is (there) + 地點？答句的 is／are 依實際回答的名詞決定。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "There is／are 與 have／has",
+            "rule": "There + is／are + 人或物（+ 地點）／主詞 + have／has + 人或物",
+            "description": "There is／are 用來介紹某人或某物的存在。句首的 there 是引導詞。句尾也可以有表示地點的 there 或 over there。have／has 放在主詞後，表達誰擁有某物或某處有哪些事物。",
+            "examples": [
+              "There is a ball over there.（那邊有一顆球。）",
+              "We have two basketballs.（我們有兩顆籃球。）",
+              "Our school has a gym.（我們學校有一座體育館。）"
+            ]
+          },
+          {
+            "title": "肯定句的單複數與地點",
+            "rule": "There is + a／an／one + 單數可數名詞／There are + 複數名詞",
+            "description": "用 be 動詞後的名詞判斷單複數。複數前面可以加數字、some、many 或 a lot of。初次介紹某人或某物，通常用 a／an 或 some 等不特定的說法。地點通常放句尾，可用 outside、over there 等地方副詞，或加上 on the shelf、in my bag 等介系詞片語。a／an 依緊接著的音選擇。",
+            "examples": [
+              "There is an old bike at the gate.（大門口有一輛舊腳踏車。）",
+              "There are two shelves in my room.（我房間裡有兩個架子。）",
+              "There's a slide outside.（外面有一座滑梯。）"
+            ]
+          },
+          {
+            "title": "否定句與零數量",
+            "rule": "There isn't + 單數／There aren't + any + 複數／There is／are + no + 名詞",
+            "description": "在 is／are 後加 not，可縮成 isn't／aren't。說「一個也沒有」時，複數常用 aren't any，也可以用 are no。no 可直接接名詞。否定的是特定的數量時可以保留數字，例如 aren't two 只否定「有兩個」。",
+            "examples": [
+              "There isn't a basket by the door.（門邊沒有籃子。）",
+              "There aren't any students in the gym.（體育館裡沒有學生。）",
+              "There are no students in the gym.（體育館裡沒有學生。）",
+              "There aren't two basketball courts here. There is only one.（這裡沒有兩座籃球場。只有一座。）"
+            ]
+          },
+          {
+            "title": "Is there／Are there 的疑問句",
+            "rule": "Is／Are + there + 名詞（+ 地點）？",
+            "description": "把 be 動詞移到 there 前。a／an + 單數名詞用 Is there。any + 複數名詞用 Are there。詢問特定數量時保留數字。",
+            "examples": [
+              "Is there a restroom near the library?（圖書館附近有廁所嗎？）",
+              "Are there any swings near your home?（你家附近有鞦韆嗎？）",
+              "Are there three gates at your school?（你的學校有三座大門嗎？）"
+            ]
+          },
+          {
+            "title": "存在句的簡答與詳答",
+            "rule": "Yes, there is／are. 或 No, there isn't／aren't.",
+            "description": "簡答依問句保留 there 及單複數。肯定簡答在句尾寫完整的 is 或 are。詳答如果後面還有單數名詞，可以用 There's。詳答補充不同數量時，依答句實際的名詞判斷單複數。",
+            "examples": [
+              "Is there a garden near here? Yes, there is.（這附近有花園嗎？有。）",
+              "Is there a place to rest? Yes, there's a bench.（有休息的地方嗎？有一張長椅。）",
+              "Are there three swings? No, there aren't. There is only one.（有三座鞦韆嗎？沒有。只有一座。）"
+            ]
+          },
+          {
+            "title": "some、any、many 和 a lot of",
+            "rule": "some／any／a lot of + 複數可數名詞或不可數名詞。many + 複數可數名詞。",
+            "description": "some 表示「一些」，常用於肯定句。any 常用來詢問有沒有，或在否定句裡表示「任何」。many 表示「許多」，其後接複數可數名詞，肯定句、否定句和問句都能使用。a lot of 可接複數可數名詞或不可數名詞，is／are 看後面的名詞。",
+            "examples": [
+              "There are some sandwiches in the basket.（籃子裡有一些三明治。）",
+              "Are there any empty seats?（有空位嗎？）",
+              "There aren't many people in the library.（圖書館裡沒有很多人。）",
+              "There is a lot of water on the floor.（地板上有很多水。）"
+            ]
+          },
+          {
+            "title": "不可數名詞的存在句",
+            "rule": "There is／isn't + 不可數名詞。Is there + 不可數名詞？",
+            "description": "water、milk、juice 等表示液體時通常是不可數名詞，用 is／isn't。不可數名詞前可用 some、any 或 no 說明數量。需要數杯時，可用 a cup of tea 或 two cups of tea，be 動詞就依 cup／cups 決定。",
+            "examples": [
+              "There is some tea in the cup.（杯子裡有一些茶。）",
+              "Is there any water in the gym?（體育館裡有水嗎？）",
+              "There is no juice in the fridge.（冰箱裡沒有果汁。）"
+            ]
+          },
+          {
+            "title": "What is (there) 問某地有什麼",
+            "rule": "What is (there) + 地點？There is／are + 名詞（+ 地點）。",
+            "description": "當地點已知，想問那裡有什麼時，用 What is there。there 可以省略，What is 也可縮成 What's。回答時依後面的名詞用 is 或 are。",
+            "examples": [
+              "What is there on the top shelf? There is a basket.（最上層架子上有什麼？有一個籃子。）",
+              "What's in your lunch bag? There are two sandwiches.（你的午餐袋裡有什麼？有兩個三明治。）"
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "id": "m1-3-u6-q001",
+            "question": "Look at the map. ___ a large sports field behind the gym.",
+            "options": [
+              "A. There are",
+              "B. There is",
+              "C. There have",
+              "D. There has"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a large sports field 是單數可數名詞，介紹某地有一座運動場，用 There is。"
+          },
+          {
+            "id": "m1-3-u6-q002",
+            "question": "A: Does our school have four gates? B: The old map shows four, but there ___ four now. The school has only two.",
+            "options": [
+              "A. aren't",
+              "B. isn't",
+              "C. is no",
+              "D. are"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "The school has only two 表示現在只有兩座。要否定 four，且後面省略的是複數 gates，所以用 aren't。"
+          },
+          {
+            "id": "m1-3-u6-q003",
+            "question": "A: Is there a place to put my bag in the gym? B: Yes, ___. You can use the shelf by the window.",
+            "options": [
+              "A. it is",
+              "B. there is",
+              "C. there are",
+              "D. there's"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "Is there 問的是單數存在句，肯定簡答用 Yes, there is。句尾的 there is 要寫完整。"
+          },
+          {
+            "id": "m1-3-u6-q004",
+            "question": "A: What ___ near the back gate? B: There is a small garden. You can sit there.",
+            "options": [
+              "A. is there",
+              "B. do there",
+              "C. there is",
+              "D. does there"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "地點 near the back gate 已知，What 問那裡有什麼。這種開放式問句用 What is there，is 放在 there 前。"
+          },
+          {
+            "id": "m1-3-u6-q005",
+            "question": "A: Are there any sandwiches left? B: Yes, there are ___ sandwiches in this basket. You can have one.",
+            "options": [
+              "A. any",
+              "B. an",
+              "C. a",
+              "D. some"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "Yes 和 You can have one 表示有三明治。肯定句用 some 接複數 sandwiches，a 和 an 只能接單數名詞。"
+          },
+          {
+            "id": "m1-3-u6-q006",
+            "question": "There ___ some water beside the basketball court. You can drink it after the game.",
+            "options": [
+              "A. are",
+              "B. am",
+              "C. be",
+              "D. is"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "water 是不可數名詞，即使前面有 some，存在句的 be 動詞仍用 is。"
+          },
+          {
+            "id": "m1-3-u6-q007",
+            "question": "___ there any shelves in the new classroom? I need a place for these books.",
+            "options": [
+              "A. Is",
+              "B. Has",
+              "C. Are",
+              "D. Have"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "問教室裡有沒有架子，要把 be 動詞移到 there 前。shelves 是複數，用 Are。"
+          },
+          {
+            "id": "m1-3-u6-q008",
+            "question": "My brother and I collect basketballs. We ___ three at home, and there are two more in our locker.",
+            "options": [
+              "A. have",
+              "B. has",
+              "C. are",
+              "D. is"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "We 是人，three 省略複數名詞 basketballs。這裡說「我們有三顆」，主詞 We 搭配 have。"
+          },
+          {
+            "id": "m1-3-u6-q009",
+            "question": "There is ___ orange next to your sandwich. You can eat it first.",
+            "options": [
+              "A. any",
+              "B. a",
+              "C. an",
+              "D. two"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "it 指一顆橘子，orange 是單數可數名詞，第一個音是母音，前面用 an。"
+          },
+          {
+            "id": "m1-3-u6-q010",
+            "question": "The gym is closed today. There are ___ students inside. All the students are at home.",
+            "options": [
+              "A. not a",
+              "B. none",
+              "C. no",
+              "D. no any"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "All the students are at home 表示裡面一個學生也沒有。no 可以直接修飾複數 students。none 後面如果要接名詞，需要 of 等詞接起來。"
+          },
+          {
+            "id": "m1-3-u6-q011",
+            "question": "A: Are there three swings in the playground? B: No, ___. It has just one swing and a slide.",
+            "options": [
+              "A. they aren't",
+              "B. there aren't",
+              "C. there are",
+              "D. there isn't"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "just one swing 表示沒有三座鞦韆。簡答要照原問句 Are there 保留 there 和複數 are，否定為 there aren't。"
+          },
+          {
+            "id": "m1-3-u6-q012",
+            "question": "The school library keeps books for all three grades. There ___ a lot of books on each shelf.",
+            "options": [
+              "A. is",
+              "B. are",
+              "C. have",
+              "D. has"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "要看 a lot of 後面的 books。books 是複數，所以用 are。each shelf 是地點的一部分。"
+          },
+          {
+            "id": "m1-3-u6-q013",
+            "question": "This bottle is empty. There isn't ___ juice in it.",
+            "options": [
+              "A. no",
+              "B. some",
+              "C. many",
+              "D. any"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "empty 表示一點果汁也沒有。isn't any 可接不可數的 juice，no 不和這裡的 isn't 疊用。"
+          },
+          {
+            "id": "m1-3-u6-q014",
+            "question": "A: Is there a bench outside the restroom? B: No, ___. We can sit on the steps.",
+            "options": [
+              "A. there isn't",
+              "B. there is",
+              "C. it isn't",
+              "D. there aren't"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "a bench 是單數，對 Is there 的否定簡答用 No, there isn't。"
+          },
+          {
+            "id": "m1-3-u6-q015",
+            "question": "A: ___ in the gym after school? B: There are tables and chairs for the school show.",
+            "options": [
+              "A. How's",
+              "B. What's",
+              "C. Who's",
+              "D. Where's"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "回答列出 tables and chairs，問題要問場地裡有什麼，用 What's in the gym 提問。"
+          },
+          {
+            "id": "m1-3-u6-q016",
+            "question": "Our classroom doesn't have any windows. There ___ just one door.",
+            "options": [
+              "A. have",
+              "B. are",
+              "C. is",
+              "D. has"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "just one door 是單數，存在句用 There is。前一句的 doesn't have 是跟在 our classroom 後面表示有無窗戶。"
+          },
+          {
+            "id": "m1-3-u6-q017",
+            "question": "Don't bring any more seats. There are ___ chairs here, enough for all thirty of us.",
+            "options": [
+              "A. many of",
+              "B. much",
+              "C. a lot",
+              "D. many"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "chairs 是複數可數名詞，many 可直接修飾它。much 接不可數名詞，a lot 接名詞要加 of，many of 後通常接較明確的範圍，如 the chairs。"
+          },
+          {
+            "id": "m1-3-u6-q018",
+            "question": "A: ___ a restroom in this building? B: Yes, there is. It's on the first floor.",
+            "options": [
+              "A. There is",
+              "B. Is there",
+              "C. Are there",
+              "D. Is it"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a restroom 是單數，後句 Yes, there is 回答某處有沒有廁所，因此問句開頭用 Is there。"
+          },
+          {
+            "id": "m1-3-u6-q019",
+            "question": "All the cups on this shelf are dirty. There ___ any clean ones left.",
+            "options": [
+              "A. aren't",
+              "B. are",
+              "C. haven't",
+              "D. isn't"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "All the cups are dirty 表示沒有乾淨杯子。clean ones 指複數的 clean cups，用 there aren't any。"
+          },
+          {
+            "id": "m1-3-u6-q020",
+            "question": "A: Are there any students in the library? B: Yes, ___. They are waiting for their teacher.",
+            "options": [
+              "A. there be",
+              "B. there is",
+              "C. there aren't",
+              "D. there are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "Are there 問有沒有學生，肯定簡答保留 there are。下一句的 They 才回指已提到的學生。"
+          },
+          {
+            "id": "m1-3-u6-q021",
+            "question": "A: Is there ___ milk left in this bottle? B: No. My sister drank it all.",
+            "options": [
+              "A. any",
+              "B. a lot",
+              "C. many",
+              "D. an"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "瓶中剩下的 milk 是不可數的液體。詢問有沒有剩下任何牛奶時用 any。many 接複數可數名詞，a lot 接名詞須加 of。"
+          },
+          {
+            "id": "m1-3-u6-q022",
+            "question": "There ___ two classmates at the gate. They are here to show us around.",
+            "options": [
+              "A. are",
+              "B. have",
+              "C. is",
+              "D. has"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "two classmates 是複數，介紹門口有兩位同班同學用 There are。"
+          },
+          {
+            "id": "m1-3-u6-q023",
+            "question": "The shelf is empty. There ___ a basket on it.",
+            "options": [
+              "A. aren't",
+              "B. doesn't",
+              "C. isn't",
+              "D. not"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "empty 表示架上沒有東西。a basket 是單數，存在句用 There isn't。"
+          },
+          {
+            "id": "m1-3-u6-q024",
+            "question": "A: I can see the playground on the map. ___ any swings there? B: I can't tell from the map.",
+            "options": [
+              "A. Is there",
+              "B. There are",
+              "C. Are there",
+              "D. Do there"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "swings 是複數，詢問有沒有鞦韆時要把 Are 移到 there 前。句尾 there 指地圖上的遊樂場。"
+          },
+          {
+            "id": "m1-3-u6-q025",
+            "question": "A: What is there in your lunch bag? B: There ___ two sandwiches for us to share.",
+            "options": [
+              "A. is",
+              "B. has",
+              "C. be",
+              "D. are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "問句 What is there 詢問袋裡有什麼，答句的 two sandwiches 是複數，因此用 are。"
+          },
+          {
+            "id": "m1-3-u6-q026",
+            "question": "There ___ a lot of water on the gym floor. Please walk slowly.",
+            "options": [
+              "A. am",
+              "B. are",
+              "C. is",
+              "D. be"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "a lot of 表示很多。後面的 water 是不可數名詞，所以用 There is。"
+          },
+          {
+            "id": "m1-3-u6-q027",
+            "question": "You can take a break here. There are ___ seats near the garden.",
+            "options": [
+              "A. lots",
+              "B. a lots of",
+              "C. a lot",
+              "D. a lot of"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "a lot of 可以直接接複數 seats。a lot 和 lots 接名詞時都需要 of，lots of 前面不再加 a。"
+          },
+          {
+            "id": "m1-3-u6-q028",
+            "question": "A: Is there any juice on the table? B: Yes, ___. It's in the blue cup.",
+            "options": [
+              "A. there is",
+              "B. there isn't",
+              "C. there are",
+              "D. there's"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "juice 是不可數名詞，問句用 Is there。肯定簡答用完整的 Yes, there is。"
+          },
+          {
+            "id": "m1-3-u6-q029",
+            "question": "Nina ___ a large shelf in her room. She keeps all her books on it.",
+            "options": [
+              "A. has",
+              "B. have",
+              "C. are",
+              "D. is"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "Nina 是第三人稱單數，這句在說她有一個架子，所以用 has。"
+          },
+          {
+            "id": "m1-3-u6-q030",
+            "question": "A: Are those the new shelves? B: Yes, ___ for the new library.",
+            "options": [
+              "A. you are",
+              "B. they are",
+              "C. it is",
+              "D. there are"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "those 指前面看到的複數 shelves，回答時用 they are 承接這些架子。"
+          },
+          {
+            "id": "m1-3-u6-q031",
+            "question": "There is ___ school uniform in the basket. Is it yours?",
+            "options": [
+              "A. an",
+              "B. many",
+              "C. a",
+              "D. any"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "school uniform 是單數可數名詞，緊接在冠詞後的 school 開頭的音是子音，介紹一套制服用 a。"
+          },
+          {
+            "id": "m1-3-u6-q032",
+            "question": "There ___ no students on the sports field now. They are all inside the gym.",
+            "options": [
+              "A. have",
+              "B. are",
+              "C. is",
+              "D. has"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "no 表示數量為零，students 仍是複數名詞，所以用 There are no students。"
+          },
+          {
+            "id": "m1-3-u6-q033",
+            "question": "A: ___ any water in your bottle? B: No, I need to fill it.",
+            "options": [
+              "A. Is there",
+              "B. There is",
+              "C. Are there",
+              "D. Does there"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "water 是不可數名詞，問句把 is 移到 there 前，用 Is there any water 提問。"
+          },
+          {
+            "id": "m1-3-u6-q034",
+            "question": "A: What is there on the shelf by the door? B: ___ a small bag with your name on it.",
+            "options": [
+              "A. They are",
+              "B. There have",
+              "C. There is",
+              "D. There are"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "答句介紹架子上的東西，a small bag 是單數，所以用 There is。"
+          },
+          {
+            "id": "m1-3-u6-q035",
+            "question": "A: Where can we sit? B: ___ a bench by the gate.",
+            "options": [
+              "A. They're",
+              "B. There's",
+              "C. There has",
+              "D. There're"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a bench 是單數，這裡是完整的肯定直述句，可以用 There's a bench。"
+          },
+          {
+            "id": "m1-3-u6-q036",
+            "question": "A: Are these all the sandwiches? B: No. There are ___ in the fridge. We can get them later.",
+            "options": [
+              "A. a",
+              "B. some",
+              "C. any",
+              "D. one"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "後一句說晚點可以去拿，表示冰箱還有一些。肯定句的 some 可單獨代替 some sandwiches。"
+          },
+          {
+            "id": "m1-3-u6-q037",
+            "question": "Stand still and look down. There ___ three fish swimming by your feet.",
+            "options": [
+              "A. is",
+              "B. am",
+              "C. be",
+              "D. are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "three 表示有三條魚。fish 當複數時拼法可以不變，這裡搭配 There are。"
+          },
+          {
+            "id": "m1-3-u6-q038",
+            "question": "A: Are there any basketballs in this basket? I need one for the game. B: No, ___, but there are two on the shelf.",
+            "options": [
+              "A. they aren't",
+              "B. there are",
+              "C. there aren't",
+              "D. there isn't"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "問的是籃子裡有沒有籃球，B 回答 No，再補充架上有兩顆。用 No, there aren't 簡答複數存在問句。"
+          },
+          {
+            "id": "m1-3-u6-q039",
+            "question": "There is no ___ in the bottle. You can fill it at the gym.",
+            "options": [
+              "A. waters",
+              "B. a water",
+              "C. water",
+              "D. any water"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "這裡的 water 指瓶中飲用的水，是不可數名詞。no 可以直接接 water，前面有 no 時不用再加 a 或 any。"
+          },
+          {
+            "id": "m1-3-u6-q040",
+            "question": "A: ___ there a seat for me? B: Yes, there is one by the window.",
+            "options": [
+              "A. Are",
+              "B. Is",
+              "C. Does",
+              "D. Do"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a seat 是單數，回答也用 there is one，因此問句用 Is there。"
+          },
+          {
+            "id": "m1-3-u6-q041",
+            "question": "There ___ many people in the library this morning. Only three people are here.",
+            "options": [
+              "A. isn't",
+              "B. are",
+              "C. are no",
+              "D. aren't"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "Only three 表示在圖書館的人不多。people 是複數，aren't many 表示沒有很多人。"
+          },
+          {
+            "id": "m1-3-u6-q042",
+            "question": "A: Are there two slides in the park? B: No, there ___ just one long slide. We can use it together.",
+            "options": [
+              "A. is",
+              "B. are",
+              "C. have",
+              "D. be"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "答句補充實際數量 just one long slide，是單數，所以用 there is。"
+          },
+          {
+            "id": "m1-3-u6-q043",
+            "question": "A: What is there to drink? B: There is ___ cold tea in the fridge.",
+            "options": [
+              "A. many",
+              "B. a lot",
+              "C. any",
+              "D. some"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "肯定句可用 some 接不可數的 cold tea。many 接複數可數名詞，a lot 接名詞要加 of。"
+          },
+          {
+            "id": "m1-3-u6-q044",
+            "question": "A: Do we have a place to put the sandwiches? B: Yes. There ___ an empty basket near the door.",
+            "options": [
+              "A. is",
+              "B. are",
+              "C. has",
+              "D. have"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "第一句的 We have 問我們有沒有地方可用。第二句指出門邊有一個空籃子，an empty basket 是單數，用 there is。"
+          },
+          {
+            "id": "m1-3-u6-q045",
+            "question": "All the shelves are full. There ___ space for another basket.",
+            "options": [
+              "A. are no",
+              "B. is no",
+              "C. isn't no",
+              "D. aren't any"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "All the shelves are full 表示沒有多餘空間。space 指空間時是不可數名詞，用 is no 表示完全沒有。"
+          },
+          {
+            "id": "m1-3-u6-q046",
+            "question": "A: Is there a bag on your chair? B: Yes, ___ a blue one. You can put it on the floor.",
+            "options": [
+              "A. there's",
+              "B. there has",
+              "C. there are",
+              "D. they're"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "a blue one 指一個藍色的包包，單數用 there is。後面有 a blue one，詳答中可以縮寫成 there's。"
+          },
+          {
+            "id": "m1-3-u6-q047",
+            "question": "A: ___ there on the desk? B: Some maps of the school.",
+            "options": [
+              "A. Where's",
+              "B. Who's",
+              "C. Are",
+              "D. What's"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "答句指出桌上是學校地圖，問題要用 What's there on the desk? 詢問桌上有什麼。"
+          },
+          {
+            "id": "m1-3-u6-q048",
+            "question": "We can sit on the floor because there ___ any chairs in the room.",
+            "options": [
+              "A. isn't",
+              "B. are",
+              "C. aren't",
+              "D. don't have"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "大家坐地板，表示房間沒有椅子。chairs 是複數，配合否定用 there aren't any。"
+          },
+          {
+            "id": "m1-3-u6-q049",
+            "question": "A: Are there five shelves in the library now? B: Yes, ___, and the books are back in place.",
+            "options": [
+              "A. they're",
+              "B. there aren't",
+              "C. there is",
+              "D. there are"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "問句以 Are there 詢問五個架子是否存在，Yes 後用 there are 承接。"
+          },
+          {
+            "id": "m1-3-u6-q050",
+            "question": "Our classroom ___ no shelves, so there are boxes for our bags by the door.",
+            "options": [
+              "A. have",
+              "B. are",
+              "C. has",
+              "D. is"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "our classroom 是單數主詞。說教室沒有架子用 has no shelves。後面的 there are 用來介紹門邊的箱子。"
+          }
+        ]
+      },
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "m1-3-u6-sv001",
+            "vocab_id": "m1-3-u6-v001",
+            "sentence": "There is a big tree by the school gate.",
+            "sentence_chinese": "學校大門旁有一棵大樹。"
+          },
+          {
+            "id": "m1-3-u6-sv002",
+            "vocab_id": "m1-3-u6-v002",
+            "sentence": "There is a sports field behind the gym.",
+            "sentence_chinese": "體育館後方有一座運動場。"
+          },
+          {
+            "id": "m1-3-u6-sv003",
+            "vocab_id": "m1-3-u6-v003",
+            "sentence": "There are two basketball courts at our school.",
+            "sentence_chinese": "我們學校有兩座籃球場。"
+          },
+          {
+            "id": "m1-3-u6-sv004",
+            "vocab_id": "m1-3-u6-v004",
+            "sentence": "Is there a restroom near the library?",
+            "sentence_chinese": "圖書館附近有廁所嗎？"
+          },
+          {
+            "id": "m1-3-u6-sv005",
+            "vocab_id": "m1-3-u6-v005",
+            "sentence": "There are many books in the school library.",
+            "sentence_chinese": "學校圖書館裡有許多書。"
+          },
+          {
+            "id": "m1-3-u6-sv006",
+            "vocab_id": "m1-3-u6-v006",
+            "sentence": "There is a new playground next to our school.",
+            "sentence_chinese": "我們學校旁有一座新的遊樂場。"
+          },
+          {
+            "id": "m1-3-u6-sv007",
+            "vocab_id": "m1-3-u6-v007",
+            "sentence": "There are two swings in the playground.",
+            "sentence_chinese": "遊樂場裡有兩座鞦韆。"
+          },
+          {
+            "id": "m1-3-u6-sv008",
+            "vocab_id": "m1-3-u6-v008",
+            "sentence": "There is a slide next to the swings.",
+            "sentence_chinese": "鞦韆旁有一座滑梯。"
+          },
+          {
+            "id": "m1-3-u6-sv009",
+            "vocab_id": "m1-3-u6-v009",
+            "sentence": "There are many flowers in the garden.",
+            "sentence_chinese": "花園裡有許多花。"
+          },
+          {
+            "id": "m1-3-u6-sv010",
+            "vocab_id": "m1-3-u6-v010",
+            "sentence": "Is there a seesaw behind the slide?",
+            "sentence_chinese": "滑梯後方有蹺蹺板嗎？"
+          },
+          {
+            "id": "m1-3-u6-sv011",
+            "vocab_id": "m1-3-u6-v011",
+            "sentence": "There are some sandwiches in the basket.",
+            "sentence_chinese": "籃子裡有一些三明治。"
+          },
+          {
+            "id": "m1-3-u6-sv012",
+            "vocab_id": "m1-3-u6-v012",
+            "sentence": "Let's take a rest under the tree.",
+            "sentence_chinese": "我們到樹下休息一下吧。"
+          },
+          {
+            "id": "m1-3-u6-sv013",
+            "vocab_id": "m1-3-u6-v013",
+            "sentence": "Mia can show you around our school.",
+            "sentence_chinese": "Mia 可以帶你參觀我們學校。"
+          },
+          {
+            "id": "m1-3-u6-sv014",
+            "vocab_id": "m1-3-u6-v014",
+            "sentence": "There are three school buildings near the gate.",
+            "sentence_chinese": "大門附近有三棟校舍。"
+          },
+          {
+            "id": "m1-3-u6-sv015",
+            "vocab_id": "m1-3-u6-v015",
+            "sentence": "There is a gym next to the sports field.",
+            "sentence_chinese": "運動場旁有一座體育館。"
+          },
+          {
+            "id": "m1-3-u6-sv016",
+            "vocab_id": "m1-3-u6-v016",
+            "sentence": "Leo and I work out in the gym.",
+            "sentence_chinese": "Leo 和我在體育館鍛鍊身體。"
+          },
+          {
+            "id": "m1-3-u6-sv017",
+            "vocab_id": "m1-3-u6-v017",
+            "sentence": "We play basketball in the gym after school.",
+            "sentence_chinese": "放學後我們在體育館打籃球。"
+          },
+          {
+            "id": "m1-3-u6-sv018",
+            "vocab_id": "m1-3-u6-v018",
+            "sentence": "There is a large shelf outside our classroom.",
+            "sentence_chinese": "我們教室外面有一個大架子。"
+          },
+          {
+            "id": "m1-3-u6-sv019",
+            "vocab_id": "m1-3-u6-v019",
+            "sentence": "My classmates and I play on the sports field.",
+            "sentence_chinese": "我和同班同學在運動場上玩。"
+          },
+          {
+            "id": "m1-3-u6-sv020",
+            "vocab_id": "m1-3-u6-v020",
+            "sentence": "Please put your lunch on the shelf.",
+            "sentence_chinese": "請把你的午餐放在架子上。"
+          },
+          {
+            "id": "m1-3-u6-sv021",
+            "vocab_id": "m1-3-u6-v021",
+            "sentence": "There are some books on the top shelf.",
+            "sentence_chinese": "最上層的架子上有一些書。"
+          },
+          {
+            "id": "m1-3-u6-sv022",
+            "vocab_id": "m1-3-u6-v022",
+            "sentence": "There are two baskets outside the door.",
+            "sentence_chinese": "門外有兩個籃子。"
+          },
+          {
+            "id": "m1-3-u6-sv023",
+            "vocab_id": "m1-3-u6-v023",
+            "sentence": "Don't worry. There is a restroom near here.",
+            "sentence_chinese": "別擔心。這附近有廁所。"
+          },
+          {
+            "id": "m1-3-u6-sv024",
+            "vocab_id": "m1-3-u6-v024",
+            "sentence": "We wear our school hats on the sports field.",
+            "sentence_chinese": "我們在運動場上戴著學校的帽子。"
+          },
+          {
+            "id": "m1-3-u6-sv025",
+            "vocab_id": "m1-3-u6-v025",
+            "sentence": "There are still some people in the gym.",
+            "sentence_chinese": "體育館裡還有一些人。"
+          },
+          {
+            "id": "m1-3-u6-sv026",
+            "vocab_id": "m1-3-u6-v026",
+            "sentence": "I can't find my lunch bag.",
+            "sentence_chinese": "我找不到我的午餐袋。"
+          },
+          {
+            "id": "m1-3-u6-sv027",
+            "vocab_id": "m1-3-u6-v027",
+            "sentence": "Put both feet on the floor.",
+            "sentence_chinese": "把雙腳放在地板上。"
+          },
+          {
+            "id": "m1-3-u6-sv028",
+            "vocab_id": "m1-3-u6-v028",
+            "sentence": "There are two sandwiches for the hungry children.",
+            "sentence_chinese": "有兩個三明治要給肚子餓的孩子。"
+          },
+          {
+            "id": "m1-3-u6-sv029",
+            "vocab_id": "m1-3-u6-v029",
+            "sentence": "Is there a sandwich in your lunch bag?",
+            "sentence_chinese": "你的午餐袋裡有三明治嗎？"
+          },
+          {
+            "id": "m1-3-u6-sv030",
+            "vocab_id": "m1-3-u6-v030",
+            "sentence": "A friendly classmate can help you find your feet.",
+            "sentence_chinese": "友善的同班同學可以幫助你適應新環境。"
+          },
+          {
+            "id": "m1-3-u6-sv031",
+            "vocab_id": "m1-3-u6-v031",
+            "sentence": "Do you know the meaning of this word?",
+            "sentence_chinese": "你知道這個字的意思嗎？"
+          },
+          {
+            "id": "m1-3-u6-sv032",
+            "vocab_id": "m1-3-u6-v032",
+            "sentence": "I think there are two gyms near our school.",
+            "sentence_chinese": "我覺得我們學校附近有兩座體育館。"
+          },
+          {
+            "id": "m1-3-u6-sv033",
+            "vocab_id": "m1-3-u6-v033",
+            "sentence": "There are a lot of people outside the building.",
+            "sentence_chinese": "那棟建築物外面有很多人。"
+          },
+          {
+            "id": "m1-3-u6-sv034",
+            "vocab_id": "m1-3-u6-v034",
+            "sentence": "There are many things in my schoolbag.",
+            "sentence_chinese": "我書包裡有許多東西。"
+          },
+          {
+            "id": "m1-3-u6-sv035",
+            "vocab_id": "m1-3-u6-v035",
+            "sentence": "The gym is large. However, there aren't any windows.",
+            "sentence_chinese": "體育館很大，不過沒有窗戶。"
+          },
+          {
+            "id": "m1-3-u6-sv036",
+            "vocab_id": "m1-3-u6-v036",
+            "sentence": "There is a friendly dog near the gate.",
+            "sentence_chinese": "大門附近有一隻友善的狗。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "m1-3-u6-sp001",
+            "phrase_id": "m1-3-u6-p001",
+            "sentence": "Let's go for a walk near the sports field.",
+            "sentence_chinese": "我們去運動場附近散散步吧。"
+          },
+          {
+            "id": "m1-3-u6-sp002",
+            "phrase_id": "m1-3-u6-p002",
+            "sentence": "Can you show me around the school?",
+            "sentence_chinese": "你可以帶我參觀這所學校嗎？"
+          },
+          {
+            "id": "m1-3-u6-sp003",
+            "phrase_id": "m1-3-u6-p003",
+            "sentence": "We work out at the gym on Fridays.",
+            "sentence_chinese": "我們每週五在體育館鍛鍊身體。"
+          },
+          {
+            "id": "m1-3-u6-sp004",
+            "phrase_id": "m1-3-u6-p004",
+            "sentence": "There are many students in the gym after school.",
+            "sentence_chinese": "放學後體育館裡有許多學生。"
+          },
+          {
+            "id": "m1-3-u6-sp005",
+            "phrase_id": "m1-3-u6-p005",
+            "sentence": "A new student may need time to find their feet.",
+            "sentence_chinese": "新同學可能需要時間適應新環境。"
+          },
+          {
+            "id": "m1-3-u6-sp006",
+            "phrase_id": "m1-3-u6-p006",
+            "sentence": "Think about your answer before you speak.",
+            "sentence_chinese": "開口前先想一下你的答案。"
+          },
+          {
+            "id": "m1-3-u6-sp007",
+            "phrase_id": "m1-3-u6-p007",
+            "sentence": "Don't worry about the test.",
+            "sentence_chinese": "別擔心那場考試。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "m1-3-u6-sg001",
+            "sentence": "There is a large garden behind our school.",
+            "sentence_chinese": "我們學校後方有一座大花園。"
+          },
+          {
+            "id": "m1-3-u6-sg002",
+            "sentence": "Are there any swings near the basketball court?",
+            "sentence_chinese": "籃球場附近有鞦韆嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg003",
+            "sentence": "There aren't any clean cups in the gym.",
+            "sentence_chinese": "體育館裡沒有任何乾淨的杯子。"
+          },
+          {
+            "id": "m1-3-u6-sg004",
+            "sentence": "What's in the basket by the front gate?",
+            "sentence_chinese": "前門旁的籃子裡有什麼？"
+          },
+          {
+            "id": "m1-3-u6-sg005",
+            "sentence": "There are three shelves outside the classroom door.",
+            "sentence_chinese": "教室門外有三個架子。"
+          },
+          {
+            "id": "m1-3-u6-sg006",
+            "sentence": "Is there any water in your blue bottle?",
+            "sentence_chinese": "你的藍色瓶子裡有水嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg007",
+            "sentence": "There are no students in the library now.",
+            "sentence_chinese": "圖書館裡現在沒有學生。"
+          },
+          {
+            "id": "m1-3-u6-sg008",
+            "sentence": "There is some tea next to your sandwich.",
+            "sentence_chinese": "你的三明治旁有一些茶。"
+          },
+          {
+            "id": "m1-3-u6-sg009",
+            "sentence": "Are there two libraries near your school?",
+            "sentence_chinese": "你的學校附近有兩間圖書館嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg010",
+            "sentence": "There isn't a restroom on the second floor.",
+            "sentence_chinese": "二樓沒有廁所。"
+          },
+          {
+            "id": "m1-3-u6-sg011",
+            "sentence": "What is there under the big slide?",
+            "sentence_chinese": "大滑梯下有什麼？"
+          },
+          {
+            "id": "m1-3-u6-sg012",
+            "sentence": "There are many people on the sports field.",
+            "sentence_chinese": "運動場上有許多人。"
+          },
+          {
+            "id": "m1-3-u6-sg013",
+            "sentence": "Is there a seesaw beside the small slide?",
+            "sentence_chinese": "小滑梯旁有一座蹺蹺板嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg014",
+            "sentence": "There is no milk in the yellow cup.",
+            "sentence_chinese": "黃色的杯子裡沒有牛奶。"
+          },
+          {
+            "id": "m1-3-u6-sg015",
+            "sentence": "There's a friendly dog outside the front gate.",
+            "sentence_chinese": "前門外有一隻友善的狗。"
+          },
+          {
+            "id": "m1-3-u6-sg016",
+            "sentence": "Are there any baskets under the wooden shelf?",
+            "sentence_chinese": "木架子底下有籃子嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg017",
+            "sentence": "There aren't many students in the gym today.",
+            "sentence_chinese": "今天體育館裡沒有很多學生。"
+          },
+          {
+            "id": "m1-3-u6-sg018",
+            "sentence": "What is there behind that tall school building?",
+            "sentence_chinese": "那棟高高的校舍後方有什麼？"
+          },
+          {
+            "id": "m1-3-u6-sg019",
+            "sentence": "There are a lot of flowers in our garden.",
+            "sentence_chinese": "我們的花園裡有許多花。"
+          },
+          {
+            "id": "m1-3-u6-sg020",
+            "sentence": "Is there a place to rest near here?",
+            "sentence_chinese": "這附近有可以休息的地方嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg021",
+            "sentence": "There isn't any juice in my lunch bag.",
+            "sentence_chinese": "我的午餐袋裡沒有果汁。"
+          },
+          {
+            "id": "m1-3-u6-sg022",
+            "sentence": "There is an old bike next to the gate.",
+            "sentence_chinese": "大門旁有一輛舊腳踏車。"
+          },
+          {
+            "id": "m1-3-u6-sg023",
+            "sentence": "Are there any empty seats near your classmates?",
+            "sentence_chinese": "你的同班同學附近有空位嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg024",
+            "sentence": "There aren't any students outside the library yet.",
+            "sentence_chinese": "圖書館外還沒有學生。"
+          },
+          {
+            "id": "m1-3-u6-sg025",
+            "sentence": "What's there between the library and the playground?",
+            "sentence_chinese": "圖書館和遊樂場中間有什麼？"
+          },
+          {
+            "id": "m1-3-u6-sg026",
+            "sentence": "There are some fish in the little garden pond.",
+            "sentence_chinese": "花園的小池塘裡有一些魚。"
+          },
+          {
+            "id": "m1-3-u6-sg027",
+            "sentence": "Is there any food on the top shelf?",
+            "sentence_chinese": "最上層的架子上有食物嗎？"
+          },
+          {
+            "id": "m1-3-u6-sg028",
+            "sentence": "There are no swings on this side of the playground.",
+            "sentence_chinese": "遊樂場的這一側沒有鞦韆。"
+          },
+          {
+            "id": "m1-3-u6-sg029",
+            "sentence": "There is only one basketball court at our school.",
+            "sentence_chinese": "我們學校只有一座籃球場。"
+          },
+          {
+            "id": "m1-3-u6-sg030",
+            "sentence": "Are there any balls behind the gym door?",
+            "sentence_chinese": "體育館門後有球嗎？"
+          }
+        ]
+      },
+      "cloze_quiz": [
+        {
+          "id": "m1-3-u6-cq001",
+          "vocab_id": "m1-3-u6-v001",
+          "question": "We open the ___ in the fence and walk into the school.",
+          "options": [
+            "basket",
+            "gate",
+            "window",
+            "classroom door"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "in the fence 和 walk into the school 表示打開圍欄的出入口，所以是 gate。classroom door 是教室的門。",
+          "sentence_chinese": "我們打開圍欄上的大門，走進學校。"
+        },
+        {
+          "id": "m1-3-u6-cq002",
+          "vocab_id": "m1-3-u6-v002",
+          "question": "Our school has a large grassy area outside with two soccer goals. The teams play their games on the ___.",
+          "options": [
+            "gym",
+            "sports field",
+            "library",
+            "basketball court"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「large grassy area outside」和「two soccer goals」表示有足球門的戶外大草地，是運動場 sports field。basketball court 是有籃框的籃球場。",
+          "sentence_chinese": "我們學校戶外有一大片草地，上面有兩個足球門。球隊在這座運動場比賽。"
+        },
+        {
+          "id": "m1-3-u6-cq003",
+          "vocab_id": "m1-3-u6-v003",
+          "question": "Two teams play basketball on a hard floor with painted lines and a basket at each end. That marked area is the ___.",
+          "options": [
+            "sports field",
+            "restroom",
+            "basketball court",
+            "garden"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "「play basketball」加上「painted lines」和「a basket at each end」指的是畫好球場線、兩端各有籃框的籃球場 basketball court。這裡說的是硬地板上的籃球場地，sports field 則常指較大的戶外運動場。",
+          "sentence_chinese": "兩支球隊在有畫線、兩端各有一個籃框的硬地板上打籃球。畫出來的這塊場地就是籃球場。"
+        },
+        {
+          "id": "m1-3-u6-cq004",
+          "vocab_id": "m1-3-u6-v004",
+          "question": "The school ___ is a room just for using the toilet and washing your hands.",
+          "options": [
+            "gym",
+            "kitchen",
+            "library",
+            "restroom"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "a room just for using the toilet and washing your hands 指專門上廁所和洗手的房間，所以是 restroom。gym 裡可能附設廁所，但 gym 本身是用來運動的地方。",
+          "sentence_chinese": "學校的廁所是專門用來上廁所和洗手的房間。"
+        },
+        {
+          "id": "m1-3-u6-cq005",
+          "vocab_id": "m1-3-u6-v005",
+          "question": "Students can borrow books from the school ___ and bring them back next week.",
+          "options": [
+            "restroom",
+            "library",
+            "gym",
+            "dining room"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「borrow books」和「bring them back」指借書和還書，所以這個房間是圖書館 library。dining room 是用餐的地方。",
+          "sentence_chinese": "學生可以從學校圖書館借書，下週再還。"
+        },
+        {
+          "id": "m1-3-u6-cq006",
+          "vocab_id": "m1-3-u6-v006",
+          "question": "Children come to this small outdoor area to play on the slide, the seesaw, and the swings. This is the school's ___.",
+          "options": [
+            "playground",
+            "library",
+            "gym",
+            "sports field"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "「small outdoor area」裡有「the slide, the seesaw, and the swings」給孩子玩，符合遊樂場 playground。sports field 是讓大家跑步或進行球類運動的場地。",
+          "sentence_chinese": "孩子們來到這塊不大的戶外區域玩滑梯、蹺蹺板和鞦韆。這是學校的遊樂場。"
+        },
+        {
+          "id": "m1-3-u6-cq007",
+          "vocab_id": "m1-3-u6-v007",
+          "question": "I sit on a seat that hangs from two ropes and go back and forth in the air. I'm on a ___.",
+          "options": [
+            "swing",
+            "slide",
+            "bike",
+            "seesaw"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "「hangs from two ropes」和「back and forth in the air」形容座位吊在繩子上前後擺動，所以是鞦韆 swing。seesaw 靠長板的兩端上下起落。",
+          "sentence_chinese": "我坐在用兩條繩子吊起的座位上，在空中前後擺動。我正在盪鞦韆。"
+        },
+        {
+          "id": "m1-3-u6-cq008",
+          "vocab_id": "m1-3-u6-v008",
+          "question": "Children climb up the steps of the ___ and go down its smooth ramp while sitting.",
+          "options": [
+            "swing",
+            "slide",
+            "seesaw",
+            "bike"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "climb up the steps 和 go down its smooth ramp 說明小朋友先爬上台階，再坐著沿平滑斜面往下滑，所以是 slide。swing 的座位是在空中前後擺動。",
+          "sentence_chinese": "孩子們爬上滑梯的台階，然後坐著沿著平滑的斜面滑下來。"
+        },
+        {
+          "id": "m1-3-u6-cq009",
+          "vocab_id": "m1-3-u6-v009",
+          "question": "Grandma grows roses and other flowers in her ___ behind the house.",
+          "options": [
+            "living room",
+            "basketball court",
+            "garden",
+            "kitchen"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "「grows roses and other flowers」表示這塊地是用來種花的花園 garden。basketball court 是用來打籃球的場地。",
+          "sentence_chinese": "奶奶在屋後的花園種玫瑰和其他花。"
+        },
+        {
+          "id": "m1-3-u6-cq010",
+          "vocab_id": "m1-3-u6-v010",
+          "question": "One child sits at each end of a long board. When one child goes up, the other goes down. This is a ___.",
+          "options": [
+            "bike",
+            "swing",
+            "slide",
+            "seesaw"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "「at each end of a long board」和「one child goes up, the other goes down」描述兩人坐在長板兩端交替升降，所以是蹺蹺板 seesaw。swing 的座位通常前後擺動。",
+          "sentence_chinese": "一塊長板的兩端各坐著一個孩子。一個孩子升起時，另一個就降下來。這是蹺蹺板。"
+        },
+        {
+          "id": "m1-3-u6-cq011",
+          "vocab_id": "m1-3-u6-v011",
+          "question": "We carry fruit to our picnic in a ___. It has a handle, and its sides are made of thin sticks that cross each other.",
+          "options": [
+            "basket",
+            "paper bag",
+            "bottle",
+            "schoolbag"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "「a handle」和「thin sticks that cross each other」表示這個裝水果的容器有把手，側邊由細條交錯編成，所以是籃子 basket。paper bag 雖然也可能有提把，袋身是紙做的。",
+          "sentence_chinese": "我們用籃子帶水果去野餐。籃子有把手，側邊是用交錯的細條編成的。"
+        },
+        {
+          "id": "m1-3-u6-cq012",
+          "vocab_id": "m1-3-u6-v012",
+          "question": "Tina takes a short ___ on a bench after a long walk.",
+          "options": [
+            "swim",
+            "ride",
+            "rest",
+            "walk"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "on a bench 和 after a long walk 說明 Tina 走了很久後坐在長椅上休息，所以是 rest。walk 是散步，坐在長椅上時不會同時散步。",
+          "sentence_chinese": "Tina 走了很久後，在長椅上休息了一下。"
+        },
+        {
+          "id": "m1-3-u6-cq013",
+          "vocab_id": "m1-3-u6-v013",
+          "question": "You're new to our school. Let me ___. We'll walk through the school together, and I'll point out the library and the gym.",
+          "options": [
+            "leave you alone",
+            "show you around",
+            "take you home",
+            "call you back"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "walk through the school together 和 point out the library and the gym 表示會陪同走訪、介紹校園，所以用 show you around。take you home 則是帶你回家。",
+          "sentence_chinese": "你剛來我們學校，讓我帶你參觀。我們會一起走訪校園，我會指給你看圖書館和體育館。"
+        },
+        {
+          "id": "m1-3-u6-cq014",
+          "vocab_id": "m1-3-u6-v014",
+          "question": "There is a store on the first floor of this ___. People live upstairs, on the other floors.",
+          "options": [
+            "sports field",
+            "playground",
+            "garden",
+            "building"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "the first floor、upstairs 和 the other floors 描述一棟有多個樓層的建築物，所以用 building。sports field 是運動場，題目說的是樓層和住家。",
+          "sentence_chinese": "這棟建築物的一樓有間商店，上面的樓層有人居住。"
+        },
+        {
+          "id": "m1-3-u6-cq015",
+          "vocab_id": "m1-3-u6-v015",
+          "question": "It's raining, so our PE class moves to the ___. It's a large room with space to run and play ball.",
+          "options": [
+            "library",
+            "sports field",
+            "gym",
+            "restroom"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "a large room 加上 run and play ball 指可跑步打球的室內場地，所以用 gym。sports field 指運動場地，題幹描述的是一間室內大房間。",
+          "sentence_chinese": "外面在下雨，所以我們的體育課移到體育館。那是一間大房間，有空間跑步和打球。"
+        },
+        {
+          "id": "m1-3-u6-cq016",
+          "vocab_id": "m1-3-u6-v016",
+          "question": "I lift weights and run at the gym to get stronger. That's how I ___.",
+          "options": [
+            "take a rest",
+            "have dinner",
+            "get dressed",
+            "work out"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "lift weights、run 和 get stronger 都指鍛鍊身體，所以用 work out。take a rest 是停下活動休息。",
+          "sentence_chinese": "我在體育館舉重和跑步，讓自己更強壯。這就是我鍛鍊身體的方式。"
+        },
+        {
+          "id": "m1-3-u6-cq017",
+          "vocab_id": "m1-3-u6-v017",
+          "question": "Our last class ends at four in the afternoon. I meet Sam at the library thirty minutes later, so we meet ___.",
+          "options": [
+            "before school",
+            "during class",
+            "at midnight",
+            "after school"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "last class ends at four 和 thirty minutes later 說明碰面的時間在最後一堂課結束後，所以用 after school。during class 是上課期間。",
+          "sentence_chinese": "我們最後一堂課在下午四點結束。我在三十分鐘後和 Sam 在圖書館碰面，所以我們是在放學後見面。"
+        },
+        {
+          "id": "m1-3-u6-cq018",
+          "vocab_id": "m1-3-u6-v018",
+          "question": "The shop sells only two box sizes, small and ___. The second size is much wider and taller.",
+          "options": [
+            "narrow",
+            "low",
+            "large",
+            "small"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "only two box sizes 表示只有兩種尺寸，much wider and taller 表示第二種比 small 又寬又高，所以用 large。narrow 表示窄的，與這裡說的寬度不符。",
+          "sentence_chinese": "這間店的箱子只有小和大兩種尺寸。第二種寬得多，也高得多。"
+        },
+        {
+          "id": "m1-3-u6-cq019",
+          "vocab_id": "m1-3-u6-v019",
+          "question": "Amy and I are both students in Class 701, so Amy is my ___.",
+          "options": [
+            "cousin",
+            "teacher",
+            "neighbor",
+            "classmate"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "both students in Class 701 表示兩人都是七年一班的學生，所以 Amy 是 classmate。teacher 指老師，Amy 的身分是學生。",
+          "sentence_chinese": "Amy 和我都是七年一班的學生，所以 Amy 是我的同班同學。"
+        },
+        {
+          "id": "m1-3-u6-cq020",
+          "vocab_id": "m1-3-u6-v020",
+          "question": "You're holding these books. Please ___ them on the table so your hands will be free.",
+          "options": [
+            "carry",
+            "find",
+            "put",
+            "hold"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "You're holding these books 表示書正在手上，on the table 和 hands will be free 表示要把書放到桌上，所以用 put。hold 表示拿在手上。",
+          "sentence_chinese": "你正拿著這些書。請把它們放在桌上，這樣雙手就能空下來。"
+        },
+        {
+          "id": "m1-3-u6-cq021",
+          "vocab_id": "m1-3-u6-v021",
+          "question": "There's a flat board on the wall above my desk. I keep my books on that ___.",
+          "options": [
+            "basket",
+            "drawer",
+            "chair",
+            "shelf"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "a flat board on the wall 描述牆上用來放東西的平板，所以用 shelf。drawer 是可抽拉的抽屜。",
+          "sentence_chinese": "我書桌上方的牆上有塊平板。我把書放在那個架子上。"
+        },
+        {
+          "id": "m1-3-u6-cq022",
+          "vocab_id": "m1-3-u6-v022",
+          "question": "The dog is ___ the house, standing in the yard next to it.",
+          "options": [
+            "above",
+            "under",
+            "outside",
+            "inside"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "in the yard next to it 表示狗站在房子旁的院子裡，所以用 outside。inside 表示在房子裡面。",
+          "sentence_chinese": "狗在房子外面，站在旁邊的院子裡。"
+        },
+        {
+          "id": "m1-3-u6-cq023",
+          "vocab_id": "m1-3-u6-v023",
+          "question": "My cat isn't home yet. I think something bad might happen to her, so I ___ about her and can't sleep.",
+          "options": [
+            "worry",
+            "joke",
+            "laugh",
+            "sing"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "something bad might happen 和 can't sleep 表示怕貓發生不好的事而睡不著，所以用 worry。joke about 是拿一件事開玩笑。",
+          "sentence_chinese": "我的貓還沒回家。我怕牠可能出事，擔心得睡不著。"
+        },
+        {
+          "id": "m1-3-u6-cq024",
+          "vocab_id": "m1-3-u6-v024",
+          "question": "I ___ my coat over my shirt on cold mornings so it keeps my body warm.",
+          "options": [
+            "hang up",
+            "wash",
+            "wear",
+            "carry"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "over my shirt 和 keeps my body warm 表示外套穿在身上，所以用 wear。carry 只表示攜帶外套。",
+          "sentence_chinese": "早上天氣冷時，我會把外套穿在襯衫外面，讓身體保暖。"
+        },
+        {
+          "id": "m1-3-u6-cq025",
+          "vocab_id": "m1-3-u6-v025",
+          "question": "An hour ago, Mia went into the library. She did not come out at all, so she is ___ inside.",
+          "options": [
+            "usually",
+            "still",
+            "almost",
+            "not"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「went into the library」和「did not come out at all」表示 Mia 進去後一直沒有出來，所以用 still（仍然）。almost inside 表示快進去了，與她已經在裡面不符。",
+          "sentence_chinese": "一小時前，Mia 走進圖書館。她還沒出來，所以她仍然在裡面。"
+        },
+        {
+          "id": "m1-3-u6-cq026",
+          "vocab_id": "m1-3-u6-v026",
+          "question": "I thought my key was lost. I finally ___ it under the sofa and put it back in my pocket.",
+          "options": [
+            "found",
+            "hid",
+            "left",
+            "lost"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "put it back in my pocket 表示已經把鑰匙放回口袋，所以前面是找到鑰匙，用 find 的過去式 found。lost 則表示弄丟。",
+          "sentence_chinese": "我以為我把鑰匙弄丟了。我終於在沙發底下找到它，並把它放回口袋。"
+        },
+        {
+          "id": "m1-3-u6-cq027",
+          "vocab_id": "m1-3-u6-v027",
+          "question": "Each of my ___ has five toes, and both fit into my new shoes.",
+          "options": [
+            "hands",
+            "arms",
+            "legs",
+            "feet"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "「five toes」和「fit into my new shoes」指出每一隻都有五根腳趾，且能伸進鞋子裡，所以用 feet（雙腳）。legs 指腿，整條腿不會伸進鞋子裡。",
+          "sentence_chinese": "我的兩隻腳各有五根腳趾，而且都穿得進我的新鞋。"
+        },
+        {
+          "id": "m1-3-u6-cq028",
+          "vocab_id": "m1-3-u6-v028",
+          "question": "I feel ___ because my stomach is empty and I really want to eat.",
+          "options": [
+            "full",
+            "hungry",
+            "thirsty",
+            "warm"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「my stomach is empty」加上「really want to eat」說明肚子空空、想吃東西，所以用 hungry（飢餓的）。thirsty 指想喝水。",
+          "sentence_chinese": "我肚子空空的，很想吃東西，所以覺得很餓。"
+        },
+        {
+          "id": "m1-3-u6-cq029",
+          "vocab_id": "m1-3-u6-v029",
+          "question": "I put cheese between two pieces of bread to make a ___ for lunch.",
+          "options": [
+            "sandwich",
+            "cake",
+            "salad",
+            "soup"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "「cheese between two pieces of bread」指把起司夾在兩片麵包中間，所以用 sandwich（三明治）。salad 可以放起司，這裡的關鍵是把起司夾在麵包中間。",
+          "sentence_chinese": "我把起司夾在兩片麵包之間，做了一份三明治當午餐。"
+        },
+        {
+          "id": "m1-3-u6-cq030",
+          "vocab_id": "m1-3-u6-v030",
+          "question": "I needed a few weeks to ___ at my new school. Now I know what to do each day and I don't feel lost there.",
+          "options": [
+            "find my feet",
+            "find my shoes",
+            "get lost",
+            "take a rest"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "at my new school 和 know what to do each day 表示現在熟悉每天要做什麼，已逐漸適應新學校，所以用 find my feet。find my shoes 指的是找到鞋子。",
+          "sentence_chinese": "我花了幾個星期才適應新學校。現在我知道每天要做什麼，在那裡也不會覺得茫然。"
+        },
+        {
+          "id": "m1-3-u6-cq031",
+          "vocab_id": "m1-3-u6-v031",
+          "question": "I can read and say this English word, but I don't know what it means. Can you tell me its ___?",
+          "options": [
+            "sound",
+            "meaning",
+            "spelling",
+            "size"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「I don't know what it means」指出想知道這個字是什麼意思，所以用 meaning（意思）。spelling 指單字由哪些字母組成。",
+          "sentence_chinese": "我會讀也會念這個英文單字，但不知道它的意思。你能告訴我它的意思嗎？"
+        },
+        {
+          "id": "m1-3-u6-cq032",
+          "vocab_id": "m1-3-u6-v032",
+          "question": "I don't know who will win, and no one has told me. I ___ our team will win, but that's just my opinion.",
+          "options": [
+            "think",
+            "hear",
+            "know",
+            "prove"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "I don't know who will win 和 just my opinion 表示說話者只是提出自己的看法，所以用 think。know 表示確定知道答案。",
+          "sentence_chinese": "我不知道誰會贏，也沒有人告訴我。我認為我們隊會贏，但那只是我自己的看法。"
+        },
+        {
+          "id": "m1-3-u6-cq033",
+          "vocab_id": "m1-3-u6-v033",
+          "question": "We have ___ books in our home, over two hundred of them.",
+          "options": [
+            "only ten",
+            "a few",
+            "no",
+            "a lot of"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "「over two hundred」表示超過兩百本，所以用 a lot of（許多）。a few 表示少數幾本，和這個數量不符。",
+          "sentence_chinese": "我們家裡有很多書，超過兩百本。"
+        },
+        {
+          "id": "m1-3-u6-cq034",
+          "vocab_id": "m1-3-u6-v034",
+          "question": "There's only one ___ in the box, and it's a pencil.",
+          "options": [
+            "thing",
+            "book",
+            "sandwich",
+            "animal"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "「it's a pencil」說明盒內唯一的物品是一枝鉛筆，所以用 thing（物品）。book 指書，鉛筆是拿來寫字的物品。",
+          "sentence_chinese": "盒子裡只有一樣東西，是一枝鉛筆。"
+        },
+        {
+          "id": "m1-3-u6-cq035",
+          "vocab_id": "m1-3-u6-v035",
+          "question": "We usually stop the game when it rains, and it is raining today. ___, we are still playing.",
+          "options": [
+            "In other words",
+            "For example",
+            "However",
+            "As a result"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "「usually stop the game when it rains」說明平常下雨會停賽，「we are still playing」表示今天仍然繼續打，所以用 However（然而）。As a result 用來引出前一件事造成的結果。",
+          "sentence_chinese": "下雨時我們通常會停止比賽，今天正在下雨。然而，我們還在繼續打。"
+        },
+        {
+          "id": "m1-3-u6-cq036",
+          "vocab_id": "m1-3-u6-v036",
+          "question": "When I say Mia is ___, I mean she smiles and makes new students feel welcome.",
+          "options": [
+            "quiet",
+            "friendly",
+            "busy",
+            "strict"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "「smiles and makes new students feel welcome」說明 Mia 待人友善，所以用 friendly。quiet 是安靜的，指聲音或說話多寡。",
+          "sentence_chinese": "我說 Mia 很友善，意思是她會微笑，並讓新同學覺得自己受到歡迎。"
+        }
+      ]
+    }
+  }
+}
