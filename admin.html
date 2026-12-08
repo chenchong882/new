@@ -217,9 +217,9 @@
         <button type="button" id="export-reload" disabled>重新載入</button>
         <label for="export-copy-type">複製內容
           <select id="export-copy-type">
-            <option value="both">單字數量＋文法重點</option>
-            <option value="vocab">只複製單字數量</option>
-            <option value="grammar">只複製文法重點</option>
+            <option value="both">單字＋文法</option>
+            <option value="vocab">只複製單字</option>
+            <option value="grammar">只複製文法</option>
           </select>
         </label>
       </div>
@@ -234,11 +234,11 @@
       </div>
       <p id="export-status" class="export-status" role="status" aria-live="polite">載入學生名單中…</p>
       <div class="export-actions">
-        <button type="button" id="export-copy" class="primary" disabled>複製摘要</button>
+        <button type="button" id="export-copy" class="primary" disabled>複製到剪貼簿</button>
         <button type="button" id="export-download" disabled>下載完整 Markdown</button>
       </div>
       <label for="export-preview" class="export-preview-label">複製預覽</label>
-      <textarea id="export-preview" readonly spellcheck="false" placeholder="選好課次後，這裡會顯示要複製的摘要。"></textarea>
+      <textarea id="export-preview" readonly spellcheck="false" placeholder="選好課次後，這裡會列出要複製的內容。"></textarea>
     </details>
 
     <div id="list"></div>
@@ -391,18 +391,27 @@
       else chipsEl.innerHTML = '<span class="mkey-empty">沒有學生</span>';
     }
 
-    function buildMaterialSummary(chapters, type) {
+    function buildMaterialCopyText(chapters, type) {
       return chapters.map(({ code, unit }) => {
         const title = unit.title && unit.title !== code ? `${unit.title}（${code}）` : code;
-        const lines = [title];
-        if (type !== 'grammar') lines.push(`單字：${unit.vocab?.length || 0} 個`);
-        if (type !== 'vocab') {
-          const topics = unit.grammar_tags?.length
-            ? unit.grammar_tags
-            : (unit.grammar?.notes || []).map(note => note.title).filter(Boolean);
-          lines.push(`文法：${topics.join('、') || '未收錄'}`);
+        const sections = [title];
+        if (type !== 'grammar') {
+          const vocab = unit.vocab || [];
+          const entries = vocab.map((item, index) => {
+            const partOfSpeech = item.part_of_speech ? `（${item.part_of_speech}）` : '';
+            const meaning = item.chinese ? `：${item.chinese}` : '';
+            return `${index + 1}. ${item.display_word || item.word}${partOfSpeech}${meaning}`;
+          });
+          sections.push([`單字（${vocab.length} 個）`, ...entries].join('\n'));
         }
-        return lines.join('\n');
+        if (type !== 'vocab') {
+          const titles = (unit.grammar?.notes || []).map(note => note.title).filter(Boolean);
+          const topics = titles.length ? titles : (unit.grammar_tags || []);
+          sections.push(topics.length
+            ? ['文法', ...topics.map(topic => `- ${topic}`)].join('\n')
+            : '未收錄文法。');
+        }
+        return sections.join('\n\n');
       }).join('\n\n');
     }
 
@@ -480,7 +489,7 @@
           return;
         }
         selectedChapters = rows;
-        preview.value = buildMaterialSummary(rows, copyType.value);
+        preview.value = buildMaterialCopyText(rows, copyType.value);
         el('copy').disabled = copying;
         el('download').disabled = false;
         status(`已選 ${rows.length} 課。`);
@@ -564,7 +573,7 @@
         let copied = false;
         try { await navigator.clipboard.writeText(content); copied = true; }
         catch {
-          // 剪貼簿無法使用時，選取摘要供手動複製。
+          // 剪貼簿無法使用時，選取預覽內容供手動複製。
           if (version === requestVersion && preview.value === content) {
             preview.focus(); preview.select(); preview.setSelectionRange(0, content.length);
             try { copied = document.execCommand('copy'); } catch { /* 顯示手動複製提示 */ }
@@ -573,7 +582,7 @@
         copying = false;
         el('copy').disabled = !preview.value;
         if (version !== requestVersion || preview.value !== content) return;
-        status(copied ? '摘要已複製。' : '無法自動複製。摘要已選取，請長按選取範圍，或按 Ctrl+C／⌘C 複製。', !copied);
+        status(copied ? '已複製到剪貼簿。' : '無法自動複製。內容已選取，請長按選取範圍，或按 Ctrl+C／⌘C 複製。', !copied);
       });
       el('download').addEventListener('click', () => {
         if (!selectedChapters.length) return;
