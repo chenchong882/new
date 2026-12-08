@@ -212,10 +212,16 @@
       <summary>
         <h2 id="export-heading">教材匯出<span class="panel-toggle-hint" aria-hidden="true"></span></h2>
       </summary>
-      <p class="mkey-lead">選學生與課次，拿取網站已收錄的單字、片語、例句與文法，方便備課或交給 AI 製作教材。保留原有分類，不含測驗題與答案。</p>
       <div class="export-controls">
         <label for="export-student">來源學生 <select id="export-student" disabled></select></label>
         <button type="button" id="export-reload" disabled>重新載入</button>
+        <label for="export-copy-type">複製內容
+          <select id="export-copy-type">
+            <option value="both">單字數量＋文法重點</option>
+            <option value="vocab">只複製單字數量</option>
+            <option value="grammar">只複製文法重點</option>
+          </select>
+        </label>
       </div>
       <fieldset class="export-units" id="export-units" disabled>
         <legend>匯出課次（預設本次段考，可複選）</legend>
@@ -228,11 +234,11 @@
       </div>
       <p id="export-status" class="export-status" role="status" aria-live="polite">載入學生名單中…</p>
       <div class="export-actions">
-        <button type="button" id="export-copy" class="primary" disabled>複製全文</button>
-        <button type="button" id="export-download" disabled>下載 Markdown</button>
+        <button type="button" id="export-copy" class="primary" disabled>複製摘要</button>
+        <button type="button" id="export-download" disabled>下載完整 Markdown</button>
       </div>
-      <label for="export-preview" class="export-preview-label">全文預覽</label>
-      <textarea id="export-preview" readonly spellcheck="false" placeholder="選好課次後，這裡會顯示匯出全文。"></textarea>
+      <label for="export-preview" class="export-preview-label">複製預覽</label>
+      <textarea id="export-preview" readonly spellcheck="false" placeholder="選好課次後，這裡會顯示要複製的摘要。"></textarea>
     </details>
 
     <div id="list"></div>
@@ -385,6 +391,21 @@
       else chipsEl.innerHTML = '<span class="mkey-empty">沒有學生</span>';
     }
 
+    function buildMaterialSummary(chapters, type) {
+      return chapters.map(({ code, unit }) => {
+        const title = unit.title && unit.title !== code ? `${unit.title}（${code}）` : code;
+        const lines = [title];
+        if (type !== 'grammar') lines.push(`單字：${unit.vocab?.length || 0} 個`);
+        if (type !== 'vocab') {
+          const topics = unit.grammar_tags?.length
+            ? unit.grammar_tags
+            : (unit.grammar?.notes || []).map(note => note.title).filter(Boolean);
+          lines.push(`文法：${topics.join('、') || '未收錄'}`);
+        }
+        return lines.join('\n');
+      }).join('\n\n');
+    }
+
     // 直接擷取原始教材；不合併同義字，也不由題庫推測文法。
     function buildMaterialMarkdown(student, chapters) {
       const md = value => String(value ?? '').replace(/\r\n?/g, '\n')
@@ -433,6 +454,7 @@
     function setupMaterialExport(students) {
       const el = name => document.getElementById('export-' + name);
       const studentSelect = el('student'), choices = el('choices'), preview = el('preview');
+      const copyType = el('copy-type');
       const selectionButtons = ['current', 'all', 'clear'].map(el);
       let chapters = [], currentCodes = new Set(), requestVersion = 0;
       let activeStudent = null, selectedChapters = [], copying = false;
@@ -458,13 +480,10 @@
           return;
         }
         selectedChapters = rows;
-        preview.value = buildMaterialMarkdown(activeStudent, rows);
+        preview.value = buildMaterialSummary(rows, copyType.value);
         el('copy').disabled = copying;
         el('download').disabled = false;
-        const count = field => rows.reduce((sum, row) => sum + (row.unit[field] || []).length, 0);
-        const notes = rows.reduce((sum, row) => sum + (row.unit.grammar?.notes || []).length, 0);
-        const missing = rows.filter(row => !row.unit.grammar?.notes?.length).length;
-        status(`已選 ${rows.length} 課・單字 ${count('vocab')} 項・片語 ${count('phrases')} 項・文法筆記 ${notes} 項。${missing ? `其中 ${missing} 課未收錄文法筆記。` : ''}`);
+        status(`已選 ${rows.length} 課。`);
       }
       async function readJson(path) {
         const response = await fetch(path, { cache: 'no-store' });
@@ -525,6 +544,9 @@
         studentSelect.appendChild(option);
       });
       choices.addEventListener('change', refresh);
+      copyType.addEventListener('change', () => {
+        if (chapters.length) refresh();
+      });
       studentSelect.addEventListener('change', load);
       el('reload').addEventListener('click', load);
       ['current', 'all', 'clear'].forEach(action => el(action).addEventListener('click', () => {
@@ -542,7 +564,7 @@
         let copied = false;
         try { await navigator.clipboard.writeText(content); copied = true; }
         catch {
-          // 非 HTTPS 或剪貼簿被拒絕時，保留可選取的全文供手動複製。
+          // 剪貼簿無法使用時，選取摘要供手動複製。
           if (version === requestVersion && preview.value === content) {
             preview.focus(); preview.select(); preview.setSelectionRange(0, content.length);
             try { copied = document.execCommand('copy'); } catch { /* 顯示手動複製提示 */ }
@@ -551,14 +573,15 @@
         copying = false;
         el('copy').disabled = !preview.value;
         if (version !== requestVersion || preview.value !== content) return;
-        status(copied ? '全文已複製，可以貼到 AI 對話或文件中。' : '無法自動複製，已選取全文；請長按選取範圍，或按 Ctrl+C／⌘C 複製。', !copied);
+        status(copied ? '摘要已複製。' : '無法自動複製。摘要已選取，請長按選取範圍，或按 Ctrl+C／⌘C 複製。', !copied);
       });
       el('download').addEventListener('click', () => {
-        if (!preview.value) return;
+        if (!selectedChapters.length) return;
         const clean = value => String(value).replace(/[\\/:*?"<>|\u0000-\u001f\u007f]/g, '_');
         const codes = selectedChapters.map(row => row.code).join('_');
         const filename = `${clean(activeStudent.name || activeStudent.id).slice(0, 40)}-${clean(codes).slice(0, 100)}-教材.md`;
-        const url = URL.createObjectURL(new Blob([preview.value], { type: 'text/markdown;charset=utf-8' }));
+        const content = buildMaterialMarkdown(activeStudent, selectedChapters);
+        const url = URL.createObjectURL(new Blob([content], { type: 'text/markdown;charset=utf-8' }));
         const link = document.createElement('a');
         link.href = url; link.download = filename;
         document.body.appendChild(link); link.click(); link.remove();
