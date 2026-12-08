@@ -138,8 +138,8 @@
     .export-panel button:disabled { opacity: .45; cursor: not-allowed; }
     .export-panel button:not(:disabled):hover { border-color: #67e8f9; }
     .export-panel :focus-visible { outline: 3px solid #facc15; outline-offset: 3px; }
-    .export-units { border: 0; padding: 0; margin: 16px 0; min-width: 0; }
-    .export-units legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
+    .export-units, .export-types { border: 0; padding: 0; margin: 16px 0; min-width: 0; }
+    .export-panel legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
     .export-choices { display: flex; flex-wrap: wrap; gap: 8px; }
     .export-choice {
       display: flex; align-items: center; gap: 8px; min-height: 44px; max-width: 100%;
@@ -148,6 +148,25 @@
     }
     .export-choice input { width: 18px; height: 18px; flex-shrink: 0; accent-color: #67e8f9; }
     .export-choice small { display: block; color: #cbd5e1; margin-top: 3px; }
+    .export-type-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .export-type { position: relative; display: grid; min-width: 0; cursor: pointer; }
+    .export-type input {
+      position: absolute; top: 50%; left: 12px; transform: translateY(-50%);
+      width: 18px; height: 18px; margin: 0; accent-color: #67e8f9;
+    }
+    .export-type-text {
+      display: grid; align-content: center; gap: 4px; min-height: 56px;
+      padding: 9px 12px 9px 42px; border: 1px solid #64748b; border-radius: 10px;
+      background: #0f172a; line-height: 1.4; overflow-wrap: anywhere;
+    }
+    .export-type-text small { color: #cbd5e1; }
+    .export-type input:checked + .export-type-text { border-color: #67e8f9; background: #103341; }
+    .export-type input:checked + .export-type-text strong { color: #a5f3fc; }
+    .export-type input:focus-visible { outline: none; }
+    .export-type input:focus-visible + .export-type-text { outline: 3px solid #facc15; outline-offset: 3px; }
+    @media (hover: hover) {
+      .export-type:hover .export-type-text { border-color: #67e8f9; }
+    }
     .export-status { margin: 12px 0; color: #cbd5e1; line-height: 1.6; overflow-wrap: anywhere; }
     .export-status.error { color: #fca5a5; }
     .export-preview-label { display: block; margin: 16px 0 8px; font-weight: 700; }
@@ -155,6 +174,9 @@
       display: block; width: 100%; min-height: 220px; resize: vertical; padding: 12px;
       font: 16px/1.7 ui-monospace, monospace; color: #e2e8f0; background: #020617;
       border: 1px solid #64748b; border-radius: 8px;
+    }
+    @media (max-width: 640px) {
+      .export-type-options { grid-template-columns: minmax(0, 1fr); }
     }
     @media (max-width: 480px) {
       .export-controls > label { width: 100%; }
@@ -215,13 +237,6 @@
       <div class="export-controls">
         <label for="export-student">來源學生 <select id="export-student" disabled></select></label>
         <button type="button" id="export-reload" disabled>重新載入</button>
-        <label for="export-copy-type">複製內容
-          <select id="export-copy-type">
-            <option value="both">單字＋文法</option>
-            <option value="vocab">只複製單字</option>
-            <option value="grammar">只複製文法</option>
-          </select>
-        </label>
       </div>
       <fieldset class="export-units" id="export-units" disabled>
         <legend>匯出課次（預設本次段考，可複選）</legend>
@@ -233,6 +248,23 @@
         <button type="button" id="export-clear" disabled>清除選取</button>
       </div>
       <p id="export-status" class="export-status" role="status" aria-live="polite">載入學生名單中…</p>
+      <fieldset class="export-types" id="export-copy-types">
+        <legend>複製內容</legend>
+        <div class="export-type-options">
+          <label class="export-type">
+            <input type="radio" name="export-copy-type" value="both" aria-labelledby="export-both-label" aria-describedby="export-both-description" checked>
+            <span class="export-type-text"><strong id="export-both-label">單字＋文法</strong><small id="export-both-description">單字清單、文法重點標題</small></span>
+          </label>
+          <label class="export-type">
+            <input type="radio" name="export-copy-type" value="vocab" aria-labelledby="export-vocab-label" aria-describedby="export-vocab-description">
+            <span class="export-type-text"><strong id="export-vocab-label">只複製單字</strong><small id="export-vocab-description">英文、詞性、中譯</small></span>
+          </label>
+          <label class="export-type">
+            <input type="radio" name="export-copy-type" value="grammar" aria-labelledby="export-grammar-label" aria-describedby="export-grammar-description">
+            <span class="export-type-text"><strong id="export-grammar-label">只複製文法</strong><small id="export-grammar-description">文法重點標題</small></span>
+          </label>
+        </div>
+      </fieldset>
       <div class="export-actions">
         <button type="button" id="export-copy" class="primary" disabled>複製到剪貼簿</button>
         <button type="button" id="export-download" disabled>下載完整 Markdown</button>
@@ -463,7 +495,7 @@
     function setupMaterialExport(students) {
       const el = name => document.getElementById('export-' + name);
       const studentSelect = el('student'), choices = el('choices'), preview = el('preview');
-      const copyType = el('copy-type');
+      const copyTypes = el('copy-types');
       const selectionButtons = ['current', 'all', 'clear'].map(el);
       let chapters = [], currentCodes = new Set(), requestVersion = 0;
       let activeStudent = null, selectedChapters = [], copying = false;
@@ -489,7 +521,9 @@
           return;
         }
         selectedChapters = rows;
-        preview.value = buildMaterialCopyText(rows, copyType.value);
+        const copyType = copyTypes.querySelector('input:checked').value;
+        preview.value = buildMaterialCopyText(rows, copyType);
+        preview.scrollTop = 0;
         el('copy').disabled = copying;
         el('download').disabled = false;
         status(`已選 ${rows.length} 課。`);
@@ -553,7 +587,7 @@
         studentSelect.appendChild(option);
       });
       choices.addEventListener('change', refresh);
-      copyType.addEventListener('change', () => {
+      copyTypes.addEventListener('change', () => {
         if (chapters.length) refresh();
       });
       studentSelect.addEventListener('change', load);
