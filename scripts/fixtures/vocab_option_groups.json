@@ -3405,6 +3405,179 @@
       "vocab_count": 7,
       "phrase_count": 2,
       "groups": []
+    },
+    {
+      "file": "data/前鎮/qz-level10-u7.json",
+      "unit": "qz-level10-u7",
+      "vocab_count": 41,
+      "phrase_count": 3,
+      "groups": [
+        {
+          "option_group": "frequency",
+          "members": [
+            {
+              "id": "qz-level10-u7-v002",
+              "word": "frequency",
+              "chinese": "頻率；頻繁"
+            },
+            {
+              "id": "qz-level10-u7-v003",
+              "word": "frequent",
+              "chinese": "頻繁的"
+            }
+          ]
+        },
+        {
+          "option_group": "world",
+          "members": [
+            {
+              "id": "qz-level10-u7-v007",
+              "word": "global",
+              "chinese": "全球的；整體的；全面的"
+            },
+            {
+              "id": "qz-level10-u7-v008",
+              "word": "globe",
+              "chinese": "地球；世界；球狀物"
+            }
+          ]
+        },
+        {
+          "option_group": "entrance",
+          "members": [
+            {
+              "id": "qz-level10-u7-v010",
+              "word": "hallway",
+              "chinese": "門廳；走廊"
+            },
+            {
+              "id": "qz-level10-u7-v030",
+              "word": "lobby",
+              "chinese": "旅館等的大廳"
+            }
+          ]
+        },
+        {
+          "option_group": "home",
+          "members": [
+            {
+              "id": "qz-level10-u7-v014",
+              "word": "homeland",
+              "chinese": "祖國；故鄉"
+            },
+            {
+              "id": "qz-level10-u7-v015",
+              "word": "hometown",
+              "chinese": "家鄉"
+            },
+            {
+              "id": "qz-level10-u7-v038",
+              "word": "native",
+              "chinese": "本地的；天生的；當地人"
+            }
+          ]
+        },
+        {
+          "option_group": "inside",
+          "members": [
+            {
+              "id": "qz-level10-u7-v018",
+              "word": "indoor",
+              "chinese": "室內的"
+            },
+            {
+              "id": "qz-level10-u7-v019",
+              "word": "indoors",
+              "chinese": "在室內"
+            },
+            {
+              "id": "qz-level10-u7-v021",
+              "word": "inner",
+              "chinese": "內部的；內心的"
+            }
+          ]
+        },
+        {
+          "option_group": "lodging",
+          "members": [
+            {
+              "id": "qz-level10-u7-v020",
+              "word": "inn",
+              "chinese": "通常位於鄉間的旅店"
+            },
+            {
+              "id": "qz-level10-u7-v037",
+              "word": "motel",
+              "chinese": "汽車旅館"
+            }
+          ]
+        },
+        {
+          "option_group": "jail",
+          "members": [
+            {
+              "id": "qz-level10-u7-v022",
+              "word": "jail",
+              "chinese": "監獄；監禁；拘留"
+            },
+            {
+              "id": "qz-level10-u7-p002",
+              "word": "be sent to jail",
+              "chinese": "被關入獄"
+            }
+          ]
+        },
+        {
+          "option_group": "childcare",
+          "members": [
+            {
+              "id": "qz-level10-u7-v023",
+              "word": "kindergarten",
+              "chinese": "幼稚園；托兒所"
+            },
+            {
+              "id": "qz-level10-u7-v041",
+              "word": "nursery",
+              "chinese": "托兒所；育兒室"
+            }
+          ]
+        },
+        {
+          "option_group": "recent",
+          "members": [
+            {
+              "id": "qz-level10-u7-v027",
+              "word": "lately",
+              "chinese": "近來；最近"
+            },
+            {
+              "id": "qz-level10-u7-v040",
+              "word": "nowadays",
+              "chinese": "現今；當今"
+            }
+          ]
+        },
+        {
+          "option_group": "place",
+          "members": [
+            {
+              "id": "qz-level10-u7-v031",
+              "word": "locate",
+              "chinese": "確定……的位置"
+            },
+            {
+              "id": "qz-level10-u7-v032",
+              "word": "location",
+              "chinese": "位置；地點"
+            },
+            {
+              "id": "qz-level10-u7-p003",
+              "word": "be located in/at/on",
+              "chinese": "位於……；坐落在……"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

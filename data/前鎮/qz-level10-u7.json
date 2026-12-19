@@ -1,0 +1,2202 @@
+{
+  "units": {
+    "qz-level10-u7": {
+      "title": "U7",
+      "level": 10,
+      "grammar_tags": [
+        "被動語態",
+        "現在完成式",
+        "介系詞後接動名詞",
+        "形容詞與副詞"
+      ],
+      "source_section": "4-2",
+      "source_pages": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "source_description": "英文字彙字識＋ Levels 3&4，4-2 編號 1–41 與標示片語。文法由例句整理，測驗與文法重組為自編。",
+      "vocab": [
+        {
+          "id": "qz-level10-u7-v001",
+          "word": "fountain",
+          "part_of_speech": "名",
+          "chinese": "噴水池",
+          "sentence": "There is a beautiful fountain in the park.",
+          "sentence_chinese": "公園裡有一座美麗的噴水池。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v002",
+          "word": "frequency",
+          "part_of_speech": "名",
+          "chinese": "頻率；頻繁",
+          "sentence": "This radio station broadcasts on five different frequencies.",
+          "sentence_chinese": "這家電臺使用五種不同的頻率廣播。",
+          "sentence_source": "課本原句",
+          "option_group": "frequency"
+        },
+        {
+          "id": "qz-level10-u7-v003",
+          "word": "frequent",
+          "part_of_speech": "形",
+          "chinese": "頻繁的",
+          "sentence": "Because she loves the view and service, Mrs. Brown is a frequent guest at our hotel.",
+          "sentence_chinese": "布朗太太很喜歡這裡的景色和服務，所以是我們飯店的常客。",
+          "sentence_source": "課本原句",
+          "option_group": "frequency"
+        },
+        {
+          "id": "qz-level10-u7-v004",
+          "word": "gallery",
+          "part_of_speech": "名",
+          "chinese": "畫廊",
+          "sentence": "You can see Mike's photos on display right now at a gallery downtown.",
+          "sentence_chinese": "現在到市中心的一家畫廊就能看到麥克展出的照片。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v005",
+          "word": "garage",
+          "part_of_speech": "名",
+          "chinese": "車庫；修車廠",
+          "sentence": "There isn't enough space in the garage to park two cars, so we have to park one outside.",
+          "sentence_chinese": "車庫停不下兩輛車，所以我們得把其中一輛停在外面。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v006",
+          "word": "generation",
+          "part_of_speech": "名",
+          "chinese": "一代；世代；產生",
+          "sentence": "Although Robin is part of the younger generation, he already owns a company.",
+          "sentence_chinese": "羅賓雖然屬於年輕一代，卻已經擁有一家公司。",
+          "sentence_source": "照片裁切，AI 補全"
+        },
+        {
+          "id": "qz-level10-u7-v007",
+          "word": "global",
+          "part_of_speech": "形",
+          "chinese": "全球的；整體的；全面的",
+          "sentence": "The greenhouse effect is a global problem, not just one country's problem.",
+          "sentence_chinese": "溫室效應是全球的問題，並非單一國家的問題。",
+          "sentence_source": "課本原句",
+          "option_group": "world"
+        },
+        {
+          "id": "qz-level10-u7-v008",
+          "word": "globe",
+          "part_of_speech": "名",
+          "chinese": "地球；世界；球狀物",
+          "sentence": "Nathan has traveled around the globe in his search for the perfect beach.",
+          "sentence_chinese": "奈森為了尋找理想的海灘，已經環遊世界。",
+          "sentence_source": "課本原句",
+          "option_group": "world"
+        },
+        {
+          "id": "qz-level10-u7-v009",
+          "word": "greenhouse",
+          "part_of_speech": "名",
+          "chinese": "花房；溫室",
+          "sentence": "My mother grows tomato plants in her greenhouse.",
+          "sentence_chinese": "我媽媽在溫室裡種番茄。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v010",
+          "word": "hallway",
+          "part_of_speech": "名",
+          "chinese": "門廳；走廊",
+          "sentence": "Please hang up your coat in the hallway before coming in.",
+          "sentence_chinese": "進來前請先把外套掛在門廳裡。",
+          "sentence_source": "課本原句",
+          "option_group": "entrance"
+        },
+        {
+          "id": "qz-level10-u7-v011",
+          "word": "harbor",
+          "part_of_speech": "名",
+          "chinese": "港口",
+          "sentence": "During the typhoon, the ships stayed in the harbor for safety.",
+          "sentence_chinese": "颱風來襲期間，船隻為了安全而停在港內。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v012",
+          "word": "headquarters",
+          "part_of_speech": "名",
+          "chinese": "總部",
+          "sentence": "The company has many branch offices but its headquarters is in New York City.",
+          "sentence_chinese": "這家公司有許多分公司，總部設在紐約市。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v013",
+          "word": "hive",
+          "part_of_speech": "名",
+          "chinese": "蜂窩",
+          "sentence": "If you see a bee flying around, its hive won't be far away.",
+          "sentence_chinese": "如果你看見蜜蜂在附近飛，牠的蜂窩應該就在不遠處。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v014",
+          "word": "homeland",
+          "part_of_speech": "名",
+          "chinese": "祖國；故鄉",
+          "sentence": "Chuck didn't realize what his homeland meant to him until he had lived abroad for several years.",
+          "sentence_chinese": "查克在國外住了幾年後，才明白祖國對他的意義。",
+          "sentence_source": "課本原句",
+          "option_group": "home"
+        },
+        {
+          "id": "qz-level10-u7-v015",
+          "word": "hometown",
+          "part_of_speech": "名",
+          "chinese": "家鄉",
+          "sentence": "Chicago is my hometown, but I consider Taipei my home now.",
+          "sentence_chinese": "芝加哥是我的家鄉，但我現在把臺北當成自己的家。",
+          "sentence_source": "課本原句",
+          "option_group": "home"
+        },
+        {
+          "id": "qz-level10-u7-v016",
+          "word": "hourly",
+          "part_of_speech": "形／副",
+          "chinese": "每小時的；每小時",
+          "sentence": "Judy complained that her hourly wage was not high enough.",
+          "sentence_chinese": "茱蒂抱怨她的時薪不夠高。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v017",
+          "word": "immediate",
+          "part_of_speech": "形",
+          "chinese": "直接的；立刻的",
+          "sentence": "When he cut his hand, Fred needed immediate medical care to stop the bleeding.",
+          "sentence_chinese": "佛瑞德割傷了手，需要立刻接受治療來止血。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v018",
+          "word": "indoor",
+          "part_of_speech": "形",
+          "chinese": "室內的",
+          "sentence": "We have an indoor swimming pool at home, so we can swim rain or shine.",
+          "sentence_chinese": "家裡有室內游泳池，所以不論晴雨我們都能游泳。",
+          "sentence_source": "課本原句",
+          "option_group": "inside"
+        },
+        {
+          "id": "qz-level10-u7-v019",
+          "word": "indoors",
+          "part_of_speech": "副",
+          "chinese": "在室內",
+          "sentence": "We were kept indoors all week by bad weather.",
+          "sentence_chinese": "天氣惡劣，我們整週都只能待在室內。",
+          "sentence_source": "課本原句",
+          "option_group": "inside"
+        },
+        {
+          "id": "qz-level10-u7-v020",
+          "word": "inn",
+          "part_of_speech": "名",
+          "chinese": "通常位於鄉間的旅店",
+          "sentence": "We stayed two nights at the country inn.",
+          "sentence_chinese": "我們在那家鄉間旅店住了兩晚。",
+          "sentence_source": "課本原句",
+          "option_group": "lodging"
+        },
+        {
+          "id": "qz-level10-u7-v021",
+          "word": "inner",
+          "part_of_speech": "形",
+          "chinese": "內部的；內心的",
+          "sentence": "Tina dared not express her true inner feelings when asked what she thought of her boyfriend's gift.",
+          "sentence_chinese": "有人問蒂娜覺得男友送的禮物如何時，她不敢說出內心真正的感受。",
+          "sentence_source": "課本原句",
+          "option_group": "inside"
+        },
+        {
+          "id": "qz-level10-u7-v022",
+          "word": "jail",
+          "part_of_speech": "名／動",
+          "chinese": "監獄；監禁；拘留",
+          "sentence": "The man is serving time in jail for robbery.",
+          "sentence_chinese": "那名男子因搶劫正在獄中服刑。",
+          "sentence_source": "課本原句",
+          "option_group": "jail"
+        },
+        {
+          "id": "qz-level10-u7-v023",
+          "word": "kindergarten",
+          "part_of_speech": "名",
+          "chinese": "幼稚園；托兒所",
+          "sentence": "In kindergarten, children learn to draw with crayons and sing simple songs.",
+          "sentence_chinese": "孩子們在幼稚園學習用蠟筆畫畫和唱簡單的歌。",
+          "sentence_source": "照片裁切，AI 補全",
+          "option_group": "childcare"
+        },
+        {
+          "id": "qz-level10-u7-v024",
+          "word": "kingdom",
+          "part_of_speech": "名",
+          "chinese": "王國",
+          "sentence": "In fairy tales, knights fight hard to protect their kingdoms from the attack of enemies.",
+          "sentence_chinese": "在童話故事裡，騎士奮戰保衛王國，抵禦敵人攻擊。",
+          "sentence_source": "照片裁切，AI 補全"
+        },
+        {
+          "id": "qz-level10-u7-v025",
+          "word": "laboratory",
+          "part_of_speech": "名",
+          "chinese": "實驗室",
+          "sentence": "All the new drug samples will be sent to the laboratory for analysis.",
+          "sentence_chinese": "所有新藥樣品都會送到實驗室分析。",
+          "sentence_source": "照片裁切，AI 補全",
+          "display_word": "laboratory / lab"
+        },
+        {
+          "id": "qz-level10-u7-v026",
+          "word": "landmark",
+          "part_of_speech": "名",
+          "chinese": "地標；里程碑",
+          "sentence": "The first moonwalk was a landmark in human history.",
+          "sentence_chinese": "人類首次登上月球是歷史上的重要里程碑。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v027",
+          "word": "lately",
+          "part_of_speech": "副",
+          "chinese": "近來；最近",
+          "sentence": "Kevin must be busy lately because he hasn't been at soccer practice this week.",
+          "sentence_chinese": "凱文最近一定很忙，因為他這週都沒來練足球。",
+          "sentence_source": "課本原句",
+          "option_group": "recent"
+        },
+        {
+          "id": "qz-level10-u7-v028",
+          "word": "lifetime",
+          "part_of_speech": "名",
+          "chinese": "一生；終身",
+          "sentence": "The professor devoted a lifetime to educating people about the rainforest.",
+          "sentence_chinese": "那位教授畢生致力於教導大家認識雨林。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v029",
+          "word": "lighthouse",
+          "part_of_speech": "名",
+          "chinese": "燈塔",
+          "sentence": "Lighthouses stop ships from crashing into rocks.",
+          "sentence_chinese": "燈塔能防止船隻撞上岩石。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v030",
+          "word": "lobby",
+          "part_of_speech": "名",
+          "chinese": "旅館等的大廳",
+          "sentence": "In most hotels, you check in at the lobby desk.",
+          "sentence_chinese": "大部分的飯店都在大廳櫃檯辦理入住。",
+          "sentence_source": "課本原句",
+          "option_group": "entrance"
+        },
+        {
+          "id": "qz-level10-u7-v031",
+          "word": "locate",
+          "part_of_speech": "動",
+          "chinese": "確定……的位置",
+          "sentence": "If you have trouble locating one of the reference books, please don't hesitate to ask a librarian for assistance.",
+          "sentence_chinese": "如果你找不到某本參考書，請儘管向圖書館員求助。",
+          "sentence_source": "課本原句",
+          "option_group": "place"
+        },
+        {
+          "id": "qz-level10-u7-v032",
+          "word": "location",
+          "part_of_speech": "名",
+          "chinese": "位置；地點",
+          "sentence": "We have found a good location in the business district of town to open our new restaurant.",
+          "sentence_chinese": "我們在市區的商業區找到了適合開新餐廳的地點。",
+          "sentence_source": "課本原句",
+          "option_group": "place"
+        },
+        {
+          "id": "qz-level10-u7-v033",
+          "word": "mall",
+          "part_of_speech": "名",
+          "chinese": "購物中心",
+          "sentence": "In addition to various stores, malls usually have food courts.",
+          "sentence_chinese": "購物中心除了有各式商店，通常還有美食街。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v034",
+          "word": "meanwhile",
+          "part_of_speech": "副",
+          "chinese": "同時；在此期間",
+          "sentence": "The doctor said he would see me in a week. Meanwhile, I had to rest and take my medicine.",
+          "sentence_chinese": "醫生說一週後再回診。這段期間我得休息和吃藥。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v035",
+          "word": "mill",
+          "part_of_speech": "名",
+          "chinese": "磨坊；製造廠",
+          "sentence": "In the past, horses were used at mills to help grind grains into flour.",
+          "sentence_chinese": "從前磨坊會用馬協助將穀物磨成麵粉。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v036",
+          "word": "monthly",
+          "part_of_speech": "形／副",
+          "chinese": "每月的；每月",
+          "sentence": "Most workers are paid monthly, not weekly.",
+          "sentence_chinese": "大部分勞工領月薪，而非週薪。",
+          "sentence_source": "課本原句"
+        },
+        {
+          "id": "qz-level10-u7-v037",
+          "word": "motel",
+          "part_of_speech": "名",
+          "chinese": "汽車旅館",
+          "sentence": "Many people stay in motels when they travel as they are cheaper than hotels.",
+          "sentence_chinese": "許多人旅行時住汽車旅館，因為比一般飯店便宜。",
+          "sentence_source": "課本原句",
+          "option_group": "lodging"
+        },
+        {
+          "id": "qz-level10-u7-v038",
+          "word": "native",
+          "part_of_speech": "形／名",
+          "chinese": "本地的；天生的；當地人",
+          "sentence": "Jenny was raised in Taiwan. English isn't her native language.",
+          "sentence_chinese": "珍妮在臺灣長大，英語並非她的母語。",
+          "sentence_source": "課本原句",
+          "option_group": "home"
+        },
+        {
+          "id": "qz-level10-u7-v039",
+          "word": "neighborhood",
+          "part_of_speech": "名",
+          "chinese": "附近地區；社區",
+          "sentence": "Good neighborhoods have plenty of open spaces and good recreational facilities.",
+          "sentence_chinese": "好的社區有許多開放空間及完善的休閒設施。",
+          "sentence_source": "照片裁切，AI 補全"
+        },
+        {
+          "id": "qz-level10-u7-v040",
+          "word": "nowadays",
+          "part_of_speech": "副",
+          "chinese": "現今；當今",
+          "sentence": "Nowadays people are less likely to get married before the age of 30.",
+          "sentence_chinese": "如今人們較少在三十歲前結婚。",
+          "sentence_source": "照片裁切，AI 補全",
+          "option_group": "recent"
+        },
+        {
+          "id": "qz-level10-u7-v041",
+          "word": "nursery",
+          "part_of_speech": "名",
+          "chinese": "托兒所；育兒室",
+          "sentence": "More and more children have to stay in a nursery because their parents are working.",
+          "sentence_chinese": "越來越多孩子因為父母都要工作，得待在托兒所裡。",
+          "sentence_source": "照片裁切，AI 補全",
+          "option_group": "childcare"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "qz-level10-u7-p001",
+          "phrase": "from generation to generation",
+          "chinese": "世世代代",
+          "sentence": "The family traditions were handed down from generation to generation.",
+          "sentence_chinese": "這些家族傳統代代相傳。",
+          "sentence_source": "照片裁切，AI 補全"
+        },
+        {
+          "id": "qz-level10-u7-p002",
+          "phrase": "be sent to jail",
+          "chinese": "被關入獄",
+          "sentence": "The woman will be sent to jail for stealing money from her employer.",
+          "sentence_chinese": "那名女子因偷雇主的錢將被關入獄。",
+          "sentence_source": "課本原句",
+          "option_group": "jail"
+        },
+        {
+          "id": "qz-level10-u7-p003",
+          "phrase": "be located in/at/on",
+          "chinese": "位於……；坐落在……",
+          "sentence": "The restaurant is located only a few blocks from my house, so I find it convenient to walk there.",
+          "sentence_chinese": "那家餐廳離我家只有幾個街區，走路去很方便。",
+          "sentence_source": "課本原句",
+          "option_group": "place"
+        }
+      ],
+      "grammar": {
+        "tips": [
+          {
+            "label": "被動語態",
+            "text": "主詞接受動作時，用 be 動詞加過去分詞。"
+          },
+          {
+            "label": "現在完成式",
+            "text": "談到目前為止的經驗或結果，用現在完成式。"
+          },
+          {
+            "label": "介系詞後接動名詞",
+            "text": "介系詞後要表示動作時，把動詞改成動名詞。"
+          },
+          {
+            "label": "形容詞與副詞",
+            "text": "形容詞描述名詞或主詞的狀態，副詞補充動作的方式或地點。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "被動語態",
+            "rule": "be + 過去分詞",
+            "description": "先找出誰做動作、誰接受動作。主詞接受動作時，依時間和單複數選 be 動詞。情態助動詞後用 be 原形。",
+            "examples": [
+              "The windows were cleaned yesterday.",
+              "The samples will be sent to the laboratory."
+            ]
+          },
+          {
+            "title": "現在完成式",
+            "rule": "have / has + 過去分詞",
+            "description": "I、you 和複數主詞搭配 have，第三人稱單數搭配 has。since 接起點，for 接一段時間。問句將 have 或 has 移到主詞前。",
+            "examples": [
+              "We have lived here since June.",
+              "Has Amy ever visited the lighthouse?"
+            ]
+          },
+          {
+            "title": "介系詞後接動名詞",
+            "rule": "介系詞 + V-ing",
+            "description": "注意 stop someone from、without、by 和 look forward to。最後一個片語的 to 是介系詞，因此用 seeing。",
+            "examples": [
+              "The light stops ships from hitting rocks.",
+              "I look forward to seeing you."
+            ]
+          },
+          {
+            "title": "形容詞與副詞",
+            "rule": "形容詞與副詞的位置",
+            "description": "indoor 放在名詞前，indoors 可直接表示動作發生的地點。look、smell 等連綴動詞後用形容詞描述主詞。hourly 和 monthly 可以兼作形容詞與副詞。",
+            "examples": [
+              "We have an indoor pool.",
+              "We swim indoors when it rains."
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "id": "qz-level10-u7-q001",
+            "question": "The fountain was ___ by a local artist in 1990.",
+            "options": [
+              "A. designed",
+              "B. designing",
+              "C. design",
+              "D. designs"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "噴水池是被設計的，was 後用過去分詞 designed。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q002",
+            "question": "My aunt has ___ in this neighborhood since 2018.",
+            "options": [
+              "A. lives",
+              "B. lived",
+              "C. live",
+              "D. living"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "since 2018 表示從過去到現在，has 後接 lived。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q003",
+            "question": "Before ___ the laboratory, put on these glasses.",
+            "options": [
+              "A. enters",
+              "B. enter",
+              "C. entered",
+              "D. entering"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "before 後沒有主詞，直接接動作時用 entering。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q004",
+            "question": "We booked a ___ room at the inn.",
+            "options": [
+              "A. quietly",
+              "B. quietness",
+              "C. quiet",
+              "D. quieten"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "room 前用形容詞 quiet 表示安靜的房間。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q005",
+            "question": "The samples will be ___ to the lab tomorrow.",
+            "options": [
+              "A. sending",
+              "B. send",
+              "C. sends",
+              "D. sent"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "樣品被送往實驗室，will be 後接 sent。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q006",
+            "question": "The two ships ___ just left the harbor.",
+            "options": [
+              "A. have",
+              "B. do",
+              "C. has",
+              "D. having"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "主詞是複數，just left 表示剛離開，用 have 加過去分詞。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q007",
+            "question": "The guard stopped us from ___ the gate.",
+            "options": [
+              "A. open",
+              "B. opened",
+              "C. opening",
+              "D. opens"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "stop someone from 後面的動作要用 opening。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q008",
+            "question": "The nurse spoke ___ to the frightened child.",
+            "options": [
+              "A. softly",
+              "B. soften",
+              "C. softness",
+              "D. soft"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "修飾說話方式用副詞 softly。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q009",
+            "question": "The old mill is ___ by a family from town.",
+            "options": [
+              "A. owns",
+              "B. owned",
+              "C. owning",
+              "D. own"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "by a family 指出擁有者，磨坊用被動 is owned。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q010",
+            "question": "I have never ___ a hive this big.",
+            "options": [
+              "A. seen",
+              "B. saw",
+              "C. see",
+              "D. seeing"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "have never 後用 see 的過去分詞 seen。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q011",
+            "question": "Thanks for ___ me the way to the gallery.",
+            "options": [
+              "A. showed",
+              "B. showing",
+              "C. show",
+              "D. shown"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "for 是介系詞，後面用 showing。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q012",
+            "question": "The soup at the inn smells ___.",
+            "options": [
+              "A. wonder",
+              "B. wonderful",
+              "C. wonders",
+              "D. wonderfully"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "smells 在此連接主詞與特徵，用形容詞 wonderful。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q013",
+            "question": "These rooms ___ cleaned by the staff every day.",
+            "options": [
+              "A. being",
+              "B. are",
+              "C. be",
+              "D. is"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "rooms 是複數且接受清掃，每天的例行工作用 are cleaned。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q014",
+            "question": "How long ___ your sister worked at the nursery?",
+            "options": [
+              "A. have",
+              "B. does",
+              "C. has",
+              "D. is"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "worked 是過去分詞，your sister 是第三人稱單數，用 has。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q015",
+            "question": "We are interested in ___ the old lighthouse.",
+            "options": [
+              "A. visits",
+              "B. visiting",
+              "C. visited",
+              "D. visit"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "interested in 後接動名詞 visiting。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q016",
+            "question": "The guide explained the map ___.",
+            "options": [
+              "A. clarity",
+              "B. clear",
+              "C. clearing",
+              "D. clearly"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "說明解說的方式，要用副詞 clearly。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q017",
+            "question": "Construction of the new mall must be ___ before Friday.",
+            "options": [
+              "A. to finish",
+              "B. finishes",
+              "C. finish",
+              "D. finished"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "商場工程必須完成，must be 後用過去分詞 finished。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q018",
+            "question": "Our teacher has already ___ us about the greenhouse effect.",
+            "options": [
+              "A. teaching",
+              "B. teaches",
+              "C. taught",
+              "D. teach"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "has already 後用 teach 的過去分詞 taught。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q019",
+            "question": "Sam left the motel without ___ his key.",
+            "options": [
+              "A. returning",
+              "B. return",
+              "C. returns",
+              "D. returned"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "without 後接動名詞 returning，表示沒有歸還就離開。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q020",
+            "question": "The lobby looked ___ after the lights went out.",
+            "options": [
+              "A. darkly",
+              "B. darkness",
+              "C. darken",
+              "D. dark"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "looked 表示看起來，描述大廳狀態用形容詞 dark。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q021",
+            "question": "The keys were ___ under a chair in the lobby.",
+            "options": [
+              "A. finding",
+              "B. find",
+              "C. found",
+              "D. finds"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "鑰匙被找到，were 後接 find 的過去分詞 found。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q022",
+            "question": "We ___ visited three galleries so far today.",
+            "options": [
+              "A. have",
+              "B. has",
+              "C. are",
+              "D. having"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "so far today 表示到目前為止，we 搭配 have visited。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q023",
+            "question": "The driver was fined for ___ in front of the garage.",
+            "options": [
+              "A. park",
+              "B. parking",
+              "C. parks",
+              "D. parked"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "for 引出受罰原因，動作用 parking。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q024",
+            "question": "Our neighbors gave us a ___ welcome.",
+            "options": [
+              "A. warmly",
+              "B. warmness",
+              "C. warmth",
+              "D. warm"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "welcome 在 a 後是名詞，前面用形容詞 warm 修飾。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q025",
+            "question": "English is ___ in many parts of the globe.",
+            "options": [
+              "A. speaking",
+              "B. spoke",
+              "C. spoken",
+              "D. speak"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "英語是被使用的語言，用 is spoken。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q026",
+            "question": "Has the doctor ___ the test results yet?",
+            "options": [
+              "A. written",
+              "B. wrote",
+              "C. write",
+              "D. writing"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "Has 提前形成問句，主詞後仍用過去分詞 written。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q027",
+            "question": "Mia learned about bees by ___ them in the garden.",
+            "options": [
+              "A. watches",
+              "B. watch",
+              "C. watched",
+              "D. watching"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "by 表示方法，後接 watching。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q028",
+            "question": "Please carry the glass globe ___.",
+            "options": [
+              "A. care",
+              "B. carefulness",
+              "C. carefully",
+              "D. careful"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "修飾搬運的方式用副詞 carefully。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q029",
+            "question": "The children were ___ indoors by the storm.",
+            "options": [
+              "A. kept",
+              "B. keeping",
+              "C. keeps",
+              "D. keep"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "孩子們因暴風雨被迫留在室內，用 were kept。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q030",
+            "question": "My cousin ___ never been abroad.",
+            "options": [
+              "A. is",
+              "B. has",
+              "C. was",
+              "D. have"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "第三人稱單數搭配 has never been，表示至今沒有這種經驗。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q031",
+            "question": "Dad looks forward to ___ his hometown again.",
+            "options": [
+              "A. see",
+              "B. saw",
+              "C. seeing",
+              "D. seen"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "look forward to 的 to 是介系詞，後接 seeing。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q032",
+            "question": "The news about the fire made us ___.",
+            "options": [
+              "A. nervousness",
+              "B. nervously",
+              "C. nerves",
+              "D. nervous"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "make 加受詞再加形容詞，nervous 描述 us 的感受。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q033",
+            "question": "The family story has been ___ down for generations.",
+            "options": [
+              "A. passing",
+              "B. passes",
+              "C. passed",
+              "D. pass"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "故事被傳承，has been 後接過去分詞 passed。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q034",
+            "question": "I haven't ___ from my friend lately.",
+            "options": [
+              "A. heard",
+              "B. hear",
+              "C. hears",
+              "D. hearing"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "lately 搭配現在完成式，haven't 後接 heard。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q035",
+            "question": "The boy apologized for ___ my window with his ball.",
+            "options": [
+              "A. breaking",
+              "B. breaks",
+              "C. break",
+              "D. broke"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "apologize for 後用 breaking 表示道歉的原因。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q036",
+            "question": "The workers built the new garage ___.",
+            "options": [
+              "A. quicken",
+              "B. quick",
+              "C. quickness",
+              "D. quickly"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "修飾 built 的速度，用副詞 quickly。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q037",
+            "question": "A new inn ___ built here last year.",
+            "options": [
+              "A. has",
+              "B. were",
+              "C. be",
+              "D. was"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "last year 是過去時間，單數旅店是被建造的，用 was built。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q038",
+            "question": "The children have ___ all their lunch.",
+            "options": [
+              "A. eating",
+              "B. eat",
+              "C. eaten",
+              "D. ate"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "have 後用 eat 的過去分詞 eaten。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q039",
+            "question": "After ___ out of the hotel, we went to the harbor.",
+            "options": [
+              "A. checked",
+              "B. check",
+              "C. checks",
+              "D. checking"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "after 後直接接動作要用 checking，與 out 組成退房。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q040",
+            "question": "The children played ___ in the nursery.",
+            "options": [
+              "A. happier",
+              "B. happily",
+              "C. happy",
+              "D. happiness"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "修飾 played 的方式要用副詞 happily。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q041",
+            "question": "Can these flowers be ___ by beginners in a greenhouse?",
+            "options": [
+              "A. grew",
+              "B. grown",
+              "C. grows",
+              "D. grow"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "花是被栽種的，情態助動詞加 be 再接 grown。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q042",
+            "question": "My parents have ___ to the same inn every summer since 2020.",
+            "options": [
+              "A. going",
+              "B. go",
+              "C. gone",
+              "D. went"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "since 2020 表示延續到現在的習慣，have 後用 gone。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q043",
+            "question": "Thank you for ___ our kindergarten safe.",
+            "options": [
+              "A. kept",
+              "B. keeping",
+              "C. keeps",
+              "D. keep"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "for 後接 keeping，keep 加受詞加形容詞表示維持某狀態。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q044",
+            "question": "The children were ___ when the lights came on.",
+            "options": [
+              "A. unhappily",
+              "B. happiness",
+              "C. happy",
+              "D. happily"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "were 後描述孩子的感受，用形容詞 happy。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q045",
+            "question": "The boy was ___ to the hospital by ambulance.",
+            "options": [
+              "A. taken",
+              "B. take",
+              "C. taking",
+              "D. took"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "男孩被送往醫院，was 後用 taken。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q046",
+            "question": "___ you ever ridden a horse near the old mill?",
+            "options": [
+              "A. Have",
+              "B. Has",
+              "C. Did",
+              "D. Are"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "ridden 是過去分詞，問你是否有過經驗用 Have you ever。",
+            "grammar_point": "現在完成式"
+          },
+          {
+            "id": "qz-level10-u7-q047",
+            "question": "She dreams of ___ her own gallery one day.",
+            "options": [
+              "A. opens",
+              "B. opening",
+              "C. open",
+              "D. opened"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "dream of 的 of 是介系詞，後接 opening。",
+            "grammar_point": "介系詞後接動名詞"
+          },
+          {
+            "id": "qz-level10-u7-q048",
+            "question": "The nurse gave the child ___ attention.",
+            "options": [
+              "A. immediacy",
+              "B. immediate",
+              "C. immediateness",
+              "D. immediately"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "attention 是名詞，要用形容詞 immediate 修飾。",
+            "grammar_point": "形容詞與副詞"
+          },
+          {
+            "id": "qz-level10-u7-q049",
+            "question": "All visitors must be ___ at the front desk.",
+            "options": [
+              "A. registering",
+              "B. registers",
+              "C. register",
+              "D. registered"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "訪客必須被登記，用 must be registered。",
+            "grammar_point": "被動語態"
+          },
+          {
+            "id": "qz-level10-u7-q050",
+            "question": "The train has just ___ at the station.",
+            "options": [
+              "A. arrived",
+              "B. arrive",
+              "C. arrives",
+              "D. arriving"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "has just 表示剛發生，後接過去分詞 arrived。",
+            "grammar_point": "現在完成式"
+          }
+        ]
+      },
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "qz-level10-u7-sv001",
+            "vocab_id": "qz-level10-u7-v001",
+            "sentence": "There is a beautiful fountain in the park.",
+            "sentence_chinese": "公園裡有一座美麗的噴水池。"
+          },
+          {
+            "id": "qz-level10-u7-sv002",
+            "vocab_id": "qz-level10-u7-v002",
+            "sentence": "This radio station broadcasts on five different frequencies.",
+            "sentence_chinese": "這家電臺使用五種不同的頻率廣播。"
+          },
+          {
+            "id": "qz-level10-u7-sv003",
+            "vocab_id": "qz-level10-u7-v003",
+            "sentence": "Because she loves the view and service, Mrs. Brown is a frequent guest at our hotel.",
+            "sentence_chinese": "布朗太太很喜歡這裡的景色和服務，所以是我們飯店的常客。"
+          },
+          {
+            "id": "qz-level10-u7-sv004",
+            "vocab_id": "qz-level10-u7-v004",
+            "sentence": "You can see Mike's photos on display right now at a gallery downtown.",
+            "sentence_chinese": "現在到市中心的一家畫廊就能看到麥克展出的照片。"
+          },
+          {
+            "id": "qz-level10-u7-sv005",
+            "vocab_id": "qz-level10-u7-v005",
+            "sentence": "There isn't enough space in the garage to park two cars, so we have to park one outside.",
+            "sentence_chinese": "車庫停不下兩輛車，所以我們得把其中一輛停在外面。"
+          },
+          {
+            "id": "qz-level10-u7-sv006",
+            "vocab_id": "qz-level10-u7-v006",
+            "sentence": "Although Robin is part of the younger generation, he already owns a company.",
+            "sentence_chinese": "羅賓雖然屬於年輕一代，卻已經擁有一家公司。"
+          },
+          {
+            "id": "qz-level10-u7-sv007",
+            "vocab_id": "qz-level10-u7-v007",
+            "sentence": "The greenhouse effect is a global problem, not just one country's problem.",
+            "sentence_chinese": "溫室效應是全球的問題，並非單一國家的問題。"
+          },
+          {
+            "id": "qz-level10-u7-sv008",
+            "vocab_id": "qz-level10-u7-v008",
+            "sentence": "Nathan has traveled around the globe in his search for the perfect beach.",
+            "sentence_chinese": "奈森為了尋找理想的海灘，已經環遊世界。"
+          },
+          {
+            "id": "qz-level10-u7-sv009",
+            "vocab_id": "qz-level10-u7-v009",
+            "sentence": "My mother grows tomato plants in her greenhouse.",
+            "sentence_chinese": "我媽媽在溫室裡種番茄。"
+          },
+          {
+            "id": "qz-level10-u7-sv010",
+            "vocab_id": "qz-level10-u7-v010",
+            "sentence": "Please hang up your coat in the hallway before coming in.",
+            "sentence_chinese": "進來前請先把外套掛在門廳裡。"
+          },
+          {
+            "id": "qz-level10-u7-sv011",
+            "vocab_id": "qz-level10-u7-v011",
+            "sentence": "During the typhoon, the ships stayed in the harbor for safety.",
+            "sentence_chinese": "颱風來襲期間，船隻為了安全而停在港內。"
+          },
+          {
+            "id": "qz-level10-u7-sv012",
+            "vocab_id": "qz-level10-u7-v012",
+            "sentence": "The company has many branch offices but its headquarters is in New York City.",
+            "sentence_chinese": "這家公司有許多分公司，總部設在紐約市。"
+          },
+          {
+            "id": "qz-level10-u7-sv013",
+            "vocab_id": "qz-level10-u7-v013",
+            "sentence": "If you see a bee flying around, its hive won't be far away.",
+            "sentence_chinese": "如果你看見蜜蜂在附近飛，牠的蜂窩應該就在不遠處。"
+          },
+          {
+            "id": "qz-level10-u7-sv014",
+            "vocab_id": "qz-level10-u7-v014",
+            "sentence": "Chuck didn't realize what his homeland meant to him until he had lived abroad for several years.",
+            "sentence_chinese": "查克在國外住了幾年後，才明白祖國對他的意義。"
+          },
+          {
+            "id": "qz-level10-u7-sv015",
+            "vocab_id": "qz-level10-u7-v015",
+            "sentence": "Chicago is my hometown, but I consider Taipei my home now.",
+            "sentence_chinese": "芝加哥是我的家鄉，但我現在把臺北當成自己的家。"
+          },
+          {
+            "id": "qz-level10-u7-sv016",
+            "vocab_id": "qz-level10-u7-v016",
+            "sentence": "Judy complained that her hourly wage was not high enough.",
+            "sentence_chinese": "茱蒂抱怨她的時薪不夠高。"
+          },
+          {
+            "id": "qz-level10-u7-sv017",
+            "vocab_id": "qz-level10-u7-v017",
+            "sentence": "When he cut his hand, Fred needed immediate medical care to stop the bleeding.",
+            "sentence_chinese": "佛瑞德割傷了手，需要立刻接受治療來止血。"
+          },
+          {
+            "id": "qz-level10-u7-sv018",
+            "vocab_id": "qz-level10-u7-v018",
+            "sentence": "We have an indoor swimming pool at home, so we can swim rain or shine.",
+            "sentence_chinese": "家裡有室內游泳池，所以不論晴雨我們都能游泳。"
+          },
+          {
+            "id": "qz-level10-u7-sv019",
+            "vocab_id": "qz-level10-u7-v019",
+            "sentence": "We were kept indoors all week by bad weather.",
+            "sentence_chinese": "天氣惡劣，我們整週都只能待在室內。"
+          },
+          {
+            "id": "qz-level10-u7-sv020",
+            "vocab_id": "qz-level10-u7-v020",
+            "sentence": "We stayed two nights at the country inn.",
+            "sentence_chinese": "我們在那家鄉間旅店住了兩晚。"
+          },
+          {
+            "id": "qz-level10-u7-sv021",
+            "vocab_id": "qz-level10-u7-v021",
+            "sentence": "Tina dared not express her true inner feelings when asked what she thought of her boyfriend's gift.",
+            "sentence_chinese": "有人問蒂娜覺得男友送的禮物如何時，她不敢說出內心真正的感受。"
+          },
+          {
+            "id": "qz-level10-u7-sv022",
+            "vocab_id": "qz-level10-u7-v022",
+            "sentence": "The man is serving time in jail for robbery.",
+            "sentence_chinese": "那名男子因搶劫正在獄中服刑。"
+          },
+          {
+            "id": "qz-level10-u7-sv023",
+            "vocab_id": "qz-level10-u7-v023",
+            "sentence": "In kindergarten, children learn to draw with crayons and sing simple songs.",
+            "sentence_chinese": "孩子們在幼稚園學習用蠟筆畫畫和唱簡單的歌。"
+          },
+          {
+            "id": "qz-level10-u7-sv024",
+            "vocab_id": "qz-level10-u7-v024",
+            "sentence": "In fairy tales, knights fight hard to protect their kingdoms from the attack of enemies.",
+            "sentence_chinese": "在童話故事裡，騎士奮戰保衛王國，抵禦敵人攻擊。"
+          },
+          {
+            "id": "qz-level10-u7-sv025",
+            "vocab_id": "qz-level10-u7-v025",
+            "sentence": "All the new drug samples will be sent to the laboratory for analysis.",
+            "sentence_chinese": "所有新藥樣品都會送到實驗室分析。"
+          },
+          {
+            "id": "qz-level10-u7-sv026",
+            "vocab_id": "qz-level10-u7-v026",
+            "sentence": "The first moonwalk was a landmark in human history.",
+            "sentence_chinese": "人類首次登上月球是歷史上的重要里程碑。"
+          },
+          {
+            "id": "qz-level10-u7-sv027",
+            "vocab_id": "qz-level10-u7-v027",
+            "sentence": "Kevin must be busy lately because he hasn't been at soccer practice this week.",
+            "sentence_chinese": "凱文最近一定很忙，因為他這週都沒來練足球。"
+          },
+          {
+            "id": "qz-level10-u7-sv028",
+            "vocab_id": "qz-level10-u7-v028",
+            "sentence": "The professor devoted a lifetime to educating people about the rainforest.",
+            "sentence_chinese": "那位教授畢生致力於教導大家認識雨林。"
+          },
+          {
+            "id": "qz-level10-u7-sv029",
+            "vocab_id": "qz-level10-u7-v029",
+            "sentence": "Lighthouses stop ships from crashing into rocks.",
+            "sentence_chinese": "燈塔能防止船隻撞上岩石。"
+          },
+          {
+            "id": "qz-level10-u7-sv030",
+            "vocab_id": "qz-level10-u7-v030",
+            "sentence": "In most hotels, you check in at the lobby desk.",
+            "sentence_chinese": "大部分的飯店都在大廳櫃檯辦理入住。"
+          },
+          {
+            "id": "qz-level10-u7-sv031",
+            "vocab_id": "qz-level10-u7-v031",
+            "sentence": "If you have trouble locating one of the reference books, please don't hesitate to ask a librarian for assistance.",
+            "sentence_chinese": "如果你找不到某本參考書，請儘管向圖書館員求助。"
+          },
+          {
+            "id": "qz-level10-u7-sv032",
+            "vocab_id": "qz-level10-u7-v032",
+            "sentence": "We have found a good location in the business district of town to open our new restaurant.",
+            "sentence_chinese": "我們在市區的商業區找到了適合開新餐廳的地點。"
+          },
+          {
+            "id": "qz-level10-u7-sv033",
+            "vocab_id": "qz-level10-u7-v033",
+            "sentence": "In addition to various stores, malls usually have food courts.",
+            "sentence_chinese": "購物中心除了有各式商店，通常還有美食街。"
+          },
+          {
+            "id": "qz-level10-u7-sv034",
+            "vocab_id": "qz-level10-u7-v034",
+            "sentence": "The doctor said he would see me in a week. Meanwhile, I had to rest and take my medicine.",
+            "sentence_chinese": "醫生說一週後再回診。這段期間我得休息和吃藥。"
+          },
+          {
+            "id": "qz-level10-u7-sv035",
+            "vocab_id": "qz-level10-u7-v035",
+            "sentence": "In the past, horses were used at mills to help grind grains into flour.",
+            "sentence_chinese": "從前磨坊會用馬協助將穀物磨成麵粉。"
+          },
+          {
+            "id": "qz-level10-u7-sv036",
+            "vocab_id": "qz-level10-u7-v036",
+            "sentence": "Most workers are paid monthly, not weekly.",
+            "sentence_chinese": "大部分勞工領月薪，而非週薪。"
+          },
+          {
+            "id": "qz-level10-u7-sv037",
+            "vocab_id": "qz-level10-u7-v037",
+            "sentence": "Many people stay in motels when they travel as they are cheaper than hotels.",
+            "sentence_chinese": "許多人旅行時住汽車旅館，因為比一般飯店便宜。"
+          },
+          {
+            "id": "qz-level10-u7-sv038",
+            "vocab_id": "qz-level10-u7-v038",
+            "sentence": "Jenny was raised in Taiwan. English isn't her native language.",
+            "sentence_chinese": "珍妮在臺灣長大，英語並非她的母語。"
+          },
+          {
+            "id": "qz-level10-u7-sv039",
+            "vocab_id": "qz-level10-u7-v039",
+            "sentence": "Good neighborhoods have plenty of open spaces and good recreational facilities.",
+            "sentence_chinese": "好的社區有許多開放空間及完善的休閒設施。"
+          },
+          {
+            "id": "qz-level10-u7-sv040",
+            "vocab_id": "qz-level10-u7-v040",
+            "sentence": "Nowadays people are less likely to get married before the age of 30.",
+            "sentence_chinese": "如今人們較少在三十歲前結婚。"
+          },
+          {
+            "id": "qz-level10-u7-sv041",
+            "vocab_id": "qz-level10-u7-v041",
+            "sentence": "More and more children have to stay in a nursery because their parents are working.",
+            "sentence_chinese": "越來越多孩子因為父母都要工作，得待在托兒所裡。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "qz-level10-u7-sp001",
+            "phrase_id": "qz-level10-u7-p001",
+            "sentence": "The family traditions were handed down from generation to generation.",
+            "sentence_chinese": "這些家族傳統代代相傳。"
+          },
+          {
+            "id": "qz-level10-u7-sp002",
+            "phrase_id": "qz-level10-u7-p002",
+            "sentence": "The woman will be sent to jail for stealing money from her employer.",
+            "sentence_chinese": "那名女子因偷雇主的錢將被關入獄。"
+          },
+          {
+            "id": "qz-level10-u7-sp003",
+            "phrase_id": "qz-level10-u7-p003",
+            "sentence": "The restaurant is located only a few blocks from my house, so I find it convenient to walk there.",
+            "sentence_chinese": "那家餐廳離我家只有幾個街區，走路去很方便。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "qz-level10-u7-sg001",
+            "sentence": "The fountain was built by my grandfather.",
+            "sentence_chinese": "這座噴水池是我祖父建的。"
+          },
+          {
+            "id": "qz-level10-u7-sg002",
+            "sentence": "The laboratory has just received the samples.",
+            "sentence_chinese": "實驗室剛收到樣品。"
+          },
+          {
+            "id": "qz-level10-u7-sg003",
+            "sentence": "Wash your hands before entering the nursery.",
+            "sentence_chinese": "進育兒室前要洗手。"
+          },
+          {
+            "id": "qz-level10-u7-sg004",
+            "sentence": "The children played quietly in the hallway.",
+            "sentence_chinese": "孩子們在走廊裡安靜地玩。"
+          },
+          {
+            "id": "qz-level10-u7-sg005",
+            "sentence": "The gallery will be closed for repairs.",
+            "sentence_chinese": "畫廊將暫停開放以進行維修。"
+          },
+          {
+            "id": "qz-level10-u7-sg006",
+            "sentence": "Have you ever stayed at a country inn?",
+            "sentence_chinese": "你曾經住過鄉間旅店嗎？"
+          },
+          {
+            "id": "qz-level10-u7-sg007",
+            "sentence": "We left the lobby without making a sound.",
+            "sentence_chinese": "我們悄悄地離開了大廳。"
+          },
+          {
+            "id": "qz-level10-u7-sg008",
+            "sentence": "The garden looks beautiful in the morning.",
+            "sentence_chinese": "花園在早晨看起來很美。"
+          },
+          {
+            "id": "qz-level10-u7-sg009",
+            "sentence": "The old mill was damaged by the storm.",
+            "sentence_chinese": "那座老磨坊遭暴風雨破壞。"
+          },
+          {
+            "id": "qz-level10-u7-sg010",
+            "sentence": "My family has lived here for three generations.",
+            "sentence_chinese": "我們一家已在這裡住了三代。"
+          },
+          {
+            "id": "qz-level10-u7-sg011",
+            "sentence": "The fence keeps children from entering the garage.",
+            "sentence_chinese": "圍籬能防止孩子進入車庫。"
+          },
+          {
+            "id": "qz-level10-u7-sg012",
+            "sentence": "We stayed indoors during the heavy rain.",
+            "sentence_chinese": "大雨期間我們待在室內。"
+          },
+          {
+            "id": "qz-level10-u7-sg013",
+            "sentence": "The lighthouse can be seen from the harbor.",
+            "sentence_chinese": "從港口可以看見燈塔。"
+          },
+          {
+            "id": "qz-level10-u7-sg014",
+            "sentence": "Our neighbors have planted tomatoes in their greenhouse.",
+            "sentence_chinese": "鄰居已在溫室裡種了番茄。"
+          },
+          {
+            "id": "qz-level10-u7-sg015",
+            "sentence": "She thanked me for finding her keys.",
+            "sentence_chinese": "她謝謝我找到她的鑰匙。"
+          },
+          {
+            "id": "qz-level10-u7-sg016",
+            "sentence": "The new hotel has an indoor pool.",
+            "sentence_chinese": "新飯店有一座室內游泳池。"
+          },
+          {
+            "id": "qz-level10-u7-sg017",
+            "sentence": "The company headquarters was moved to Taipei.",
+            "sentence_chinese": "公司總部遷到了臺北。"
+          },
+          {
+            "id": "qz-level10-u7-sg018",
+            "sentence": "Has your brother found a new job yet?",
+            "sentence_chinese": "你哥哥找到新工作了嗎？"
+          },
+          {
+            "id": "qz-level10-u7-sg019",
+            "sentence": "We learned about the kingdom by reading stories.",
+            "sentence_chinese": "我們透過閱讀故事認識那個王國。"
+          },
+          {
+            "id": "qz-level10-u7-sg020",
+            "sentence": "The nurse carefully checked the baby's temperature.",
+            "sentence_chinese": "護理師仔細量了寶寶的體溫。"
+          },
+          {
+            "id": "qz-level10-u7-sg021",
+            "sentence": "These paintings must be kept away from sunlight.",
+            "sentence_chinese": "這些畫作必須避免陽光照射。"
+          },
+          {
+            "id": "qz-level10-u7-sg022",
+            "sentence": "I have never seen such a busy mall.",
+            "sentence_chinese": "我從未見過這麼熱鬧的購物中心。"
+          },
+          {
+            "id": "qz-level10-u7-sg023",
+            "sentence": "He went home after locking the laboratory door.",
+            "sentence_chinese": "他鎖好實驗室的門後就回家了。"
+          },
+          {
+            "id": "qz-level10-u7-sg024",
+            "sentence": "The little girl sounded nervous on the phone.",
+            "sentence_chinese": "小女孩在電話裡聽起來很緊張。"
+          },
+          {
+            "id": "qz-level10-u7-sg025",
+            "sentence": "Our family recipe has been passed down for generations.",
+            "sentence_chinese": "我們家的食譜已經流傳好幾代了。"
+          },
+          {
+            "id": "qz-level10-u7-sg026",
+            "sentence": "My hometown has changed a lot since then.",
+            "sentence_chinese": "從那時起，我的家鄉改變了許多。"
+          },
+          {
+            "id": "qz-level10-u7-sg027",
+            "sentence": "They look forward to visiting their homeland.",
+            "sentence_chinese": "他們期待回到祖國探訪。"
+          },
+          {
+            "id": "qz-level10-u7-sg028",
+            "sentence": "The doctor said the injury needed immediate care.",
+            "sentence_chinese": "醫生說這個傷勢需要立刻處理。"
+          },
+          {
+            "id": "qz-level10-u7-sg029",
+            "sentence": "The lost dog was found near the motel.",
+            "sentence_chinese": "走失的狗在汽車旅館附近被找到。"
+          },
+          {
+            "id": "qz-level10-u7-sg030",
+            "sentence": "We have not heard from Jack lately.",
+            "sentence_chinese": "我們最近沒收到傑克的消息。"
+          }
+        ]
+      },
+      "cloze_quiz": [
+        {
+          "id": "qz-level10-u7-cq001",
+          "vocab_id": "qz-level10-u7-v001",
+          "question": "Water shoots up from the stone ___ in the square and falls back into its round pool.",
+          "options": [
+            "tower",
+            "fountain",
+            "bridge",
+            "bench"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "shoots up 和 round pool 描述噴水池的水柱，所以選 fountain。tower 指塔，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq002",
+          "vocab_id": "qz-level10-u7-v002",
+          "question": "The radio host told us to tune in to a ___ of 98.5 MHz.",
+          "options": [
+            "speed",
+            "distance",
+            "volume",
+            "frequency"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "MHz 是廣播頻率的單位，所以選 frequency。speed 指速度，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq003",
+          "vocab_id": "qz-level10-u7-v003",
+          "question": "The buses are so ___ that another one comes every two minutes.",
+          "options": [
+            "frequent",
+            "expensive",
+            "empty",
+            "slow"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "every two minutes 說明班次密集，所以選 frequent。expensive 指票價高，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq004",
+          "vocab_id": "qz-level10-u7-v004",
+          "question": "The artist rented an art ___ to exhibit her paintings and sell them to collectors.",
+          "options": [
+            "supply",
+            "gallery",
+            "textbook",
+            "brush"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "rented 和 exhibit 指向可展示作品的畫廊，所以選 gallery。supply 指用品，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq005",
+          "vocab_id": "qz-level10-u7-v005",
+          "question": "Dad pressed a button to open the ___ door and drove the car inside to park.",
+          "options": [
+            "closet",
+            "bedroom",
+            "cupboard",
+            "garage"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "drove the car inside to park 說明是家中停車的地方，所以選 garage。closet 指衣櫥，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq006",
+          "vocab_id": "qz-level10-u7-v006",
+          "question": "My father and his brothers belong to the same ___ in our family tree.",
+          "options": [
+            "generation",
+            "season",
+            "department",
+            "classroom"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "family tree 中父親和叔伯同輩，所以選 generation。season 指季節，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq007",
+          "vocab_id": "qz-level10-u7-v007",
+          "question": "Every continent is affected, so the problem is ___ in scale.",
+          "options": [
+            "local",
+            "regional",
+            "national",
+            "global"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "Every continent 表示涵蓋全世界，所以選 global。local 指地方性，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq008",
+          "vocab_id": "qz-level10-u7-v008",
+          "question": "The pilot flew around the ___, crossing every ocean and returning to her starting point.",
+          "options": [
+            "island",
+            "city",
+            "lake",
+            "globe"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "crossing every ocean 表示環繞地球，所以選 globe。island 指島嶼，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq009",
+          "vocab_id": "qz-level10-u7-v009",
+          "question": "Even in the snowy winter, tomatoes grow well in this heated glass ___ built to protect plants.",
+          "options": [
+            "harbor",
+            "greenhouse",
+            "lighthouse",
+            "garage"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "heated glass 和 protect plants 指出專為栽培植物設計的溫室，所以選 greenhouse。harbor 指港口，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq010",
+          "vocab_id": "qz-level10-u7-v010",
+          "question": "A long, narrow ___ connects all the classrooms on this floor. Students walk along it between classes.",
+          "options": [
+            "cabinet",
+            "hallway",
+            "ceiling",
+            "curtain"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "connects 和 walk along 表示教室間可通行的走廊，所以選 hallway。cabinet 指櫃子，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq011",
+          "vocab_id": "qz-level10-u7-v011",
+          "question": "The fishing boats sailed into the sheltered ___ and tied up at the docks.",
+          "options": [
+            "valley",
+            "harbor",
+            "highway",
+            "field"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "boats 和 docks 指向船隻靠岸的港口，所以選 harbor。valley 指山谷，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq012",
+          "vocab_id": "qz-level10-u7-v012",
+          "question": "All branch managers report to the company's ___, its main office in London.",
+          "options": [
+            "headquarters",
+            "warehouse",
+            "cafeteria",
+            "factory"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "main office 就是統籌各分公司的總部，所以選 headquarters。warehouse 指倉庫，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq013",
+          "vocab_id": "qz-level10-u7-v013",
+          "question": "The beekeeper lifted the lid of the ___ to check on the queen bee and collect honey.",
+          "options": [
+            "cage",
+            "hive",
+            "pond",
+            "stable"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "queen bee 和 honey 指向蜂群居住的蜂窩，所以選 hive。cage 指獸籠，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq014",
+          "vocab_id": "qz-level10-u7-v014",
+          "question": "After years overseas, the refugees finally returned to their ___, the country where they were born.",
+          "options": [
+            "embassy",
+            "hotel",
+            "homeland",
+            "campus"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "the country where they were born 說明祖國，所以選 homeland。embassy 指大使館，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq015",
+          "vocab_id": "qz-level10-u7-v015",
+          "question": "When the form asked for my ___, I wrote the name of the town where I grew up.",
+          "options": [
+            "surname",
+            "hometown",
+            "birthday",
+            "occupation"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "town where I grew up 指成長的家鄉，所以選 hometown。surname 指姓氏，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq016",
+          "vocab_id": "qz-level10-u7-v016",
+          "question": "The train runs once every sixty minutes. The service is ___.",
+          "options": [
+            "annual",
+            "daily",
+            "weekly",
+            "hourly"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "every sixty minutes 表示每小時一班，所以選 hourly。annual 指每年，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq017",
+          "vocab_id": "qz-level10-u7-v017",
+          "question": "The boy couldn't breathe. He needed ___ help and could not wait even a minute.",
+          "options": [
+            "immediate",
+            "delayed",
+            "optional",
+            "future"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "could not wait 指必須立刻救援，所以選 immediate。delayed 指延後的，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq018",
+          "vocab_id": "qz-level10-u7-v018",
+          "question": "The tennis court is completely inside a building. We use it for ___ tennis.",
+          "options": [
+            "outdoor",
+            "backyard",
+            "indoor",
+            "rooftop"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "completely inside a building 表明球場在室內，所以選 indoor。outdoor 指戶外的，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq019",
+          "vocab_id": "qz-level10-u7-v019",
+          "question": "We went ___ to get out of the rain and stayed inside the house until noon.",
+          "options": [
+            "indoors",
+            "uphill",
+            "overseas",
+            "downstream"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "inside the house 表示走進室內避雨，所以選 indoors。uphill 指往山上，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq020",
+          "vocab_id": "qz-level10-u7-v020",
+          "question": "The little country ___ rents rooms to travelers and serves them breakfast downstairs.",
+          "options": [
+            "barn",
+            "inn",
+            "bank",
+            "clinic"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "rents rooms to travelers 指提供住宿的鄉間旅店，所以選 inn。barn 指穀倉，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq021",
+          "vocab_id": "qz-level10-u7-v021",
+          "question": "The box has two layers. Lift the outer cover first, then remove the ___ one beneath it.",
+          "options": [
+            "inner",
+            "upper",
+            "outer",
+            "only"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "two layers 和 beneath it 指外蓋下面的內蓋，所以選 inner。upper 指上層的，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq022",
+          "vocab_id": "qz-level10-u7-v022",
+          "question": "After the trial, the judge sentenced the thief to six months in ___.",
+          "options": [
+            "college",
+            "training",
+            "business",
+            "jail"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "judge 和 sentenced the thief 表示入獄服刑，所以選 jail。college 指大學，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq023",
+          "vocab_id": "qz-level10-u7-v023",
+          "question": "At age five, Ben started ___, the school year just before first grade.",
+          "options": [
+            "college",
+            "university",
+            "kindergarten",
+            "graduate school"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "age five 和 before first grade 指小學前的幼稚園，所以選 kindergarten。college 指學院，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq024",
+          "vocab_id": "qz-level10-u7-v024",
+          "question": "In the story, the king ruled a large ___ with a hundred villages and a royal palace.",
+          "options": [
+            "kingdom",
+            "factory",
+            "library",
+            "hospital"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "king、villages 和 royal palace 表示國王統治的王國，所以選 kingdom。factory 指工廠，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq025",
+          "vocab_id": "qz-level10-u7-v025",
+          "question": "The scientist took the blood samples to a ___ for testing under a microscope.",
+          "options": [
+            "bakery",
+            "theater",
+            "stadium",
+            "laboratory"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "blood samples 和 microscope 指需要檢驗設備的實驗室，所以選 laboratory。bakery 指麵包店，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq026",
+          "vocab_id": "qz-level10-u7-v026",
+          "question": "The old clock tower is the town's best-known ___. Visitors use it to find their way.",
+          "options": [
+            "custom",
+            "recipe",
+            "landmark",
+            "holiday"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "clock tower 和 find their way 說明是用來辨認方向的地標，所以選 landmark。custom 指習俗，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq027",
+          "vocab_id": "qz-level10-u7-v027",
+          "question": "Have you seen Lily ___? I mean in the past few days.",
+          "options": [
+            "tomorrow",
+            "next week",
+            "lately",
+            "next month"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "in the past few days 指近來這段時間，所以選 lately。tomorrow 指明天，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq028",
+          "vocab_id": "qz-level10-u7-v028",
+          "question": "From birth to death, the turtle spent its entire ___ on one island.",
+          "options": [
+            "weekend",
+            "vacation",
+            "lifetime",
+            "childhood"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "from birth to death 涵蓋完整的一生，所以選 lifetime。weekend 指週末，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq029",
+          "vocab_id": "qz-level10-u7-v029",
+          "question": "At night, a beam from the tall ___ on the coast warns ships about hidden rocks.",
+          "options": [
+            "lighthouse",
+            "windmill",
+            "chimney",
+            "flagpole"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "beam、coast 和 warns ships 描述燈塔的導航功能，所以選 lighthouse。windmill 指風車，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq030",
+          "vocab_id": "qz-level10-u7-v030",
+          "question": "Wait for me in the hotel ___, the large entrance hall with the front desk.",
+          "options": [
+            "suite",
+            "lobby",
+            "kitchen",
+            "garage"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "entrance hall 和 front desk 指旅館大廳，所以選 lobby。suite 指套房，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq031",
+          "vocab_id": "qz-level10-u7-v031",
+          "question": "Rescuers used the phone's GPS signal to ___ the missing boy on a map.",
+          "options": [
+            "interview",
+            "feed",
+            "train",
+            "locate"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "GPS signal 和 on a map 表示找出所在位置，所以選 locate。interview 指訪問，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq032",
+          "vocab_id": "qz-level10-u7-v032",
+          "question": "The map shows the exact ___ of the well with a red dot.",
+          "options": [
+            "depth",
+            "age",
+            "price",
+            "location"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "a red dot 在地圖上標示位置，所以選 location。depth 指深度，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq033",
+          "vocab_id": "qz-level10-u7-v033",
+          "question": "We went to a shopping ___ with over a hundred stores under one roof.",
+          "options": [
+            "cart",
+            "bag",
+            "list",
+            "mall"
+          ],
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "a hundred stores under one roof 描述大型購物中心，所以選 mall。cart 指推車，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq034",
+          "vocab_id": "qz-level10-u7-v034",
+          "question": "I chopped vegetables from six to seven. ___, Max washed dishes during that very same hour.",
+          "options": [
+            "Meanwhile",
+            "Later",
+            "Next",
+            "Afterwards"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "that very same hour 表示兩件事同時進行，所以選 Meanwhile。Later 指稍後，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq035",
+          "vocab_id": "qz-level10-u7-v035",
+          "question": "The farmer took wheat to the ___ to have it ground into flour.",
+          "options": [
+            "dairy",
+            "orchard",
+            "mill",
+            "vineyard"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "ground into flour 是磨坊將小麥磨成粉的工作，所以選 mill。dairy 指乳品場，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq036",
+          "vocab_id": "qz-level10-u7-v036",
+          "question": "The club sends one newsletter each month. It is a ___ newsletter.",
+          "options": [
+            "daily",
+            "weekly",
+            "monthly",
+            "yearly"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "one newsletter each month 指每月一期，所以選 monthly。daily 指每日的，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq037",
+          "vocab_id": "qz-level10-u7-v037",
+          "question": "We spent the night at a roadside ___ where drivers could park right outside their rented rooms.",
+          "options": [
+            "garage",
+            "station",
+            "motel",
+            "bridge"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "spent the night 和 rented rooms 說明是供駕車旅客住宿的汽車旅館，所以選 motel。garage 指車庫，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq038",
+          "vocab_id": "qz-level10-u7-v038",
+          "question": "Spanish is Ana's ___ language. It was the first language she learned at home as a baby.",
+          "options": [
+            "native",
+            "foreign",
+            "second",
+            "newest"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "first language 和 as a baby 指母語，所以選 native。foreign 指外來的，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq039",
+          "vocab_id": "qz-level10-u7-v039",
+          "question": "Everyone in our ___ lives within a few blocks of us. We all help keep the local streets clean.",
+          "options": [
+            "nation",
+            "continent",
+            "neighborhood",
+            "province"
+          ],
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "within a few blocks 表示住家附近的社區範圍，所以選 neighborhood。nation 指國家，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq040",
+          "vocab_id": "qz-level10-u7-v040",
+          "question": "People once sent letters by horse. ___, most people send messages on their phones.",
+          "options": [
+            "Previously",
+            "Nowadays",
+            "Originally",
+            "Formerly"
+          ],
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "once 和現在式 send 對照過去與現今，所以選 Nowadays。Previously 指先前，與線索不符。"
+        },
+        {
+          "id": "qz-level10-u7-cq041",
+          "vocab_id": "qz-level10-u7-v041",
+          "question": "We turned the spare room into a ___ for our new baby, with a crib and a changing table.",
+          "options": [
+            "nursery",
+            "study",
+            "pantry",
+            "workshop"
+          ],
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "new baby、crib 和 changing table 指嬰兒專用的育兒室，所以選 nursery。study 指書房，與線索不符。"
+        }
+      ]
+    }
+  }
+}
