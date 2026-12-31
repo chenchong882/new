@@ -1,0 +1,5622 @@
+{
+  "units": {
+    "h2-3-u8": {
+      "title": "Convenience Stores: Where Our Wallets Are Always Open",
+      "level": 2,
+      "lesson": 8,
+      "vocab": [
+        {
+          "id": "h2-3-u8-v001",
+          "source": "課本 L8 1",
+          "files": [
+            "34"
+          ],
+          "examples": [
+            {
+              "en": "Japanese cartoon characters such as Doraemon, Pikachu, and Totoro are familiar to kids all over the world.",
+              "translation": "世界各地的小孩都熟悉哆啦 A 夢、皮卡丘和龍貓等日本卡通人物。",
+              "source": "課本 L8 1"
+            }
+          ],
+          "note": "事物為某人所熟悉用 to。某人熟悉某事用 with，分題給足語境。",
+          "word": "familiar",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "熟悉的",
+              "en": "Japanese cartoon characters such as Doraemon, Pikachu, and Totoro are familiar to kids all over the world.",
+              "translation": "世界各地的小孩都熟悉哆啦 A 夢、皮卡丘和龍貓等日本卡通人物。",
+              "source": "課本 L8 1",
+              "target": "familiar",
+              "questions": [
+                {
+                  "en": "Your voice sounds |familiar|.",
+                  "zh": "你的聲音聽起來很熟悉。",
+                  "hint": "sounds 是連綴動詞，後面用形容詞描述聲音。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "熟悉的",
+          "sentence": "Japanese cartoon characters such as Doraemon, Pikachu, and Totoro are familiar to kids all over the world.",
+          "sentence_chinese": "世界各地的小孩都熟悉哆啦 A 夢、皮卡丘和龍貓等日本卡通人物。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f001",
+              "links": [
+                "h2-3-u8-v001"
+              ],
+              "source": "課本 L8 1，練習情境由 AI 編寫",
+              "display": "be familiar to sb.",
+              "zh": "某事物為某人所熟悉",
+              "cue": "對我來說很熟悉",
+              "en": "That song should be familiar to me.",
+              "translation": "那首歌我應該很熟悉。",
+              "frame": "That song should |.",
+              "tokens": [
+                "be",
+                "familiar",
+                "to",
+                "me"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f002",
+              "links": [
+                "h2-3-u8-v001"
+              ],
+              "source": "課本 L8 1，練習情境由 AI 編寫",
+              "display": "be familiar with sth.",
+              "zh": "某人熟悉某事物",
+              "cue": "熟悉這些規則",
+              "en": "All players must be familiar with the rules.",
+              "translation": "所有球員都必須熟悉規則。",
+              "frame": "All players must |.",
+              "tokens": [
+                "be",
+                "familiar",
+                "with",
+                "the",
+                "rules"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v001",
+              "word": "familiar",
+              "part_of_speech": "形",
+              "marked": "Your voice sounds |familiar|.",
+              "sentence": "Your voice sounds familiar.",
+              "sentence_chinese": "你的聲音聽起來很熟悉。",
+              "hint": "sounds 是連綴動詞，後面用形容詞描述聲音。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v002",
+          "source": "課本 L8 2",
+          "files": [
+            "34"
+          ],
+          "examples": [
+            {
+              "en": "Jason had an urge to change his daily routine, so he went swimming after work instead of going straight home.",
+              "translation": "Jason 一時想改變日常作息，所以下班後去游泳，沒有直接回家。",
+              "source": "課本 L8 2（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Many people were urging the country’s leaders to do a better job of helping the homeless.",
+              "translation": "許多人催促這個國家的領導者更努力幫助無家可歸的人。",
+              "source": "課本 L8 2（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "這三種用法的 to 都接原形動詞。",
+          "word": "urge",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "衝動",
+              "en": "Jason had an urge to change his daily routine, so he went swimming after work instead of going straight home.",
+              "translation": "Jason 一時想改變日常作息，所以下班後去游泳，沒有直接回家。",
+              "source": "課本 L8 2（裁切處由 AI 補寫）",
+              "target": "urge",
+              "questions": [
+                {
+                  "en": "I felt a sudden |urge| to laugh.",
+                  "zh": "我突然有一股想笑的衝動。",
+                  "hint": "a sudden 修飾一個可數名詞，指一股衝動。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "催促",
+              "en": "Many people were urging the country’s leaders to do a better job of helping the homeless.",
+              "translation": "許多人催促這個國家的領導者更努力幫助無家可歸的人。",
+              "source": "課本 L8 2（裁切處由 AI 補寫）",
+              "target": "urging",
+              "questions": [
+                {
+                  "en": "I |urge| you to think again.",
+                  "zh": "我勸你再想一想。",
+                  "hint": "接在主詞 I 後，帶受詞 you 和 to think，表示勸說。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "衝動；催促",
+          "sentence": "Jason had an urge to change his daily routine, so he went swimming after work instead of going straight home.",
+          "sentence_chinese": "Jason 一時想改變日常作息，所以下班後去游泳，沒有直接回家。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f003",
+              "links": [
+                "h2-3-u8-v002"
+              ],
+              "source": "課本 L8 2，練習情境由 AI 編寫",
+              "display": "have an urge to V",
+              "zh": "有股衝動想做某事",
+              "cue": "有一股想笑的衝動",
+              "en": "I have an urge to laugh.",
+              "translation": "我有一股想笑的衝動。",
+              "frame": "I |.",
+              "tokens": [
+                "have",
+                "an",
+                "urge",
+                "to",
+                "laugh"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f004",
+              "links": [
+                "h2-3-u8-v002"
+              ],
+              "source": "課本 L8 2，練習情境由 AI 編寫",
+              "display": "resist an / the urge to V",
+              "zh": "忍住做某事的衝動",
+              "cue": "忍住想哭的衝動",
+              "en": "I tried to resist the urge to cry.",
+              "translation": "我試著忍住想哭的衝動。",
+              "frame": "I tried to |.",
+              "tokens": [
+                "resist",
+                "the",
+                "urge",
+                "to",
+                "cry"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f005",
+              "links": [
+                "h2-3-u8-v002"
+              ],
+              "source": "課本 L8 2，練習情境由 AI 編寫",
+              "display": "urge sb. to V",
+              "zh": "催促某人做某事",
+              "cue": "催促他離開",
+              "en": "They urge him to leave before dark.",
+              "translation": "他們催他在天黑前離開。",
+              "frame": "They | before dark.",
+              "tokens": [
+                "urge",
+                "him",
+                "to",
+                "leave"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "option_group": "impulse",
+          "context": [
+            {
+              "id": "h2-3-u8-v002",
+              "word": "urge",
+              "part_of_speech": "名",
+              "marked": "I felt a sudden |urge| to laugh.",
+              "sentence": "I felt a sudden urge to laugh.",
+              "sentence_chinese": "我突然有一股想笑的衝動。",
+              "hint": "a sudden 修飾一個可數名詞，指一股衝動。"
+            },
+            {
+              "id": "h2-3-u8-v002",
+              "word": "urge",
+              "part_of_speech": "動",
+              "marked": "I |urge| you to think again.",
+              "sentence": "I urge you to think again.",
+              "sentence_chinese": "我勸你再想一想。",
+              "hint": "接在主詞 I 後，帶受詞 you 和 to think，表示勸說。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v003",
+          "source": "課本 L8 3",
+          "files": [
+            "34"
+          ],
+          "examples": [
+            {
+              "en": "The salesman’s strategy for closing a deal is to describe the features that make his products better than other companies’.",
+              "translation": "這位業務員達成交易的策略是說明自家產品優於其他公司的特色。",
+              "source": "課本 L8 3（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "strategic 策略性的、戰略性的。",
+          "word": "strategy",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "策略",
+              "en": "The salesman’s strategy for closing a deal is to describe the features that make his products better than other companies’.",
+              "translation": "這位業務員達成交易的策略是說明自家產品優於其他公司的特色。",
+              "source": "課本 L8 3（裁切處由 AI 補寫）",
+              "target": "strategy",
+              "questions": [
+                {
+                  "en": "We need a new |strategy|.",
+                  "zh": "我們需要一個新策略。",
+                  "hint": "a new 後接名詞，整組是 need 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "策略",
+          "sentence": "The salesman’s strategy for closing a deal is to describe the features that make his products better than other companies’.",
+          "sentence_chinese": "這位業務員達成交易的策略是說明自家產品優於其他公司的特色。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f006",
+              "links": [
+                "h2-3-u8-v003"
+              ],
+              "source": "課本 L8 3，練習情境由 AI 編寫",
+              "display": "strategy for N / V-ing",
+              "zh": "做某事的策略",
+              "cue": "省錢的策略",
+              "en": "We need a strategy for saving money.",
+              "translation": "我們需要一套省錢的策略。",
+              "frame": "We need a |.",
+              "tokens": [
+                "strategy",
+                "for",
+                "saving",
+                "money"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f049",
+              "links": [
+                "h2-3-u8-v003"
+              ],
+              "source": "AI A12，練習情境由 AI 編寫",
+              "display": "develop a strategy",
+              "zh": "擬定策略",
+              "cue": "擬定策略",
+              "en": "We need to develop a strategy.",
+              "translation": "我們得擬定策略。",
+              "frame": "We need to |.",
+              "tokens": [
+                "develop",
+                "a",
+                "strategy"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "We developed a strategy to win the game.",
+              "example_zh": "我們擬定了贏得比賽的策略。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v003",
+              "word": "strategy",
+              "part_of_speech": "名",
+              "marked": "We need a new |strategy|.",
+              "sentence": "We need a new strategy.",
+              "sentence_chinese": "我們需要一個新策略。",
+              "hint": "a new 後接名詞，整組是 need 的受詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v004",
+          "source": "課本 L8 4",
+          "files": [
+            "35"
+          ],
+          "examples": [
+            {
+              "en": "In the sky there are 9,096 stars that are visible to the naked eye.",
+              "translation": "天空中有 9,096 顆星星是肉眼可以看見的。",
+              "source": "課本 L8 4"
+            }
+          ],
+          "note": "數字照課本例句保留。",
+          "word": "visible",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "看得見的、明顯的、能注意到的",
+              "en": "In the sky there are 9,096 stars that are visible to the naked eye.",
+              "translation": "天空中有 9,096 顆星星是肉眼可以看見的。",
+              "source": "課本 L8 4",
+              "target": "visible",
+              "questions": [
+                {
+                  "en": "The moon was clearly |visible|.",
+                  "zh": "月亮清晰可見。",
+                  "hint": "clearly 修飾這個形容詞，說明月亮看得多清楚。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "看得見的、明顯的、能注意到的",
+          "sentence": "In the sky there are 9,096 stars that are visible to the naked eye.",
+          "sentence_chinese": "天空中有 9,096 顆星星是肉眼可以看見的。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f007",
+              "links": [
+                "h2-3-u8-v004"
+              ],
+              "source": "課本 L8 4，練習情境由 AI 編寫",
+              "display": "be visible to …",
+              "zh": "⋯⋯看得見的",
+              "cue": "肉眼看得見",
+              "en": "The star should be visible to the naked eye.",
+              "translation": "這顆星應該用肉眼就能看見。",
+              "frame": "The star should |.",
+              "tokens": [
+                "be",
+                "visible",
+                "to",
+                "the",
+                "naked",
+                "eye"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v004",
+              "word": "visible",
+              "part_of_speech": "形",
+              "marked": "The moon was clearly |visible|.",
+              "sentence": "The moon was clearly visible.",
+              "sentence_chinese": "月亮清晰可見。",
+              "hint": "clearly 修飾這個形容詞，說明月亮看得多清楚。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v005",
+          "source": "課本 L8 5",
+          "files": [
+            "35"
+          ],
+          "examples": [
+            {
+              "en": "Many people like to purchase goods inside international airports because they do not have to pay taxes.",
+              "translation": "許多人喜歡在國際機場內購物，因為不用付稅金。",
+              "source": "課本 L8 5（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "It is the café’s policy that each customer must make a purchase of at least one food or drink item.",
+              "translation": "這家咖啡廳規定每位顧客至少要買一樣食品或飲料。",
+              "source": "課本 L8 5"
+            }
+          ],
+          "note": "buy 為近義字。",
+          "word": "purchase",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "購買",
+              "en": "Many people like to purchase goods inside international airports because they do not have to pay taxes.",
+              "translation": "許多人喜歡在國際機場內購物，因為不用付稅金。",
+              "source": "課本 L8 5（裁切處由 AI 補寫）",
+              "target": "purchase",
+              "questions": [
+                {
+                  "en": "Where can I |purchase| a ticket?",
+                  "zh": "我在哪裡可以買票？",
+                  "hint": "can 提至主詞前，I 後面接原形動詞，a ticket 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "購買",
+              "en": "It is the café’s policy that each customer must make a purchase of at least one food or drink item.",
+              "translation": "這家咖啡廳規定每位顧客至少要買一樣食品或飲料。",
+              "source": "課本 L8 5",
+              "target": "purchase",
+              "questions": [
+                {
+                  "en": "Please keep the receipt for your |purchase|.",
+                  "zh": "請保留這次購物的收據。",
+                  "hint": "your 修飾名詞，表示這次購買行為。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "購買",
+          "sentence": "Many people like to purchase goods inside international airports because they do not have to pay taxes.",
+          "sentence_chinese": "許多人喜歡在國際機場內購物，因為不用付稅金。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f008",
+              "links": [
+                "h2-3-u8-v005"
+              ],
+              "source": "課本 L8 5，練習情境由 AI 編寫",
+              "display": "make a purchase of …",
+              "zh": "購買⋯⋯",
+              "cue": "購買一件商品",
+              "en": "Each guest must make a purchase of one item.",
+              "translation": "每位客人都必須購買一件商品。",
+              "frame": "Each guest must |.",
+              "tokens": [
+                "make",
+                "a",
+                "purchase",
+                "of",
+                "one",
+                "item"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f050",
+              "links": [
+                "h2-3-u8-v005"
+              ],
+              "source": "AI A13，練習情境由 AI 編寫",
+              "display": "purchase sth. from sb.",
+              "zh": "向某人購買某物",
+              "cue": "向朋友買腳踏車",
+              "en": "I plan to purchase a bike from a friend.",
+              "translation": "我打算向朋友買腳踏車。",
+              "frame": "I plan to |.",
+              "tokens": [
+                "purchase",
+                "a",
+                "bike",
+                "from",
+                "a",
+                "friend"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "from",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "I purchased this bike from a friend.",
+              "example_zh": "我向朋友買了這輛腳踏車。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v005",
+              "word": "purchase",
+              "part_of_speech": "動",
+              "marked": "Where can I |purchase| a ticket?",
+              "sentence": "Where can I purchase a ticket?",
+              "sentence_chinese": "我在哪裡可以買票？",
+              "hint": "can 提至主詞前，I 後面接原形動詞，a ticket 是受詞。"
+            },
+            {
+              "id": "h2-3-u8-v005",
+              "word": "purchase",
+              "part_of_speech": "名",
+              "marked": "Please keep the receipt for your |purchase|.",
+              "sentence": "Please keep the receipt for your purchase.",
+              "sentence_chinese": "請保留這次購物的收據。",
+              "hint": "your 修飾名詞，表示這次購買行為。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v006",
+          "source": "課本 L8 6",
+          "files": [
+            "35"
+          ],
+          "examples": [
+            {
+              "en": "The locals that live near this harbor have opened several highly profitable seafood restaurants.",
+              "translation": "住在港口附近的居民開了幾家高利潤的海鮮餐廳。",
+              "source": "課本 L8 6"
+            },
+            {
+              "en": "The students really profited from the teacher’s story because they had a good laugh and learned something new.",
+              "translation": "學生從老師的故事中獲益，因為他們笑得很開心，也學到了新東西。",
+              "source": "課本 L8 6（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The couple hope to make a profit by selling their house for much more than they paid for it last year.",
+              "translation": "這對夫妻希望以遠高於去年購入的價格賣房，藉此獲利。",
+              "source": "課本 L8 6（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "profit 是另字，動詞為獲益，名詞為利潤。",
+          "word": "profitable",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "有利潤的",
+              "en": "The locals that live near this harbor have opened several highly profitable seafood restaurants.",
+              "translation": "住在港口附近的居民開了幾家高利潤的海鮮餐廳。",
+              "source": "課本 L8 6",
+              "target": "profitable",
+              "questions": [
+                {
+                  "en": "The farm became |profitable| last year.",
+                  "zh": "農場去年開始獲利。",
+                  "hint": "became 後面描述農場變成什麼樣子。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "有利潤的",
+          "sentence": "The locals that live near this harbor have opened several highly profitable seafood restaurants.",
+          "sentence_chinese": "住在港口附近的居民開了幾家高利潤的海鮮餐廳。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f009",
+              "links": [
+                "h2-3-u8-v006"
+              ],
+              "source": "課本 L8 6，練習情境由 AI 編寫",
+              "display": "highly profitable",
+              "zh": "利潤很高的",
+              "cue": "利潤很高的",
+              "en": "The store is highly profitable.",
+              "translation": "這間店的利潤很高。",
+              "frame": "The store is |.",
+              "tokens": [
+                "highly",
+                "profitable"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f010",
+              "links": [
+                "h2-3-u8-v006"
+              ],
+              "source": "課本 L8 6，練習情境由 AI 編寫",
+              "display": "profitable company",
+              "zh": "賺錢的公司",
+              "cue": "賺錢的公司",
+              "en": "She runs a profitable company.",
+              "translation": "她經營一家賺錢的公司。",
+              "frame": "She runs a |.",
+              "tokens": [
+                "profitable",
+                "company"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f011",
+              "links": [
+                "h2-3-u8-v006"
+              ],
+              "source": "課本 L8 6，練習情境由 AI 編寫",
+              "display": "profit from …",
+              "zh": "從⋯⋯獲益",
+              "cue": "從建議中獲益",
+              "en": "You can profit from her advice.",
+              "translation": "你可以從她的建議中獲益。",
+              "frame": "You can |.",
+              "tokens": [
+                "profit",
+                "from",
+                "her",
+                "advice"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "from",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f012",
+              "links": [
+                "h2-3-u8-v006"
+              ],
+              "source": "課本 L8 6，練習情境由 AI 編寫",
+              "display": "make a profit",
+              "zh": "獲得利潤",
+              "cue": "獲利",
+              "en": "We hope to make a profit this year.",
+              "translation": "我們希望今年能獲利。",
+              "frame": "We hope to | this year.",
+              "tokens": [
+                "make",
+                "a",
+                "profit"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v006",
+              "word": "profitable",
+              "part_of_speech": "形",
+              "marked": "The farm became |profitable| last year.",
+              "sentence": "The farm became profitable last year.",
+              "sentence_chinese": "農場去年開始獲利。",
+              "hint": "became 後面描述農場變成什麼樣子。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v007",
+          "source": "課本 L8 7",
+          "files": [
+            "37"
+          ],
+          "examples": [
+            {
+              "en": "Many Arctic birds fly south when winter approaches. Similarly, monarch butterflies fly to warmer places during the cold season.",
+              "translation": "許多極地鳥類在冬季來臨時往南飛。同樣地，帝王斑蝶在寒冷季節會飛到較溫暖的地方。",
+              "source": "課本 L8 7"
+            },
+            {
+              "en": "These two kinds of fish are similar in appearance but taste quite different.",
+              "translation": "這兩種魚外表很像，但吃起來很不一樣。",
+              "source": "課本 L8 7"
+            },
+            {
+              "en": "When Blake traveled to foreign countries, he noticed the similarity of all people rather than what made them different.",
+              "translation": "Blake 出國旅行時注意到人們的相似處，而非彼此的差異。",
+              "source": "課本 L8 7"
+            },
+            {
+              "en": "One of the similarities between Austria and Germany is that the official language of both countries is German.",
+              "translation": "奧地利和德國的相似處之一是兩國的官方語言都是德語。",
+              "source": "課本 L8 7（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "likewise 為近義字。similar、similarity 為相關字。",
+          "word": "similarly",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "同樣地、相似地",
+              "en": "Many Arctic birds fly south when winter approaches. Similarly, monarch butterflies fly to warmer places during the cold season.",
+              "translation": "許多極地鳥類在冬季來臨時往南飛。同樣地，帝王斑蝶在寒冷季節會飛到較溫暖的地方。",
+              "source": "課本 L8 7",
+              "target": "Similarly",
+              "questions": [
+                {
+                  "en": "The two teams played |similarly|.",
+                  "zh": "兩支球隊的打法很相似。",
+                  "hint": "修飾 played，交代兩隊比賽的方式。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "同樣地、相似地",
+          "sentence": "Many Arctic birds fly south when winter approaches. Similarly, monarch butterflies fly to warmer places during the cold season.",
+          "sentence_chinese": "許多極地鳥類在冬季來臨時往南飛。同樣地，帝王斑蝶在寒冷季節會飛到較溫暖的地方。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f013",
+              "links": [
+                "h2-3-u8-v007"
+              ],
+              "source": "課本 L8 7，練習情境由 AI 編寫",
+              "display": "be similar in …",
+              "zh": "在某方面相似",
+              "cue": "大小相似",
+              "en": "The boxes seem to be similar in size.",
+              "translation": "這些盒子看起來大小差不多。",
+              "frame": "The boxes seem to |.",
+              "tokens": [
+                "be",
+                "similar",
+                "in",
+                "size"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f014",
+              "links": [
+                "h2-3-u8-v007"
+              ],
+              "source": "課本 L8 7，練習情境由 AI 編寫",
+              "display": "the similarity of …",
+              "zh": "⋯⋯的相似之處",
+              "cue": "兩個名字的相似之處",
+              "en": "I noticed the similarity of the two names.",
+              "translation": "我注意到這兩個名字很相似。",
+              "frame": "I noticed |.",
+              "tokens": [
+                "the",
+                "similarity",
+                "of",
+                "the",
+                "two",
+                "names"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "between",
+                "in",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [
+                [
+                  "between"
+                ]
+              ]
+            },
+            {
+              "id": "h2-3-u8-f015",
+              "links": [
+                "h2-3-u8-v007"
+              ],
+              "source": "課本 L8 7，練習情境由 AI 編寫",
+              "display": "the similarity between A and B",
+              "zh": "A 與 B 之間的相似之處",
+              "cue": "貓和老虎的相似之處",
+              "en": "Can you see the similarity between cats and tigers?",
+              "translation": "你看得出貓和老虎的相似之處嗎？",
+              "frame": "Can you see |?",
+              "tokens": [
+                "the",
+                "similarity",
+                "between",
+                "cats",
+                "and",
+                "tigers"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "between",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v007",
+              "word": "similarly",
+              "part_of_speech": "副",
+              "marked": "The two teams played |similarly|.",
+              "sentence": "The two teams played similarly.",
+              "sentence_chinese": "兩支球隊的打法很相似。",
+              "hint": "修飾 played，交代兩隊比賽的方式。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v008",
+          "source": "課本 L8 8",
+          "files": [
+            "37"
+          ],
+          "examples": [
+            {
+              "en": "This picture book is aimed primarily at children under the age of five.",
+              "translation": "這本繪本主要以五歲以下兒童為對象。",
+              "source": "課本 L8 8"
+            },
+            {
+              "en": "The actress likes to watch videos of her performances with the aim of improving her acting skills.",
+              "translation": "這位女演員喜歡觀看自己的演出影片，目的是精進演技。",
+              "source": "課本 L8 8"
+            }
+          ],
+          "note": "第二組前後都挖空。",
+          "word": "aim",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "針對、瞄準",
+              "en": "This picture book is aimed primarily at children under the age of five.",
+              "translation": "這本繪本主要以五歲以下兒童為對象。",
+              "source": "課本 L8 8",
+              "target": "aimed",
+              "questions": [
+                {
+                  "en": "Please |aim| at the red circle.",
+                  "zh": "請瞄準紅色的圓圈。",
+                  "hint": "祈使句中 Please 後接原形動詞，表示要做的動作。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "目的、目標",
+              "en": "The actress likes to watch videos of her performances with the aim of improving her acting skills.",
+              "translation": "這位女演員喜歡觀看自己的演出影片，目的是精進演技。",
+              "source": "課本 L8 8",
+              "target": "aim",
+              "questions": [
+                {
+                  "en": "Our main |aim| is to save water.",
+                  "zh": "我們的主要目標是節約用水。",
+                  "hint": "Our main aim 是主詞，main 修飾名詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "針對、瞄準；目的、目標",
+          "sentence": "This picture book is aimed primarily at children under the age of five.",
+          "sentence_chinese": "這本繪本主要以五歲以下兒童為對象。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f016",
+              "links": [
+                "h2-3-u8-v008"
+              ],
+              "source": "課本 L8 8，練習情境由 AI 編寫",
+              "display": "be aimed at sb.",
+              "zh": "以某人為對象",
+              "cue": "以青少年為對象",
+              "en": "This show will be aimed at teens.",
+              "translation": "這個節目將以青少年為對象。",
+              "frame": "This show will |.",
+              "tokens": [
+                "be",
+                "aimed",
+                "at",
+                "teens"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "at",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f017",
+              "links": [
+                "h2-3-u8-v008"
+              ],
+              "source": "課本 L8 8，練習情境由 AI 編寫",
+              "display": "with the aim of V-ing",
+              "zh": "以做某事為目的",
+              "cue": "以節約用水為目的",
+              "en": "We met with the aim of saving water.",
+              "translation": "我們為了節約用水而開會。",
+              "frame": "We met |.",
+              "tokens": [
+                "with",
+                "the",
+                "aim",
+                "of",
+                "saving",
+                "water"
+              ],
+              "prep": [
+                0,
+                3
+              ],
+              "bank": [
+                "with",
+                "of",
+                "in",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f051",
+              "links": [
+                "h2-3-u8-v008"
+              ],
+              "source": "AI A14，練習情境由 AI 編寫",
+              "display": "aim to V",
+              "zh": "力求、打算做某事",
+              "cue": "力求獲勝",
+              "en": "We aim to win.",
+              "translation": "我們的目標是獲勝。",
+              "frame": "We |.",
+              "tokens": [
+                "aim",
+                "to",
+                "win"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "We aim to finish the work today.",
+              "example_zh": "我們打算今天完成工作。"
+            },
+            {
+              "id": "h2-3-u8-f052",
+              "links": [
+                "h2-3-u8-v008"
+              ],
+              "source": "AI A15，練習情境由 AI 編寫",
+              "display": "aim at a target",
+              "zh": "瞄準目標",
+              "cue": "瞄準標靶",
+              "en": "Please aim at the target.",
+              "translation": "請瞄準標靶。",
+              "frame": "Please |.",
+              "tokens": [
+                "aim",
+                "at",
+                "the",
+                "target"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "at",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "He aimed at the target.",
+              "example_zh": "他瞄準了目標。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v008",
+              "word": "aim",
+              "part_of_speech": "動",
+              "marked": "Please |aim| at the red circle.",
+              "sentence": "Please aim at the red circle.",
+              "sentence_chinese": "請瞄準紅色的圓圈。",
+              "hint": "祈使句中 Please 後接原形動詞，表示要做的動作。"
+            },
+            {
+              "id": "h2-3-u8-v008",
+              "word": "aim",
+              "part_of_speech": "名",
+              "marked": "Our main |aim| is to save water.",
+              "sentence": "Our main aim is to save water.",
+              "sentence_chinese": "我們的主要目標是節約用水。",
+              "hint": "Our main aim 是主詞，main 修飾名詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v009",
+          "source": "課本 L8 9",
+          "files": [
+            "38"
+          ],
+          "examples": [
+            {
+              "en": "Kate bought an expensive pair of shoes on impulse but later realized she didn’t need them.",
+              "translation": "Kate 一時衝動買了一雙昂貴的鞋，後來才發現並不需要。",
+              "source": "課本 L8 9"
+            },
+            {
+              "en": "The boy had an impulse to start laughing in the middle of the teacher’s lesson, but he managed to control it.",
+              "translation": "男孩在課堂上有股想笑的衝動，但他設法忍住了。",
+              "source": "課本 L8 9"
+            }
+          ],
+          "note": "與 urge 同譯「衝動」，不把兩者當成無語境下互斥的選項。",
+          "word": "impulse",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "衝動",
+              "en": "Kate bought an expensive pair of shoes on impulse but later realized she didn’t need them.",
+              "translation": "Kate 一時衝動買了一雙昂貴的鞋，後來才發現並不需要。",
+              "source": "課本 L8 9",
+              "target": "impulse",
+              "questions": [
+                {
+                  "en": "She fought the |impulse| to cry.",
+                  "zh": "她忍住了想哭的衝動。",
+                  "hint": "the 後面接名詞，to cry 說明這股衝動的內容。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "衝動",
+          "sentence": "Kate bought an expensive pair of shoes on impulse but later realized she didn’t need them.",
+          "sentence_chinese": "Kate 一時衝動買了一雙昂貴的鞋，後來才發現並不需要。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f018",
+              "links": [
+                "h2-3-u8-v009"
+              ],
+              "source": "課本 L8 9，練習情境由 AI 編寫",
+              "display": "on impulse",
+              "zh": "一時衝動",
+              "cue": "一時衝動",
+              "en": "I bought it on impulse.",
+              "translation": "我一時衝動買了它。",
+              "frame": "I bought it |.",
+              "tokens": [
+                "on",
+                "impulse"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "on",
+                "in",
+                "of",
+                "to",
+                "with",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f019",
+              "links": [
+                "h2-3-u8-v009"
+              ],
+              "source": "課本 L8 9，練習情境由 AI 編寫",
+              "display": "have an impulse to V",
+              "zh": "有股衝動想做某事",
+              "cue": "有股想逃跑的衝動",
+              "en": "I sometimes have an impulse to run away.",
+              "translation": "我有時會有股想逃跑的衝動。",
+              "frame": "I sometimes |.",
+              "tokens": [
+                "have",
+                "an",
+                "impulse",
+                "to",
+                "run",
+                "away"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f020",
+              "links": [
+                "h2-3-u8-v009"
+              ],
+              "source": "課本 L8 9，練習情境由 AI 編寫",
+              "display": "impulse buying",
+              "zh": "衝動購物",
+              "cue": "衝動購物",
+              "en": "A list can help you avoid impulse buying.",
+              "translation": "列清單能幫你避免衝動購物。",
+              "frame": "A list can help you avoid |.",
+              "tokens": [
+                "impulse",
+                "buying"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "option_group": "impulse",
+          "context": [
+            {
+              "id": "h2-3-u8-v009",
+              "word": "impulse",
+              "part_of_speech": "名",
+              "marked": "She fought the |impulse| to cry.",
+              "sentence": "She fought the impulse to cry.",
+              "sentence_chinese": "她忍住了想哭的衝動。",
+              "hint": "the 後面接名詞，to cry 說明這股衝動的內容。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v010",
+          "source": "課本 L8 10",
+          "files": [
+            "38"
+          ],
+          "examples": [
+            {
+              "en": "The scooter shop displays some of its most popular models on the front sidewalk to attract potential buyers.",
+              "translation": "這間機車行在門口人行道展示熱門車款，以吸引潛在買家。",
+              "source": "課本 L8 10"
+            },
+            {
+              "en": "Some of Picasso’s less famous works will be on display at the Museum of Modern Art this spring.",
+              "translation": "今年春天，畢卡索一些較不知名的作品將在現代藝術博物館展出。",
+              "source": "課本 L8 10（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "A trade fair allows a company to present a public display of the products it hopes to sell.",
+              "translation": "貿易展讓公司可以公開展示希望販售的產品。",
+              "source": "課本 L8 10"
+            }
+          ],
+          "note": "exhibit 為近義字。to attract 表目的。",
+          "word": "display",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "展示、陳列、顯露、表現",
+              "en": "The scooter shop displays some of its most popular models on the front sidewalk to attract potential buyers.",
+              "translation": "這間機車行在門口人行道展示熱門車款，以吸引潛在買家。",
+              "source": "課本 L8 10",
+              "target": "displays",
+              "questions": [
+                {
+                  "en": "We will |display| your photos here.",
+                  "zh": "我們會在這裡展示你的照片。",
+                  "hint": "will 後面用原形動詞，受詞是 your photos。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "展覽、陳列",
+              "en": "Some of Picasso’s less famous works will be on display at the Museum of Modern Art this spring.",
+              "translation": "今年春天，畢卡索一些較不知名的作品將在現代藝術博物館展出。",
+              "source": "課本 L8 10（裁切處由 AI 補寫）",
+              "target": "display",
+              "questions": [
+                {
+                  "en": "The flower |display| attracted many visitors.",
+                  "zh": "花卉展吸引許多遊客。",
+                  "hint": "The flower display 是主詞，attracted 才是主要動詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "展示、陳列、顯露、表現；展覽、陳列",
+          "sentence": "The scooter shop displays some of its most popular models on the front sidewalk to attract potential buyers.",
+          "sentence_chinese": "這間機車行在門口人行道展示熱門車款，以吸引潛在買家。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f021",
+              "links": [
+                "h2-3-u8-v010"
+              ],
+              "source": "課本 L8 10，練習情境由 AI 編寫",
+              "display": "display sth. to V",
+              "zh": "展示某物以便做某事",
+              "cue": "展示玩具以吸引孩子",
+              "en": "Stores display toys to attract children.",
+              "translation": "商店展示玩具來吸引孩子。",
+              "frame": "Stores |.",
+              "tokens": [
+                "display",
+                "toys",
+                "to",
+                "attract",
+                "children"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f022",
+              "links": [
+                "h2-3-u8-v010"
+              ],
+              "source": "課本 L8 10，練習情境由 AI 編寫",
+              "display": "on display",
+              "zh": "展出中",
+              "cue": "展出中",
+              "en": "Her paintings are on display.",
+              "translation": "她的畫正在展出。",
+              "frame": "Her paintings are |.",
+              "tokens": [
+                "on",
+                "display"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "on",
+                "in",
+                "of",
+                "to",
+                "with",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f023",
+              "links": [
+                "h2-3-u8-v010"
+              ],
+              "source": "課本 L8 10，練習情境由 AI 編寫",
+              "display": "a public display of sth.",
+              "zh": "公開展示某物",
+              "cue": "公開展示藝術品",
+              "en": "The school held a public display of art.",
+              "translation": "學校舉辦了一場公開藝術展。",
+              "frame": "The school held |.",
+              "tokens": [
+                "a",
+                "public",
+                "display",
+                "of",
+                "art"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v010",
+              "word": "display",
+              "part_of_speech": "動",
+              "marked": "We will |display| your photos here.",
+              "sentence": "We will display your photos here.",
+              "sentence_chinese": "我們會在這裡展示你的照片。",
+              "hint": "will 後面用原形動詞，受詞是 your photos。"
+            },
+            {
+              "id": "h2-3-u8-v010",
+              "word": "display",
+              "part_of_speech": "名",
+              "marked": "The flower |display| attracted many visitors.",
+              "sentence": "The flower display attracted many visitors.",
+              "sentence_chinese": "花卉展吸引許多遊客。",
+              "hint": "The flower display 是主詞，attracted 才是主要動詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v011",
+          "source": "課本 L8 11",
+          "files": [
+            "38",
+            "39"
+          ],
+          "examples": [
+            {
+              "en": "The buy-two-get-one-free offer on all baked items at this bakery will only last until October 31.",
+              "translation": "麵包店所有烘焙品買二送一的優惠只到 10 月 31 日。",
+              "source": "課本 L8 11（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The coach offered the best words of encouragement he could think of to each member of the team.",
+              "translation": "教練把自己能想到的最佳鼓勵話語送給每位隊員。",
+              "source": "課本 L8 11"
+            }
+          ],
+          "note": "動詞在下一張，與同一單字合併。",
+          "word": "offer",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "特價、出價、主動提議",
+              "en": "The buy-two-get-one-free offer on all baked items at this bakery will only last until October 31.",
+              "translation": "麵包店所有烘焙品買二送一的優惠只到 10 月 31 日。",
+              "source": "課本 L8 11（裁切處由 AI 補寫）",
+              "target": "offer",
+              "questions": [
+                {
+                  "en": "I accepted her |offer|.",
+                  "zh": "我接受了她的提議。",
+                  "hint": "her 修飾 offer，整組是 accepted 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "提供",
+              "en": "The coach offered the best words of encouragement he could think of to each member of the team.",
+              "translation": "教練把自己能想到的最佳鼓勵話語送給每位隊員。",
+              "source": "課本 L8 11",
+              "target": "offered",
+              "questions": [
+                {
+                  "en": "They |offer| free meals on Sundays.",
+                  "zh": "他們每逢星期日提供免費餐點。",
+                  "hint": "主詞 They 後面表示提供的動作，free meals 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "特價、出價、主動提議；提供",
+          "sentence": "The buy-two-get-one-free offer on all baked items at this bakery will only last until October 31.",
+          "sentence_chinese": "麵包店所有烘焙品買二送一的優惠只到 10 月 31 日。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f024",
+              "links": [
+                "h2-3-u8-v011"
+              ],
+              "source": "課本 L8 11，練習情境由 AI 編寫",
+              "display": "an offer on sth.",
+              "zh": "某商品的特價優惠",
+              "cue": "鞋子的特價優惠",
+              "en": "The store has an offer on shoes this week.",
+              "translation": "這家店本週有鞋類特價優惠。",
+              "frame": "The store has | this week.",
+              "tokens": [
+                "an",
+                "offer",
+                "on",
+                "shoes"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "on",
+                "in",
+                "of",
+                "to",
+                "with",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f025",
+              "links": [
+                "h2-3-u8-v011"
+              ],
+              "source": "課本 L8 11，練習情境由 AI 編寫",
+              "display": "offer sth. to sb.",
+              "zh": "提供某物給某人",
+              "cue": "提供餐點給學生",
+              "en": "We offer meals to students.",
+              "translation": "我們提供餐點給學生。",
+              "frame": "We |.",
+              "tokens": [
+                "offer",
+                "meals",
+                "to",
+                "students"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f053",
+              "links": [
+                "h2-3-u8-v011"
+              ],
+              "source": "AI A16，練習情境由 AI 編寫",
+              "display": "offer to V",
+              "zh": "主動提出要做某事",
+              "cue": "主動提出幫忙",
+              "en": "You can offer to help.",
+              "translation": "你可以主動提出幫忙。",
+              "frame": "You can |.",
+              "tokens": [
+                "offer",
+                "to",
+                "help"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "Ben offered to help me.",
+              "example_zh": "Ben 主動提出要幫我。"
+            },
+            {
+              "id": "h2-3-u8-f054",
+              "links": [
+                "h2-3-u8-v011"
+              ],
+              "source": "AI A17，練習情境由 AI 編寫",
+              "display": "offer sb. sth.",
+              "zh": "提供某人某物",
+              "cue": "提供你一份工作",
+              "en": "Did they offer you a job?",
+              "translation": "他們有提供你一份工作嗎？",
+              "frame": "Did they |?",
+              "tokens": [
+                "offer",
+                "you",
+                "a",
+                "job"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "She offered me a seat.",
+              "example_zh": "她讓我坐下。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v011",
+              "word": "offer",
+              "part_of_speech": "名",
+              "marked": "I accepted her |offer|.",
+              "sentence": "I accepted her offer.",
+              "sentence_chinese": "我接受了她的提議。",
+              "hint": "her 修飾 offer，整組是 accepted 的受詞。"
+            },
+            {
+              "id": "h2-3-u8-v011",
+              "word": "offer",
+              "part_of_speech": "動",
+              "marked": "They |offer| free meals on Sundays.",
+              "sentence": "They offer free meals on Sundays.",
+              "sentence_chinese": "他們每逢星期日提供免費餐點。",
+              "hint": "主詞 They 後面表示提供的動作，free meals 是受詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v012",
+          "source": "課本 L8 12",
+          "files": [
+            "39"
+          ],
+          "examples": [
+            {
+              "en": "Mrs. Stewart is used to dealing with angry people because she handles all the customer complaints for a large store.",
+              "translation": "Stewart 太太習慣應付生氣的人，因為她負責一家大商店的所有客訴。",
+              "source": "課本 L8 12"
+            }
+          ],
+          "note": "",
+          "word": "customer",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "顧客、客戶",
+              "en": "Mrs. Stewart is used to dealing with angry people because she handles all the customer complaints for a large store.",
+              "translation": "Stewart 太太習慣應付生氣的人，因為她負責一家大商店的所有客訴。",
+              "source": "課本 L8 12",
+              "target": "customer",
+              "questions": [
+                {
+                  "en": "A |customer| left a bag here.",
+                  "zh": "一位顧客把袋子忘在這裡。",
+                  "hint": "A customer 是 left 的主詞，指一個人。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "顧客、客戶",
+          "sentence": "Mrs. Stewart is used to dealing with angry people because she handles all the customer complaints for a large store.",
+          "sentence_chinese": "Stewart 太太習慣應付生氣的人，因為她負責一家大商店的所有客訴。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f026",
+              "links": [
+                "h2-3-u8-v012"
+              ],
+              "source": "課本 L8 12，練習情境由 AI 編寫",
+              "display": "customer complaint",
+              "zh": "顧客投訴",
+              "cue": "顧客投訴",
+              "en": "We received a customer complaint.",
+              "translation": "我們收到一件客訴。",
+              "frame": "We received a |.",
+              "tokens": [
+                "customer",
+                "complaint"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f027",
+              "links": [
+                "h2-3-u8-v012"
+              ],
+              "source": "課本 L8 12，練習情境由 AI 編寫",
+              "display": "regular customer",
+              "zh": "常客、老主顧",
+              "cue": "常客",
+              "en": "He is a regular customer.",
+              "translation": "他是老主顧。",
+              "frame": "He is a |.",
+              "tokens": [
+                "regular",
+                "customer"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v012",
+              "word": "customer",
+              "part_of_speech": "名",
+              "marked": "A |customer| left a bag here.",
+              "sentence": "A customer left a bag here.",
+              "sentence_chinese": "一位顧客把袋子忘在這裡。",
+              "hint": "A customer 是 left 的主詞，指一個人。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v013",
+          "source": "課本 L8 13",
+          "files": [
+            "39"
+          ],
+          "examples": [
+            {
+              "en": "It would be to the company’s advantage to promote their new product because the public is not familiar with it.",
+              "translation": "推廣新產品對公司有利，因為大眾還不熟悉這項產品。",
+              "source": "課本 L8 13（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Jason’s height gives him an advantage in the high jump competition.",
+              "translation": "Jason 的身高讓他在跳高比賽中占優勢。",
+              "source": "課本 L8 13（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "與片語 take advantage of 互相參照，只計一份該片語。",
+          "word": "advantage",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "優勢、有利條件",
+              "en": "It would be to the company’s advantage to promote their new product because the public is not familiar with it.",
+              "translation": "推廣新產品對公司有利，因為大眾還不熟悉這項產品。",
+              "source": "課本 L8 13（裁切處由 AI 補寫）",
+              "target": "advantage",
+              "questions": [
+                {
+                  "en": "Speed is our biggest |advantage|.",
+                  "zh": "速度是我們最大的優勢。",
+                  "hint": "our biggest 修飾後面的名詞，指一項優勢。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "優勢、有利條件",
+          "sentence": "It would be to the company’s advantage to promote their new product because the public is not familiar with it.",
+          "sentence_chinese": "推廣新產品對公司有利，因為大眾還不熟悉這項產品。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f028",
+              "links": [
+                "h2-3-u8-v013"
+              ],
+              "source": "課本 L8 13，練習情境由 AI 編寫",
+              "display": "to one’s advantage",
+              "zh": "對某人有利",
+              "cue": "對你有利",
+              "en": "Arriving early will work to your advantage.",
+              "translation": "早到會對你有利。",
+              "frame": "Arriving early will work |.",
+              "tokens": [
+                "to",
+                "your",
+                "advantage"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f029",
+              "links": [
+                "h2-3-u8-v013"
+              ],
+              "source": "課本 L8 13，練習情境由 AI 編寫",
+              "display": "give sb. an advantage",
+              "zh": "讓某人有優勢",
+              "cue": "讓你占優勢",
+              "en": "Practice can give you an advantage.",
+              "translation": "練習能讓你占優勢。",
+              "frame": "Practice can |.",
+              "tokens": [
+                "give",
+                "you",
+                "an",
+                "advantage"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f030",
+              "links": [
+                "h2-3-u8-v013"
+              ],
+              "source": "課本 L8 13，練習情境由 AI 編寫",
+              "display": "be at an advantage",
+              "zh": "處於優勢",
+              "cue": "處於優勢",
+              "en": "Our team will be at an advantage at home.",
+              "translation": "我們隊在主場會占優勢。",
+              "frame": "Our team will | at home.",
+              "tokens": [
+                "be",
+                "at",
+                "an",
+                "advantage"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "at",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f044",
+              "links": [
+                "h2-3-u8-p004",
+                "h2-3-u8-v013"
+              ],
+              "source": "課本 L8 P4，練習情境由 AI 編寫",
+              "display": "take advantage of …",
+              "zh": "善用、占⋯⋯的便宜",
+              "cue": "把握機會",
+              "en": "You should take advantage of this chance.",
+              "translation": "你應該把握這次機會。",
+              "frame": "You should |.",
+              "tokens": [
+                "take",
+                "advantage",
+                "of",
+                "this",
+                "chance"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f055",
+              "links": [
+                "h2-3-u8-v013"
+              ],
+              "source": "AI A18，練習情境由 AI 編寫",
+              "display": "have an advantage over sb.",
+              "zh": "比某人有優勢",
+              "cue": "比我們占優勢",
+              "en": "They have an advantage over us.",
+              "translation": "他們比我們占優勢。",
+              "frame": "They |.",
+              "tokens": [
+                "have",
+                "an",
+                "advantage",
+                "over",
+                "us"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "over",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "We have an advantage over the other team.",
+              "example_zh": "我們比另一隊有優勢。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v013",
+              "word": "advantage",
+              "part_of_speech": "名",
+              "marked": "Speed is our biggest |advantage|.",
+              "sentence": "Speed is our biggest advantage.",
+              "sentence_chinese": "速度是我們最大的優勢。",
+              "hint": "our biggest 修飾後面的名詞，指一項優勢。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v014",
+          "source": "課本 L8 14",
+          "files": [
+            "39"
+          ],
+          "examples": [
+            {
+              "en": "Raymond failed the GEPT the first time, but he tried again and eventually got an excellent score.",
+              "translation": "Raymond 第一次全民英檢沒通過，但再試一次後終於取得好成績。",
+              "source": "課本 L8 14（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Good training and a positive attitude led to Nicole’s eventual success as a designer.",
+              "translation": "良好訓練與正面態度讓 Nicole 最終成為成功的設計師。",
+              "source": "課本 L8 14"
+            }
+          ],
+          "note": "finally 為近義字。eventual 為形容詞，另字處理。",
+          "word": "eventually",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "最後、終於",
+              "en": "Raymond failed the GEPT the first time, but he tried again and eventually got an excellent score.",
+              "translation": "Raymond 第一次全民英檢沒通過，但再試一次後終於取得好成績。",
+              "source": "課本 L8 14（裁切處由 AI 補寫）",
+              "target": "eventually",
+              "questions": [
+                {
+                  "en": "The rain |eventually| stopped.",
+                  "zh": "雨終於停了。",
+                  "hint": "修飾 stopped，說明事情最後的發展。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "最後、終於",
+          "sentence": "Raymond failed the GEPT the first time, but he tried again and eventually got an excellent score.",
+          "sentence_chinese": "Raymond 第一次全民英檢沒通過，但再試一次後終於取得好成績。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f031",
+              "links": [
+                "h2-3-u8-v014"
+              ],
+              "source": "課本 L8 14，練習情境由 AI 編寫",
+              "display": "eventual success",
+              "zh": "最後的成功",
+              "cue": "最後的成功",
+              "en": "Hard work led to her eventual success.",
+              "translation": "努力讓她最終獲得成功。",
+              "frame": "Hard work led to her |.",
+              "tokens": [
+                "eventual",
+                "success"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v014",
+              "word": "eventually",
+              "part_of_speech": "副",
+              "marked": "The rain |eventually| stopped.",
+              "sentence": "The rain eventually stopped.",
+              "sentence_chinese": "雨終於停了。",
+              "hint": "修飾 stopped，說明事情最後的發展。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v015",
+          "source": "課本 L8 15",
+          "files": [
+            "40"
+          ],
+          "examples": [
+            {
+              "en": "When the boy acted like he was crying, the mother fell into his trap and bought the cookies for him.",
+              "translation": "男孩假哭時，媽媽中了他的圈套，買了餅乾給他。",
+              "source": "課本 L8 15（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "A tree that fell in front of the main door trapped the people inside the burning building until help arrived.",
+              "translation": "倒在大門前的樹困住了失火建築裡的人，直到救援抵達。",
+              "source": "課本 L8 15（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "trapped / trapped / trapping。",
+          "word": "trap",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "圈套、陷阱",
+              "en": "When the boy acted like he was crying, the mother fell into his trap and bought the cookies for him.",
+              "translation": "男孩假哭時，媽媽中了他的圈套，買了餅乾給他。",
+              "source": "課本 L8 15（裁切處由 AI 補寫）",
+              "target": "trap",
+              "questions": [
+                {
+                  "en": "The mouse escaped from the |trap|.",
+                  "zh": "老鼠從陷阱中逃了出來。",
+                  "hint": "the trap 是介系詞 from 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "困住",
+              "en": "A tree that fell in front of the main door trapped the people inside the burning building until help arrived.",
+              "translation": "倒在大門前的樹困住了失火建築裡的人，直到救援抵達。",
+              "source": "課本 L8 15（裁切處由 AI 補寫）",
+              "target": "trapped",
+              "questions": [
+                {
+                  "en": "Heavy snow can |trap| people indoors.",
+                  "zh": "大雪可能使人受困在屋內。",
+                  "hint": "can 後面接原形動詞，people 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "圈套、陷阱；困住",
+          "sentence": "When the boy acted like he was crying, the mother fell into his trap and bought the cookies for him.",
+          "sentence_chinese": "男孩假哭時，媽媽中了他的圈套，買了餅乾給他。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f032",
+              "links": [
+                "h2-3-u8-v015"
+              ],
+              "source": "課本 L8 15，練習情境由 AI 編寫",
+              "display": "fall into one’s trap",
+              "zh": "掉進某人的圈套",
+              "cue": "掉進他的圈套",
+              "en": "Don’t fall into his trap.",
+              "translation": "別掉進他的圈套。",
+              "frame": "Don’t |.",
+              "tokens": [
+                "fall",
+                "into",
+                "his",
+                "trap"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "into",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f056",
+              "links": [
+                "h2-3-u8-v015"
+              ],
+              "source": "AI A19，練習情境由 AI 編寫",
+              "display": "be trapped in …",
+              "zh": "受困於⋯",
+              "cue": "受困在電梯裡",
+              "en": "Someone may be trapped in the elevator.",
+              "translation": "可能有人受困在電梯裡。",
+              "frame": "Someone may |.",
+              "tokens": [
+                "be",
+                "trapped",
+                "in",
+                "the",
+                "elevator"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "Two people were trapped in the car.",
+              "example_zh": "兩個人受困在車裡。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v015",
+              "word": "trap",
+              "part_of_speech": "名",
+              "marked": "The mouse escaped from the |trap|.",
+              "sentence": "The mouse escaped from the trap.",
+              "sentence_chinese": "老鼠從陷阱中逃了出來。",
+              "hint": "the trap 是介系詞 from 的受詞。"
+            },
+            {
+              "id": "h2-3-u8-v015",
+              "word": "trap",
+              "part_of_speech": "動",
+              "marked": "Heavy snow can |trap| people indoors.",
+              "sentence": "Heavy snow can trap people indoors.",
+              "sentence_chinese": "大雪可能使人受困在屋內。",
+              "hint": "can 後面接原形動詞，people 是受詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v016",
+          "source": "課本 L8 16",
+          "files": [
+            "40"
+          ],
+          "examples": [
+            {
+              "en": "None of the students were aware that their teacher was actually a famous author.",
+              "translation": "沒有學生知道老師其實是位知名作家。",
+              "source": "課本 L8 16（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The main aim of World AIDS Day is to raise our awareness of AIDS.",
+              "translation": "世界愛滋日的主要目標是提升大家對愛滋病的認識。",
+              "source": "課本 L8 16（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Although there is a growing awareness of environmental issues in the world, many people continue to ruin the planet out of selfishness.",
+              "translation": "雖然環境意識日益增長，許多人仍因自私而破壞地球。",
+              "source": "課本 L8 16（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "awareness 是名詞，另字處理。",
+          "word": "aware",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "知道、意識到",
+              "en": "None of the students were aware that their teacher was actually a famous author.",
+              "translation": "沒有學生知道老師其實是位知名作家。",
+              "source": "課本 L8 16（裁切處由 AI 補寫）",
+              "target": "aware",
+              "questions": [
+                {
+                  "en": "Are you |aware| of the danger?",
+                  "zh": "你知道這個危險嗎？",
+                  "hint": "還原成 You are aware of ...，aware 描述主詞的認知狀態。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "知道、意識到",
+          "sentence": "None of the students were aware that their teacher was actually a famous author.",
+          "sentence_chinese": "沒有學生知道老師其實是位知名作家。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f033",
+              "links": [
+                "h2-3-u8-v016"
+              ],
+              "source": "課本 L8 16，練習情境由 AI 編寫",
+              "display": "be aware that S + V",
+              "zh": "知道某件事",
+              "cue": "知道計畫變了",
+              "en": "Please be aware that the plan has changed.",
+              "translation": "請留意計畫已經改變。",
+              "frame": "Please |.",
+              "tokens": [
+                "be",
+                "aware",
+                "that",
+                "the",
+                "plan",
+                "has",
+                "changed"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f034",
+              "links": [
+                "h2-3-u8-v016"
+              ],
+              "source": "課本 L8 16，練習情境由 AI 編寫",
+              "display": "be aware of N",
+              "zh": "意識到⋯⋯",
+              "cue": "意識到危險",
+              "en": "You must be aware of the danger.",
+              "translation": "你必須意識到危險。",
+              "frame": "You must |.",
+              "tokens": [
+                "be",
+                "aware",
+                "of",
+                "the",
+                "danger"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f035",
+              "links": [
+                "h2-3-u8-v016"
+              ],
+              "source": "課本 L8 16，練習情境由 AI 編寫",
+              "display": "as far as I am aware",
+              "zh": "據我所知",
+              "cue": "據我所知",
+              "en": "It’s free, as far as I am aware.",
+              "translation": "據我所知，這是免費的。",
+              "frame": "It’s free, |.",
+              "tokens": [
+                "as",
+                "far",
+                "as",
+                "I",
+                "am",
+                "aware"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f036",
+              "links": [
+                "h2-3-u8-v016"
+              ],
+              "source": "課本 L8 16，練習情境由 AI 編寫",
+              "display": "raise one’s awareness of sth.",
+              "zh": "提升某人對某事的認識",
+              "cue": "提升我們對污染的認識",
+              "en": "The film can raise our awareness of pollution.",
+              "translation": "這部影片能提升我們對污染的認識。",
+              "frame": "The film can |.",
+              "tokens": [
+                "raise",
+                "our",
+                "awareness",
+                "of",
+                "pollution"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f037",
+              "links": [
+                "h2-3-u8-v016"
+              ],
+              "source": "課本 L8 16，練習情境由 AI 編寫",
+              "display": "a growing awareness",
+              "zh": "日益增長的意識",
+              "cue": "日益增長的意識",
+              "en": "There is a growing awareness of the problem.",
+              "translation": "大家對這個問題的認識日益增加。",
+              "frame": "There is | of the problem.",
+              "tokens": [
+                "a",
+                "growing",
+                "awareness"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v016",
+              "word": "aware",
+              "part_of_speech": "形",
+              "marked": "Are you |aware| of the danger?",
+              "sentence": "Are you aware of the danger?",
+              "sentence_chinese": "你知道這個危險嗎？",
+              "hint": "還原成 You are aware of ...，aware 描述主詞的認知狀態。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-v017",
+          "source": "課本 L8 17",
+          "files": [
+            "40"
+          ],
+          "examples": [
+            {
+              "en": "The teacher was really impressed with the students’ clever ideas in their report.",
+              "translation": "老師對學生報告中巧妙的點子印象深刻。",
+              "source": "課本 L8 17（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "too clever by half 指聰明過頭、自作聰明。",
+          "word": "clever",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "聰明的、聰穎的、巧妙的",
+              "en": "The teacher was really impressed with the students’ clever ideas in their report.",
+              "translation": "老師對學生報告中巧妙的點子印象深刻。",
+              "source": "課本 L8 17（裁切處由 AI 補寫）",
+              "target": "clever",
+              "questions": [
+                {
+                  "en": "That was a |clever| idea.",
+                  "zh": "那是個巧妙的點子。",
+                  "hint": "放在 a 與 idea 之間，修飾名詞 idea。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "聰明的、聰穎的、巧妙的",
+          "sentence": "The teacher was really impressed with the students’ clever ideas in their report.",
+          "sentence_chinese": "老師對學生報告中巧妙的點子印象深刻。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f038",
+              "links": [
+                "h2-3-u8-v017"
+              ],
+              "source": "課本 L8 17，練習情境由 AI 編寫",
+              "display": "too clever by half",
+              "zh": "聰明過頭",
+              "cue": "聰明過頭",
+              "en": "He’s too clever by half.",
+              "translation": "他聰明過頭了。",
+              "frame": "He’s |.",
+              "tokens": [
+                "too",
+                "clever",
+                "by",
+                "half"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "by",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u8-v017",
+              "word": "clever",
+              "part_of_speech": "形",
+              "marked": "That was a |clever| idea.",
+              "sentence": "That was a clever idea.",
+              "sentence_chinese": "那是個巧妙的點子。",
+              "hint": "放在 a 與 idea 之間，修飾名詞 idea。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h2-3-u8-p001",
+          "source": "課本 L8 P1",
+          "files": [
+            "41",
+            "42",
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "The home team is likely to beat the visiting team with the support of all their fans.",
+              "translation": "有了所有球迷的支持，地主隊有可能打敗來賓隊。",
+              "source": "課本 L8 P1"
+            }
+          ],
+          "note": "41 模糊，42 有清晰版，43 承接例句。likely 這裡為形容詞，to 不挖。",
+          "phrase": "be likely to",
+          "chinese": "有可能會",
+          "sentence": "The home team is likely to beat the visiting team with the support of all their fans.",
+          "sentence_chinese": "有了所有球迷的支持，地主隊有可能打敗來賓隊。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f039",
+              "links": [
+                "h2-3-u8-p001"
+              ],
+              "source": "課本 L8 P1，練習情境由 AI 編寫",
+              "display": "be likely to V",
+              "zh": "有可能做某事",
+              "cue": "很可能獲勝",
+              "en": "Our team is likely to win today.",
+              "translation": "我們隊今天很可能獲勝。",
+              "frame": "Our team | today.",
+              "tokens": [
+                "is",
+                "likely",
+                "to",
+                "win"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f040",
+              "links": [
+                "h2-3-u8-p001"
+              ],
+              "source": "課本 L8 P1，練習情境由 AI 編寫",
+              "display": "It is likely that S + V",
+              "zh": "某事很可能發生",
+              "cue": "很可能會下雨",
+              "en": "It is likely that it will rain tonight.",
+              "translation": "今晚很可能會下雨。",
+              "frame": "| tonight.",
+              "tokens": [
+                "It",
+                "is",
+                "likely",
+                "that",
+                "it",
+                "will",
+                "rain"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-p002",
+          "source": "課本 L8 P2",
+          "files": [
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "Parents should never leave scissors or other dangerous items within arm’s reach of their young children.",
+              "translation": "父母絕不能把剪刀或其他危險物品放在幼兒伸手可及的地方。",
+              "source": "課本 L8 P2"
+            }
+          ],
+          "note": "另保留 within arm’s reach of 的完整例句。",
+          "phrase": "within (…) reach",
+          "chinese": "在伸手可及的範圍內",
+          "sentence": "Parents should never leave scissors or other dangerous items within arm’s reach of their young children.",
+          "sentence_chinese": "父母絕不能把剪刀或其他危險物品放在幼兒伸手可及的地方。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f041",
+              "links": [
+                "h2-3-u8-p002"
+              ],
+              "source": "課本 L8 P2，練習情境由 AI 編寫",
+              "display": "within (arm’s) reach",
+              "zh": "在伸手可及的範圍內",
+              "cue": "在伸手可及的範圍內",
+              "en": "Keep your phone within arm’s reach.",
+              "translation": "把手機放在伸手可及的地方。",
+              "frame": "Keep your phone |.",
+              "tokens": [
+                "within",
+                "arm’s",
+                "reach"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "within",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f042",
+              "links": [
+                "h2-3-u8-p002"
+              ],
+              "source": "課本 L8 P2，練習情境由 AI 編寫",
+              "display": "within the reach of …",
+              "zh": "在⋯⋯搆得到的範圍內",
+              "cue": "在孩子搆得到的範圍內",
+              "en": "Don’t leave matches within the reach of children.",
+              "translation": "別把火柴放在孩子搆得到的地方。",
+              "frame": "Don’t leave matches |.",
+              "tokens": [
+                "within",
+                "the",
+                "reach",
+                "of",
+                "children"
+              ],
+              "prep": [
+                0,
+                3
+              ],
+              "bank": [
+                "within",
+                "of",
+                "in",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f057",
+              "links": [
+                "h2-3-u8-p002"
+              ],
+              "source": "AI A20，練習情境由 AI 編寫",
+              "display": "out of reach",
+              "zh": "搆不到的地方",
+              "cue": "搆不到",
+              "en": "The shelf is out of reach.",
+              "translation": "那個架子高得搆不到。",
+              "frame": "The shelf is |.",
+              "tokens": [
+                "out of",
+                "reach"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "out of",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "Keep the medicine out of reach.",
+              "example_zh": "把藥放在搆不到的地方。"
+            }
+          ],
+          "accepted_forms": [
+            "within reach",
+            "within arm’s reach"
+          ],
+          "spoken": "within reach"
+        },
+        {
+          "id": "h2-3-u8-p003",
+          "source": "課本 L8 P3",
+          "files": [
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "The announcement reminded passengers to line up before they boarded the plane.",
+              "translation": "廣播提醒乘客登機前要排隊。",
+              "source": "課本 L8 P3"
+            }
+          ],
+          "note": "stand / wait in line 為近義旁註。up 是小品詞。",
+          "phrase": "line up",
+          "chinese": "排隊",
+          "sentence": "The announcement reminded passengers to line up before they boarded the plane.",
+          "sentence_chinese": "廣播提醒乘客登機前要排隊。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f043",
+              "links": [
+                "h2-3-u8-p003"
+              ],
+              "source": "課本 L8 P3，練習情境由 AI 編寫",
+              "display": "line up",
+              "zh": "排隊",
+              "cue": "排隊",
+              "en": "Please line up here.",
+              "translation": "請在這裡排隊。",
+              "frame": "Please | here.",
+              "tokens": [
+                "line",
+                "up"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-p004",
+          "source": "課本 L8 P4",
+          "files": [
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "Some people take advantage of Eva’s kindness by asking her too many favors.",
+              "translation": "有些人利用 Eva 的好心，請她幫忙太多事情。",
+              "source": "課本 L8 P4"
+            }
+          ],
+          "note": "",
+          "phrase": "take advantage of",
+          "chinese": "利用、把握、占便宜",
+          "sentence": "Some people take advantage of Eva’s kindness by asking her too many favors.",
+          "sentence_chinese": "有些人利用 Eva 的好心，請她幫忙太多事情。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f044",
+              "links": [
+                "h2-3-u8-p004",
+                "h2-3-u8-v013"
+              ],
+              "source": "課本 L8 P4，練習情境由 AI 編寫",
+              "display": "take advantage of …",
+              "zh": "善用、占⋯⋯的便宜",
+              "cue": "把握機會",
+              "en": "You should take advantage of this chance.",
+              "translation": "你應該把握這次機會。",
+              "frame": "You should |.",
+              "tokens": [
+                "take",
+                "advantage",
+                "of",
+                "this",
+                "chance"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-p005",
+          "source": "課本 L8 P5",
+          "files": [
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "When it started to rain, the campers set up their tent immediately.",
+              "translation": "開始下雨時，露營的人馬上搭起帳篷。",
+              "source": "課本 L8 P5"
+            }
+          ],
+          "note": "up 是小品詞。",
+          "phrase": "set up",
+          "chinese": "設立、設置、架設",
+          "sentence": "When it started to rain, the campers set up their tent immediately.",
+          "sentence_chinese": "開始下雨時，露營的人馬上搭起帳篷。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f045",
+              "links": [
+                "h2-3-u8-p005"
+              ],
+              "source": "課本 L8 P5，練習情境由 AI 編寫",
+              "display": "set up",
+              "zh": "設立、架設",
+              "cue": "搭起帳篷",
+              "en": "We need to set up a tent.",
+              "translation": "我們需要搭帳篷。",
+              "frame": "We need to |.",
+              "tokens": [
+                "set",
+                "up",
+                "a",
+                "tent"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u8-p006",
+          "source": "課本 L8 P6",
+          "files": [
+            "43"
+          ],
+          "examples": [
+            {
+              "en": "Mia and Noah started off their journey in France, then traveled across Europe, and eventually returned home safe and sound to England.",
+              "translation": "Mia 和 Noah 在法國開始旅程，接著遊遍歐洲，最後平安回到英國。",
+              "source": "課本 L8 P6（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "已確認本課共 6 個片語。off 不挖，by、with 分開考。",
+          "phrase": "start off",
+          "chinese": "開始",
+          "sentence": "Mia and Noah started off their journey in France, then traveled across Europe, and eventually returned home safe and sound to England.",
+          "sentence_chinese": "Mia 和 Noah 在法國開始旅程，接著遊遍歐洲，最後平安回到英國。",
+          "patterns": [
+            {
+              "id": "h2-3-u8-f046",
+              "links": [
+                "h2-3-u8-p006"
+              ],
+              "source": "課本 L8 P6，練習情境由 AI 編寫",
+              "display": "start off",
+              "zh": "開始",
+              "cue": "開始旅程",
+              "en": "We’ll start off in Paris.",
+              "translation": "我們會從巴黎開始旅程。",
+              "frame": "We’ll | in Paris.",
+              "tokens": [
+                "start",
+                "off"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f047",
+              "links": [
+                "h2-3-u8-p006"
+              ],
+              "source": "課本 L8 P6，練習情境由 AI 編寫",
+              "display": "start off (sth.) by V-ing",
+              "zh": "先做某事作為開端",
+              "cue": "先從自我介紹開始",
+              "en": "Let’s start off by introducing ourselves.",
+              "translation": "我們先從自我介紹開始吧。",
+              "frame": "Let’s |.",
+              "tokens": [
+                "start",
+                "off",
+                "by",
+                "introducing",
+                "ourselves"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "by",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u8-f048",
+              "links": [
+                "h2-3-u8-p006"
+              ],
+              "source": "課本 L8 P6，練習情境由 AI 編寫",
+              "display": "start off (sth.) with N",
+              "zh": "以某事物開始",
+              "cue": "以一首歌開場",
+              "en": "Let’s start off with a song.",
+              "translation": "我們用一首歌開場吧。",
+              "frame": "Let’s |.",
+              "tokens": [
+                "start",
+                "off",
+                "with",
+                "a",
+                "song"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {
+            "pattern": "be familiar _ me",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "對我來說很熟悉",
+            "en": "That song should be familiar to me.",
+            "tr": "那首歌我應該很熟悉。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "be familiar _ the rules",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "熟悉這些規則",
+            "en": "All players must be familiar with the rules.",
+            "tr": "所有球員都必須熟悉規則。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "strategy _ saving money",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "省錢的策略",
+            "en": "We need a strategy for saving money.",
+            "tr": "我們需要一套省錢的策略。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "be visible _ the naked eye",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "肉眼看得見",
+            "en": "The star should be visible to the naked eye.",
+            "tr": "這顆星應該用肉眼就能看見。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "make a purchase _ one item",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "購買一件商品",
+            "en": "Each guest must make a purchase of one item.",
+            "tr": "每位客人都必須購買一件商品。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "profit _ her advice",
+            "groups": [
+              [
+                "from"
+              ]
+            ],
+            "zh": "從建議中獲益",
+            "en": "You can profit from her advice.",
+            "tr": "你可以從她的建議中獲益。",
+            "bank": [
+              "from",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "be similar _ size",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "大小相似",
+            "en": "The boxes seem to be similar in size.",
+            "tr": "這些盒子看起來大小差不多。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "the similarity _ the two names",
+            "groups": [
+              [
+                "of"
+              ],
+              [
+                "between"
+              ]
+            ],
+            "zh": "兩個名字的相似之處",
+            "en": "I noticed the similarity of the two names.",
+            "tr": "我注意到這兩個名字很相似。",
+            "bank": [
+              "of",
+              "between",
+              "in",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "the similarity _ cats and tigers",
+            "groups": [
+              [
+                "between"
+              ]
+            ],
+            "zh": "貓和老虎的相似之處",
+            "en": "Can you see the similarity between cats and tigers?",
+            "tr": "你看得出貓和老虎的相似之處嗎？",
+            "bank": [
+              "between",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "be aimed _ teens",
+            "groups": [
+              [
+                "at"
+              ]
+            ],
+            "zh": "以青少年為對象",
+            "en": "This show will be aimed at teens.",
+            "tr": "這個節目將以青少年為對象。",
+            "bank": [
+              "at",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ the aim _ saving water",
+            "groups": [
+              [
+                "with",
+                "of"
+              ]
+            ],
+            "zh": "以節約用水為目的",
+            "en": "We met with the aim of saving water.",
+            "tr": "我們為了節約用水而開會。",
+            "bank": [
+              "with",
+              "of",
+              "in",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ impulse",
+            "groups": [
+              [
+                "on"
+              ]
+            ],
+            "zh": "一時衝動",
+            "en": "I bought it on impulse.",
+            "tr": "我一時衝動買了它。",
+            "bank": [
+              "on",
+              "in",
+              "of",
+              "to",
+              "with",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ display",
+            "groups": [
+              [
+                "on"
+              ]
+            ],
+            "zh": "展出中",
+            "en": "Her paintings are on display.",
+            "tr": "她的畫正在展出。",
+            "bank": [
+              "on",
+              "in",
+              "of",
+              "to",
+              "with",
+              "for"
+            ]
+          },
+          {
+            "pattern": "a public display _ art",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "公開展示藝術品",
+            "en": "The school held a public display of art.",
+            "tr": "學校舉辦了一場公開藝術展。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "an offer _ shoes",
+            "groups": [
+              [
+                "on"
+              ]
+            ],
+            "zh": "鞋子的特價優惠",
+            "en": "The store has an offer on shoes this week.",
+            "tr": "這家店本週有鞋類特價優惠。",
+            "bank": [
+              "on",
+              "in",
+              "of",
+              "to",
+              "with",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "offer meals _ students",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "提供餐點給學生",
+            "en": "We offer meals to students.",
+            "tr": "我們提供餐點給學生。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ your advantage",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "對你有利",
+            "en": "Arriving early will work to your advantage.",
+            "tr": "早到會對你有利。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "be _ an advantage",
+            "groups": [
+              [
+                "at"
+              ]
+            ],
+            "zh": "處於優勢",
+            "en": "Our team will be at an advantage at home.",
+            "tr": "我們隊在主場會占優勢。",
+            "bank": [
+              "at",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "fall _ his trap",
+            "groups": [
+              [
+                "into"
+              ]
+            ],
+            "zh": "掉進他的圈套",
+            "en": "Don’t fall into his trap.",
+            "tr": "別掉進他的圈套。",
+            "bank": [
+              "into",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "be aware _ the danger",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "意識到危險",
+            "en": "You must be aware of the danger.",
+            "tr": "你必須意識到危險。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "raise our awareness _ pollution",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "提升我們對污染的認識",
+            "en": "The film can raise our awareness of pollution.",
+            "tr": "這部影片能提升我們對污染的認識。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "too clever _ half",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "聰明過頭",
+            "en": "He’s too clever by half.",
+            "tr": "他聰明過頭了。",
+            "bank": [
+              "by",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ arm’s reach",
+            "groups": [
+              [
+                "within"
+              ]
+            ],
+            "zh": "在伸手可及的範圍內",
+            "en": "Keep your phone within arm’s reach.",
+            "tr": "把手機放在伸手可及的地方。",
+            "bank": [
+              "within",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ the reach _ children",
+            "groups": [
+              [
+                "within",
+                "of"
+              ]
+            ],
+            "zh": "在孩子搆得到的範圍內",
+            "en": "Don’t leave matches within the reach of children.",
+            "tr": "別把火柴放在孩子搆得到的地方。",
+            "bank": [
+              "within",
+              "of",
+              "in",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "take advantage _ this chance",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "把握機會",
+            "en": "You should take advantage of this chance.",
+            "tr": "你應該把握這次機會。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "start off _ introducing ourselves",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "先從自我介紹開始",
+            "en": "Let’s start off by introducing ourselves.",
+            "tr": "我們先從自我介紹開始吧。",
+            "bank": [
+              "by",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "start off _ a song",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "以一首歌開場",
+            "en": "Let’s start off with a song.",
+            "tr": "我們用一首歌開場吧。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "purchase a bike _ a friend",
+            "groups": [
+              [
+                "from"
+              ]
+            ],
+            "zh": "向朋友買腳踏車",
+            "en": "I plan to purchase a bike from a friend.",
+            "tr": "我打算向朋友買腳踏車。",
+            "bank": [
+              "from",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "aim _ the target",
+            "groups": [
+              [
+                "at"
+              ]
+            ],
+            "zh": "瞄準標靶",
+            "en": "Please aim at the target.",
+            "tr": "請瞄準標靶。",
+            "bank": [
+              "at",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "have an advantage _ us",
+            "groups": [
+              [
+                "over"
+              ]
+            ],
+            "zh": "比我們占優勢",
+            "en": "They have an advantage over us.",
+            "tr": "他們比我們占優勢。",
+            "bank": [
+              "over",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "be trapped _ the elevator",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "受困在電梯裡",
+            "en": "Someone may be trapped in the elevator.",
+            "tr": "可能有人受困在電梯裡。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ reach",
+            "groups": [
+              [
+                "out of"
+              ]
+            ],
+            "zh": "搆不到",
+            "en": "The shelf is out of reach.",
+            "tr": "那個架子高得搆不到。",
+            "bank": [
+              "out of",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ]
+      ],
+      "puzzles": [
+        {
+          "id": "h2-3-u8-f001",
+          "tokens": [
+            "be",
+            "familiar",
+            "to",
+            "me"
+          ],
+          "x": [
+            "be familiar to me",
+            "某事物為某人所熟悉",
+            "That song should |.",
+            "那首歌我應該很熟悉。"
+          ],
+          "orders": [
+            "be familiar to me"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f002",
+          "tokens": [
+            "be",
+            "familiar",
+            "with",
+            "the",
+            "rules"
+          ],
+          "x": [
+            "be familiar with the rules",
+            "某人熟悉某事物",
+            "All players must |.",
+            "所有球員都必須熟悉規則。"
+          ],
+          "orders": [
+            "be familiar with the rules"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f003",
+          "tokens": [
+            "have",
+            "an",
+            "urge",
+            "to",
+            "laugh"
+          ],
+          "x": [
+            "have an urge to laugh",
+            "有股衝動想做某事",
+            "I |.",
+            "我有一股想笑的衝動。"
+          ],
+          "orders": [
+            "have an urge to laugh"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f004",
+          "tokens": [
+            "resist",
+            "the",
+            "urge",
+            "to",
+            "cry"
+          ],
+          "x": [
+            "resist the urge to cry",
+            "忍住做某事的衝動",
+            "I tried to |.",
+            "我試著忍住想哭的衝動。"
+          ],
+          "orders": [
+            "resist the urge to cry"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f005",
+          "tokens": [
+            "urge",
+            "him",
+            "to",
+            "leave"
+          ],
+          "x": [
+            "urge him to leave",
+            "催促某人做某事",
+            "They | before dark.",
+            "他們催他在天黑前離開。"
+          ],
+          "orders": [
+            "urge him to leave"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f006",
+          "tokens": [
+            "strategy",
+            "for",
+            "saving",
+            "money"
+          ],
+          "x": [
+            "strategy for saving money",
+            "做某事的策略",
+            "We need a |.",
+            "我們需要一套省錢的策略。"
+          ],
+          "orders": [
+            "strategy for saving money"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f007",
+          "tokens": [
+            "be",
+            "visible",
+            "to",
+            "the",
+            "naked",
+            "eye"
+          ],
+          "x": [
+            "be visible to the naked eye",
+            "⋯⋯看得見的",
+            "The star should |.",
+            "這顆星應該用肉眼就能看見。"
+          ],
+          "orders": [
+            "be visible to the naked eye"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f008",
+          "tokens": [
+            "make",
+            "a",
+            "purchase",
+            "of",
+            "one",
+            "item"
+          ],
+          "x": [
+            "make a purchase of one item",
+            "購買⋯⋯",
+            "Each guest must |.",
+            "每位客人都必須購買一件商品。"
+          ],
+          "orders": [
+            "make a purchase of one item"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f009",
+          "tokens": [
+            "highly",
+            "profitable"
+          ],
+          "x": [
+            "highly profitable",
+            "利潤很高的",
+            "The store is |.",
+            "這間店的利潤很高。"
+          ],
+          "orders": [
+            "highly profitable"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f010",
+          "tokens": [
+            "profitable",
+            "company"
+          ],
+          "x": [
+            "profitable company",
+            "賺錢的公司",
+            "She runs a |.",
+            "她經營一家賺錢的公司。"
+          ],
+          "orders": [
+            "profitable company"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f011",
+          "tokens": [
+            "profit",
+            "from",
+            "her",
+            "advice"
+          ],
+          "x": [
+            "profit from her advice",
+            "從⋯⋯獲益",
+            "You can |.",
+            "你可以從她的建議中獲益。"
+          ],
+          "orders": [
+            "profit from her advice"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f012",
+          "tokens": [
+            "make",
+            "a",
+            "profit"
+          ],
+          "x": [
+            "make a profit",
+            "獲得利潤",
+            "We hope to | this year.",
+            "我們希望今年能獲利。"
+          ],
+          "orders": [
+            "make a profit"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f013",
+          "tokens": [
+            "be",
+            "similar",
+            "in",
+            "size"
+          ],
+          "x": [
+            "be similar in size",
+            "在某方面相似",
+            "The boxes seem to |.",
+            "這些盒子看起來大小差不多。"
+          ],
+          "orders": [
+            "be similar in size"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f014",
+          "tokens": [
+            "the",
+            "similarity",
+            "of",
+            "the",
+            "two",
+            "names"
+          ],
+          "x": [
+            "the similarity of the two names",
+            "⋯⋯的相似之處",
+            "I noticed |.",
+            "我注意到這兩個名字很相似。"
+          ],
+          "orders": [
+            "the similarity of the two names"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f015",
+          "tokens": [
+            "the",
+            "similarity",
+            "between",
+            "cats",
+            "and",
+            "tigers"
+          ],
+          "x": [
+            "the similarity between cats and tigers",
+            "A 與 B 之間的相似之處",
+            "Can you see |?",
+            "你看得出貓和老虎的相似之處嗎？"
+          ],
+          "orders": [
+            "the similarity between cats and tigers"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f016",
+          "tokens": [
+            "be",
+            "aimed",
+            "at",
+            "teens"
+          ],
+          "x": [
+            "be aimed at teens",
+            "以某人為對象",
+            "This show will |.",
+            "這個節目將以青少年為對象。"
+          ],
+          "orders": [
+            "be aimed at teens"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f017",
+          "tokens": [
+            "with",
+            "the",
+            "aim",
+            "of",
+            "saving",
+            "water"
+          ],
+          "x": [
+            "with the aim of saving water",
+            "以做某事為目的",
+            "We met |.",
+            "我們為了節約用水而開會。"
+          ],
+          "orders": [
+            "with the aim of saving water"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f018",
+          "tokens": [
+            "on",
+            "impulse"
+          ],
+          "x": [
+            "on impulse",
+            "一時衝動",
+            "I bought it |.",
+            "我一時衝動買了它。"
+          ],
+          "orders": [
+            "on impulse"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f019",
+          "tokens": [
+            "have",
+            "an",
+            "impulse",
+            "to",
+            "run",
+            "away"
+          ],
+          "x": [
+            "have an impulse to run away",
+            "有股衝動想做某事",
+            "I sometimes |.",
+            "我有時會有股想逃跑的衝動。"
+          ],
+          "orders": [
+            "have an impulse to run away"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f020",
+          "tokens": [
+            "impulse",
+            "buying"
+          ],
+          "x": [
+            "impulse buying",
+            "衝動購物",
+            "A list can help you avoid |.",
+            "列清單能幫你避免衝動購物。"
+          ],
+          "orders": [
+            "impulse buying"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f021",
+          "tokens": [
+            "display",
+            "toys",
+            "to",
+            "attract",
+            "children"
+          ],
+          "x": [
+            "display toys to attract children",
+            "展示某物以便做某事",
+            "Stores |.",
+            "商店展示玩具來吸引孩子。"
+          ],
+          "orders": [
+            "display toys to attract children"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f022",
+          "tokens": [
+            "on",
+            "display"
+          ],
+          "x": [
+            "on display",
+            "展出中",
+            "Her paintings are |.",
+            "她的畫正在展出。"
+          ],
+          "orders": [
+            "on display"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f023",
+          "tokens": [
+            "a",
+            "public",
+            "display",
+            "of",
+            "art"
+          ],
+          "x": [
+            "a public display of art",
+            "公開展示某物",
+            "The school held |.",
+            "學校舉辦了一場公開藝術展。"
+          ],
+          "orders": [
+            "a public display of art"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f024",
+          "tokens": [
+            "an",
+            "offer",
+            "on",
+            "shoes"
+          ],
+          "x": [
+            "an offer on shoes",
+            "某商品的特價優惠",
+            "The store has | this week.",
+            "這家店本週有鞋類特價優惠。"
+          ],
+          "orders": [
+            "an offer on shoes"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f025",
+          "tokens": [
+            "offer",
+            "meals",
+            "to",
+            "students"
+          ],
+          "x": [
+            "offer meals to students",
+            "提供某物給某人",
+            "We |.",
+            "我們提供餐點給學生。"
+          ],
+          "orders": [
+            "offer meals to students"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f026",
+          "tokens": [
+            "customer",
+            "complaint"
+          ],
+          "x": [
+            "customer complaint",
+            "顧客投訴",
+            "We received a |.",
+            "我們收到一件客訴。"
+          ],
+          "orders": [
+            "customer complaint"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f027",
+          "tokens": [
+            "regular",
+            "customer"
+          ],
+          "x": [
+            "regular customer",
+            "常客、老主顧",
+            "He is a |.",
+            "他是老主顧。"
+          ],
+          "orders": [
+            "regular customer"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f028",
+          "tokens": [
+            "to",
+            "your",
+            "advantage"
+          ],
+          "x": [
+            "to your advantage",
+            "對某人有利",
+            "Arriving early will work |.",
+            "早到會對你有利。"
+          ],
+          "orders": [
+            "to your advantage"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f029",
+          "tokens": [
+            "give",
+            "you",
+            "an",
+            "advantage"
+          ],
+          "x": [
+            "give you an advantage",
+            "讓某人有優勢",
+            "Practice can |.",
+            "練習能讓你占優勢。"
+          ],
+          "orders": [
+            "give you an advantage"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f030",
+          "tokens": [
+            "be",
+            "at",
+            "an",
+            "advantage"
+          ],
+          "x": [
+            "be at an advantage",
+            "處於優勢",
+            "Our team will | at home.",
+            "我們隊在主場會占優勢。"
+          ],
+          "orders": [
+            "be at an advantage"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f031",
+          "tokens": [
+            "eventual",
+            "success"
+          ],
+          "x": [
+            "eventual success",
+            "最後的成功",
+            "Hard work led to her |.",
+            "努力讓她最終獲得成功。"
+          ],
+          "orders": [
+            "eventual success"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f032",
+          "tokens": [
+            "fall",
+            "into",
+            "his",
+            "trap"
+          ],
+          "x": [
+            "fall into his trap",
+            "掉進某人的圈套",
+            "Don’t |.",
+            "別掉進他的圈套。"
+          ],
+          "orders": [
+            "fall into his trap"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f033",
+          "tokens": [
+            "be",
+            "aware",
+            "that",
+            "the",
+            "plan",
+            "has",
+            "changed"
+          ],
+          "x": [
+            "be aware that the plan has changed",
+            "知道某件事",
+            "Please |.",
+            "請留意計畫已經改變。"
+          ],
+          "orders": [
+            "be aware that the plan has changed"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f034",
+          "tokens": [
+            "be",
+            "aware",
+            "of",
+            "the",
+            "danger"
+          ],
+          "x": [
+            "be aware of the danger",
+            "意識到⋯⋯",
+            "You must |.",
+            "你必須意識到危險。"
+          ],
+          "orders": [
+            "be aware of the danger"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f035",
+          "tokens": [
+            "as",
+            "far",
+            "as",
+            "I",
+            "am",
+            "aware"
+          ],
+          "x": [
+            "as far as I am aware",
+            "據我所知",
+            "It’s free, |.",
+            "據我所知，這是免費的。"
+          ],
+          "orders": [
+            "as far as I am aware"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f036",
+          "tokens": [
+            "raise",
+            "our",
+            "awareness",
+            "of",
+            "pollution"
+          ],
+          "x": [
+            "raise our awareness of pollution",
+            "提升某人對某事的認識",
+            "The film can |.",
+            "這部影片能提升我們對污染的認識。"
+          ],
+          "orders": [
+            "raise our awareness of pollution"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f037",
+          "tokens": [
+            "a",
+            "growing",
+            "awareness"
+          ],
+          "x": [
+            "a growing awareness",
+            "日益增長的意識",
+            "There is | of the problem.",
+            "大家對這個問題的認識日益增加。"
+          ],
+          "orders": [
+            "a growing awareness"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f038",
+          "tokens": [
+            "too",
+            "clever",
+            "by",
+            "half"
+          ],
+          "x": [
+            "too clever by half",
+            "聰明過頭",
+            "He’s |.",
+            "他聰明過頭了。"
+          ],
+          "orders": [
+            "too clever by half"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f039",
+          "tokens": [
+            "is",
+            "likely",
+            "to",
+            "win"
+          ],
+          "x": [
+            "is likely to win",
+            "有可能做某事",
+            "Our team | today.",
+            "我們隊今天很可能獲勝。"
+          ],
+          "orders": [
+            "is likely to win"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f040",
+          "tokens": [
+            "It",
+            "is",
+            "likely",
+            "that",
+            "it",
+            "will",
+            "rain"
+          ],
+          "x": [
+            "It is likely that it will rain",
+            "某事很可能發生",
+            "| tonight.",
+            "今晚很可能會下雨。"
+          ],
+          "orders": [
+            "It is likely that it will rain"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f041",
+          "tokens": [
+            "within",
+            "arm’s",
+            "reach"
+          ],
+          "x": [
+            "within arm’s reach",
+            "在伸手可及的範圍內",
+            "Keep your phone |.",
+            "把手機放在伸手可及的地方。"
+          ],
+          "orders": [
+            "within arm’s reach"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f042",
+          "tokens": [
+            "within",
+            "the",
+            "reach",
+            "of",
+            "children"
+          ],
+          "x": [
+            "within the reach of children",
+            "在⋯⋯搆得到的範圍內",
+            "Don’t leave matches |.",
+            "別把火柴放在孩子搆得到的地方。"
+          ],
+          "orders": [
+            "within the reach of children"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f043",
+          "tokens": [
+            "line",
+            "up"
+          ],
+          "x": [
+            "line up",
+            "排隊",
+            "Please | here.",
+            "請在這裡排隊。"
+          ],
+          "orders": [
+            "line up"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f044",
+          "tokens": [
+            "take",
+            "advantage",
+            "of",
+            "this",
+            "chance"
+          ],
+          "x": [
+            "take advantage of this chance",
+            "善用、占⋯⋯的便宜",
+            "You should |.",
+            "你應該把握這次機會。"
+          ],
+          "orders": [
+            "take advantage of this chance"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f045",
+          "tokens": [
+            "set",
+            "up",
+            "a",
+            "tent"
+          ],
+          "x": [
+            "set up a tent",
+            "設立、架設",
+            "We need to |.",
+            "我們需要搭帳篷。"
+          ],
+          "orders": [
+            "set up a tent"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f046",
+          "tokens": [
+            "start",
+            "off"
+          ],
+          "x": [
+            "start off",
+            "開始",
+            "We’ll | in Paris.",
+            "我們會從巴黎開始旅程。"
+          ],
+          "orders": [
+            "start off"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f047",
+          "tokens": [
+            "start",
+            "off",
+            "by",
+            "introducing",
+            "ourselves"
+          ],
+          "x": [
+            "start off by introducing ourselves",
+            "先做某事作為開端",
+            "Let’s |.",
+            "我們先從自我介紹開始吧。"
+          ],
+          "orders": [
+            "start off by introducing ourselves"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f048",
+          "tokens": [
+            "start",
+            "off",
+            "with",
+            "a",
+            "song"
+          ],
+          "x": [
+            "start off with a song",
+            "以某事物開始",
+            "Let’s |.",
+            "我們用一首歌開場吧。"
+          ],
+          "orders": [
+            "start off with a song"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f049",
+          "tokens": [
+            "develop",
+            "a",
+            "strategy"
+          ],
+          "x": [
+            "develop a strategy",
+            "擬定策略",
+            "We need to |.",
+            "我們得擬定策略。"
+          ],
+          "orders": [
+            "develop a strategy"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f050",
+          "tokens": [
+            "purchase",
+            "a",
+            "bike",
+            "from",
+            "a",
+            "friend"
+          ],
+          "x": [
+            "purchase a bike from a friend",
+            "向某人購買某物",
+            "I plan to |.",
+            "我打算向朋友買腳踏車。"
+          ],
+          "orders": [
+            "purchase a bike from a friend"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f051",
+          "tokens": [
+            "aim",
+            "to",
+            "win"
+          ],
+          "x": [
+            "aim to win",
+            "力求、打算做某事",
+            "We |.",
+            "我們的目標是獲勝。"
+          ],
+          "orders": [
+            "aim to win"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f052",
+          "tokens": [
+            "aim",
+            "at",
+            "the",
+            "target"
+          ],
+          "x": [
+            "aim at the target",
+            "瞄準目標",
+            "Please |.",
+            "請瞄準標靶。"
+          ],
+          "orders": [
+            "aim at the target"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f053",
+          "tokens": [
+            "offer",
+            "to",
+            "help"
+          ],
+          "x": [
+            "offer to help",
+            "主動提出要做某事",
+            "You can |.",
+            "你可以主動提出幫忙。"
+          ],
+          "orders": [
+            "offer to help"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f054",
+          "tokens": [
+            "offer",
+            "you",
+            "a",
+            "job"
+          ],
+          "x": [
+            "offer you a job",
+            "提供某人某物",
+            "Did they |?",
+            "他們有提供你一份工作嗎？"
+          ],
+          "orders": [
+            "offer you a job"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f055",
+          "tokens": [
+            "have",
+            "an",
+            "advantage",
+            "over",
+            "us"
+          ],
+          "x": [
+            "have an advantage over us",
+            "比某人有優勢",
+            "They |.",
+            "他們比我們占優勢。"
+          ],
+          "orders": [
+            "have an advantage over us"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f056",
+          "tokens": [
+            "be",
+            "trapped",
+            "in",
+            "the",
+            "elevator"
+          ],
+          "x": [
+            "be trapped in the elevator",
+            "受困於⋯",
+            "Someone may |.",
+            "可能有人受困在電梯裡。"
+          ],
+          "orders": [
+            "be trapped in the elevator"
+          ]
+        },
+        {
+          "id": "h2-3-u8-f057",
+          "tokens": [
+            "out of",
+            "reach"
+          ],
+          "x": [
+            "out of reach",
+            "搆不到的地方",
+            "The shelf is |.",
+            "那個架子高得搆不到。"
+          ],
+          "orders": [
+            "out of reach"
+          ]
+        }
+      ],
+      "grammar": {
+        "quiz": [
+          {
+            "id": "h2-3-u8-q001",
+            "question": "The ______ you stay, the more you spend.",
+            "options": [
+              "A. longest",
+              "B. more long",
+              "C. long",
+              "D. longer"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "兩邊都要用比較級，long 加 er。",
+            "sentence_chinese": "你待得愈久，花得愈多。"
+          },
+          {
+            "id": "h2-3-u8-q002",
+            "question": "The brighter the light is, ______ it is to read.",
+            "options": [
+              "A. easier",
+              "B. the easier",
+              "C. easy",
+              "D. the easiest"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "後半句也需要 the 加比較級。",
+            "sentence_chinese": "光線愈亮，閱讀愈容易。"
+          },
+          {
+            "id": "h2-3-u8-q003",
+            "question": "______ you practice, the better you play.",
+            "options": [
+              "A. The more",
+              "B. The most",
+              "C. Most",
+              "D. More"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "後句 the better 提示前句也要用 the 加比較級。",
+            "sentence_chinese": "練習愈多，表現愈好。"
+          },
+          {
+            "id": "h2-3-u8-q004",
+            "question": "The ______ you shop, the less money you waste.",
+            "options": [
+              "A. careful",
+              "B. more carefully",
+              "C. most carefully",
+              "D. more careful"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "修飾動作 shop 用副詞比較級。",
+            "sentence_chinese": "購物愈謹慎，浪費的錢愈少。"
+          },
+          {
+            "id": "h2-3-u8-q005",
+            "question": "The ______ the price is, the fewer questions customers ask.",
+            "options": [
+              "A. more visible",
+              "B. visibility",
+              "C. most visible",
+              "D. visibly"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "is 的補語描述價格，用形容詞比較級。",
+            "sentence_chinese": "價格愈顯眼，顧客問的問題愈少。"
+          },
+          {
+            "id": "h2-3-u8-q006",
+            "question": "The more bags you carry, the ______ your load becomes.",
+            "options": [
+              "A. heaviest",
+              "B. heavier",
+              "C. heavy",
+              "D. more heavier"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "heavy 改 y 為 i 再加 er，不重複加 more。",
+            "sentence_chinese": "你拿的袋子愈多，負擔愈重。"
+          },
+          {
+            "id": "h2-3-u8-q007",
+            "question": "The ______ you save, the longer you can rest.",
+            "options": [
+              "A. more time",
+              "B. many time",
+              "C. many times",
+              "D. most time"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "time 表時間不可數，more 直接修飾名詞。",
+            "sentence_chinese": "省下的時間愈多，就能休息愈久。"
+          },
+          {
+            "id": "h2-3-u8-q008",
+            "question": "The more carefully we plan, the ______ mistakes we make.",
+            "options": [
+              "A. few",
+              "B. little",
+              "C. fewer",
+              "D. least"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "mistakes 是複數可數名詞，用 fewer。",
+            "sentence_chinese": "我們計畫得愈仔細，犯的錯愈少。"
+          },
+          {
+            "id": "h2-3-u8-q009",
+            "question": "The longer the line gets, the ______ patience I have.",
+            "options": [
+              "A. least",
+              "B. fewest",
+              "C. less",
+              "D. fewer"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "patience 不可數，用 less。",
+            "sentence_chinese": "隊伍愈長，我的耐心愈少。"
+          },
+          {
+            "id": "h2-3-u8-q010",
+            "question": "The less sleep you get, the ______ you are to feel tired.",
+            "options": [
+              "A. most likely",
+              "B. more likely",
+              "C. likeliest",
+              "D. most likely to"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "此處比較可能性，用 likely 的比較級。",
+            "sentence_chinese": "睡得愈少，就愈可能覺得累。"
+          },
+          {
+            "id": "h2-3-u8-q011",
+            "question": "The ______ the offer is, the faster the tickets sell.",
+            "options": [
+              "A. good",
+              "B. better",
+              "C. more good",
+              "D. best"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "good 的不規則比較級是 better。",
+            "sentence_chinese": "優惠愈好，票賣得愈快。"
+          },
+          {
+            "id": "h2-3-u8-q012",
+            "question": "The ______ the weather gets, the fewer people go out.",
+            "options": [
+              "A. more worse",
+              "B. worst",
+              "C. bad",
+              "D. worse"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "bad 的比較級用 worse。",
+            "sentence_chinese": "天氣愈差，出門的人愈少。"
+          },
+          {
+            "id": "h2-3-u8-q013",
+            "question": "The sooner, ______.",
+            "options": [
+              "A. the good",
+              "B. the best",
+              "C. better than",
+              "D. the better"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "這是省略主詞與動詞的雙比較級。",
+            "sentence_chinese": "愈快愈好。"
+          },
+          {
+            "id": "h2-3-u8-q014",
+            "question": "The smaller the print, ______ it is to read.",
+            "options": [
+              "A. hard",
+              "B. the hardest",
+              "C. the harder",
+              "D. hardest"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "前半省略 is，後半仍用 the 加比較級。",
+            "sentence_chinese": "字愈小，讀起來愈吃力。"
+          },
+          {
+            "id": "h2-3-u8-q015",
+            "question": "The more fruit we sell tomorrow, the more money we ______.",
+            "options": [
+              "A. will earn",
+              "B. earning",
+              "C. earns",
+              "D. to earn"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "後半是主要子句，可用 will 表未來。",
+            "sentence_chinese": "明天水果賣得愈多，我們就會賺愈多錢。"
+          },
+          {
+            "id": "h2-3-u8-q016",
+            "question": "The earlier the store ______ tomorrow, the sooner I will get my order.",
+            "options": [
+              "A. open",
+              "B. opens",
+              "C. opening",
+              "D. will open"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "表未來的前半副詞子句用現在式，store 是單數。",
+            "sentence_chinese": "明天商店愈早開，我就愈早拿到訂單。"
+          },
+          {
+            "id": "h2-3-u8-q017",
+            "question": "The ______ we work, the earlier we finish.",
+            "options": [
+              "A. efficiency",
+              "B. more efficient",
+              "C. most efficiently",
+              "D. more efficiently"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "修飾 work 要用 efficiently 的比較級。",
+            "sentence_chinese": "我們工作愈有效率，就愈早完成。"
+          },
+          {
+            "id": "h2-3-u8-q018",
+            "question": "The more customers ______, the busier the shop gets.",
+            "options": [
+              "A. lines up",
+              "B. to line up",
+              "C. line up",
+              "D. lining up"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "customers 是前半句的複數主詞，需要限定動詞。",
+            "sentence_chinese": "排隊的顧客愈多，店裡愈忙。"
+          },
+          {
+            "id": "h2-3-u8-q019",
+            "question": "The more ads I see, the stronger my urge to shop ______.",
+            "options": [
+              "A. to become",
+              "B. become",
+              "C. becoming",
+              "D. becomes"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "後半的主詞中心是單數 urge。",
+            "sentence_chinese": "我看的廣告愈多，購物衝動就愈強。"
+          },
+          {
+            "id": "h2-3-u8-q020",
+            "question": "The more popular a product is, ______ the factory makes.",
+            "options": [
+              "A. the more copies",
+              "B. the most copies",
+              "C. the copies more",
+              "D. more the copies"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "more 和 copies 一起移到主詞前。",
+            "sentence_chinese": "產品愈受歡迎，工廠就生產愈多件。"
+          },
+          {
+            "id": "h2-3-u8-q021",
+            "question": "The ______ the store gets, the less I enjoy shopping.",
+            "options": [
+              "A. most crowded",
+              "B. crowded",
+              "C. more crowd",
+              "D. more crowded"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "gets 後的狀態用 crowded，前面加 more 表比較。",
+            "sentence_chinese": "店裡愈擠，我就愈不喜歡購物。"
+          },
+          {
+            "id": "h2-3-u8-q022",
+            "question": "The ______ you run, the sooner you reach the gate.",
+            "options": [
+              "A. fast",
+              "B. more faster",
+              "C. fastest",
+              "D. faster"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "fast 本身可作副詞，比較級直接加 er。",
+            "sentence_chinese": "你跑得愈快，就愈早到門口。"
+          },
+          {
+            "id": "h2-3-u8-q023",
+            "question": "The less sugar you use, ______ the tea tastes.",
+            "options": [
+              "A. the least sweet",
+              "B. the less sweet",
+              "C. the less sweeter",
+              "D. less the sweet"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "less 加原級形容詞表示程度降低。",
+            "sentence_chinese": "糖用得愈少，茶喝起來愈不甜。"
+          },
+          {
+            "id": "h2-3-u8-q024",
+            "question": "The more you read, the more you ______.",
+            "options": [
+              "A. to know",
+              "B. know",
+              "C. knowing",
+              "D. knows"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "後半已有主詞 you，仍需搭配限定動詞。",
+            "sentence_chinese": "你讀得愈多，懂得就愈多。"
+          },
+          {
+            "id": "h2-3-u8-q025",
+            "question": "The ______ the seats are to the stage, the more they cost.",
+            "options": [
+              "A. close",
+              "B. more closer",
+              "C. closest",
+              "D. closer"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "close 的比較級為 closer，不再加 more。",
+            "sentence_chinese": "座位離舞台愈近，票價愈高。"
+          },
+          {
+            "id": "h2-3-u8-q026",
+            "question": "I wrote down the address ______ I could find the shop again.",
+            "options": [
+              "A. for to",
+              "B. so as to",
+              "C. so that",
+              "D. in order to"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "後面有主詞 I 和 could，要接目的子句。",
+            "sentence_chinese": "我寫下地址，以便再次找到那家店。"
+          },
+          {
+            "id": "h2-3-u8-q027",
+            "question": "The shop lowered the shelves so that children could ______ the toys.",
+            "options": [
+              "A. reaching",
+              "B. to reach",
+              "C. reach",
+              "D. reached"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "情態助動詞 could 後接原形。",
+            "sentence_chinese": "商店降低貨架，讓孩子拿得到玩具。"
+          },
+          {
+            "id": "h2-3-u8-q028",
+            "question": "We arrived early in order ______ good seats.",
+            "options": [
+              "A. getting",
+              "B. get",
+              "C. that get",
+              "D. to get"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "沒有另立主詞，用 in order to 加原形。",
+            "sentence_chinese": "我們提早到，好取得好位子。"
+          },
+          {
+            "id": "h2-3-u8-q029",
+            "question": "Mia set an alarm so as ______ the bus.",
+            "options": [
+              "A. not miss",
+              "B. not to miss",
+              "C. not to missing",
+              "D. to not missing"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "否定目的用 so as not to 加原形。",
+            "sentence_chinese": "米雅設鬧鐘以免錯過公車。"
+          },
+          {
+            "id": "h2-3-u8-q030",
+            "question": "He spoke softly ______ the baby would not wake up.",
+            "options": [
+              "A. so as to",
+              "B. in order to",
+              "C. in order that",
+              "D. to"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "後面是另一個主詞 the baby，需接完整子句。",
+            "sentence_chinese": "他輕聲說話，以免寶寶醒來。"
+          },
+          {
+            "id": "h2-3-u8-q031",
+            "question": "______ attract customers, the owner put up a sign.",
+            "options": [
+              "A. So that",
+              "B. In order that",
+              "C. In order to",
+              "D. For to"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "句首接原形 attract，使用目的不定詞。",
+            "sentence_chinese": "為了吸引顧客，店主掛出招牌。"
+          },
+          {
+            "id": "h2-3-u8-q032",
+            "question": "The clerk slowed down so that I ______ the offer.",
+            "options": [
+              "A. could understand",
+              "B. could understood",
+              "C. can understanding",
+              "D. could to understand"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "過去情境以 could 加原形表示當時能聽懂。",
+            "sentence_chinese": "店員放慢語速，好讓我聽懂優惠內容。"
+          },
+          {
+            "id": "h2-3-u8-q033",
+            "question": "Please send me the list so ______ I can compare prices.",
+            "options": [
+              "A. that",
+              "B. to",
+              "C. as to",
+              "D. for"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "so 後接 I can 這個完整子句，搭配 that。",
+            "sentence_chinese": "請把清單傳給我，讓我能比價。"
+          },
+          {
+            "id": "h2-3-u8-q034",
+            "question": "We took the stairs so as ______ the crowd.",
+            "options": [
+              "A. avoid",
+              "B. to avoid",
+              "C. that avoid",
+              "D. avoiding"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "so as 後接 to 加原形。",
+            "sentence_chinese": "我們爬樓梯以避開人潮。"
+          },
+          {
+            "id": "h2-3-u8-q035",
+            "question": "The store added a light in order that the sign ______ by drivers.",
+            "options": [
+              "A. could seen",
+              "B. could be seeing",
+              "C. could see",
+              "D. could be seen"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "招牌被看見，could 後用 be 加過去分詞。",
+            "sentence_chinese": "商店加裝燈具，讓駕駛看得到招牌。"
+          },
+          {
+            "id": "h2-3-u8-q036",
+            "question": "I brought a bag ______ my purchases home.",
+            "options": [
+              "A. to carrying",
+              "B. carried",
+              "C. carry",
+              "D. to carry"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "表示帶袋子的目的，用不定詞。",
+            "sentence_chinese": "我帶了袋子，好把買的東西提回家。"
+          },
+          {
+            "id": "h2-3-u8-q037",
+            "question": "Dad wore gloves in order ______ his hands.",
+            "options": [
+              "A. not hurting",
+              "B. not hurt",
+              "C. not to hurt",
+              "D. not to hurting"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "in order 後的否定目的用 not to 加原形。",
+            "sentence_chinese": "爸爸戴手套以免弄傷手。"
+          },
+          {
+            "id": "h2-3-u8-q038",
+            "question": "The teacher moved aside so that ______ see the screen.",
+            "options": [
+              "A. we could",
+              "B. us could",
+              "C. could we",
+              "D. we to"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "目的子句用主格加助動詞，採直述語序。",
+            "sentence_chinese": "老師移到旁邊，好讓我們看見螢幕。"
+          },
+          {
+            "id": "h2-3-u8-q039",
+            "question": "They put a map near the door ______ visitors would know where to go.",
+            "options": [
+              "A. in order to",
+              "B. to",
+              "C. so that",
+              "D. so as to"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "訪客和放地圖的人不同，保留 visitors 作主詞。",
+            "sentence_chinese": "他們把地圖放在門旁，讓訪客知道該往哪走。"
+          },
+          {
+            "id": "h2-3-u8-q040",
+            "question": "We turned off our phones in order to ______ focused.",
+            "options": [
+              "A. stay",
+              "B. staying",
+              "C. stays",
+              "D. stayed"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "in order to 中的 to 是不定詞記號。",
+            "sentence_chinese": "我們關掉手機以保持專心。"
+          },
+          {
+            "id": "h2-3-u8-q041",
+            "question": "The team needs a larger room so that everyone ______ together.",
+            "options": [
+              "A. can sits",
+              "B. can to sit",
+              "C. can sit",
+              "D. can sitting"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "即使 everyone 是單數，can 後仍用原形。",
+            "sentence_chinese": "團隊需要更大的房間，讓大家能坐在一起。"
+          },
+          {
+            "id": "h2-3-u8-q042",
+            "question": "The boy hid the gift so ______ spoil the surprise.",
+            "options": [
+              "A. that not to",
+              "B. as not to",
+              "C. not as to",
+              "D. as not"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "空格後是原形 spoil，so 後接 as not to。",
+            "sentence_chinese": "男孩把禮物藏起來以免破壞驚喜。"
+          },
+          {
+            "id": "h2-3-u8-q043",
+            "question": "She saved money ______ buy a bike.",
+            "options": [
+              "A. in order that",
+              "B. in order to",
+              "C. in order",
+              "D. so that"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "buy 前沒有另一個主詞，用 in order to。",
+            "sentence_chinese": "她存錢為了買腳踏車。"
+          },
+          {
+            "id": "h2-3-u8-q044",
+            "question": "We left a note in order ______ Dad would know our plan.",
+            "options": [
+              "A. that",
+              "B. for",
+              "C. as",
+              "D. to"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "Dad would know 是子句，in order 後加 that。",
+            "sentence_chinese": "我們留了紙條，好讓爸爸知道計畫。"
+          },
+          {
+            "id": "h2-3-u8-q045",
+            "question": "I kept my receipt so that I could ______ the shirt if necessary.",
+            "options": [
+              "A. to return",
+              "B. returned",
+              "C. returning",
+              "D. return"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "could 後直接接原形 return。",
+            "sentence_chinese": "我留著收據，必要時就能退掉襯衫。"
+          },
+          {
+            "id": "h2-3-u8-q046",
+            "question": "She went online ______ check the price.",
+            "options": [
+              "A. so as to",
+              "B. in order that",
+              "C. so as",
+              "D. so that"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "表示目的且後接 check 原形，用 so as to。",
+            "sentence_chinese": "她上網查價錢。"
+          },
+          {
+            "id": "h2-3-u8-q047",
+            "question": "The coach drew a line so that the players ______ it.",
+            "options": [
+              "A. would not cross",
+              "B. would not crossing",
+              "C. would not to cross",
+              "D. would not crossed"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "would not 後接原形。",
+            "sentence_chinese": "教練畫了條線，讓球員不會越線。"
+          },
+          {
+            "id": "h2-3-u8-q048",
+            "question": "In order to ______ by everyone, I used a microphone.",
+            "options": [
+              "A. heard",
+              "B. be hearing",
+              "C. be heard",
+              "D. being heard"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "主詞 I 被大家聽見，目的不定詞要用被動。",
+            "sentence_chinese": "為了讓大家都聽到我說話，我用了麥克風。"
+          },
+          {
+            "id": "h2-3-u8-q049",
+            "question": "I locked the gate ______ the dog could not escape.",
+            "options": [
+              "A. to",
+              "B. so as to",
+              "C. so that",
+              "D. in order to"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "後面有 the dog 和 could not，接目的子句。",
+            "sentence_chinese": "我鎖上大門，以免狗跑出去。"
+          },
+          {
+            "id": "h2-3-u8-q050",
+            "question": "We use clear labels so that shoppers can find what they need and ______ time.",
+            "options": [
+              "A. saved",
+              "B. save",
+              "C. saves",
+              "D. saving"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "find 和空格共用 can，兩個動詞都用原形。",
+            "sentence_chinese": "我們用清楚的標籤，讓顧客找到需要的東西並節省時間。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "雙比較級",
+            "rule": "The + 比較級 + S + V, the + 比較級 + S + V.\nThe more + 名詞 + S + V, the less / fewer + 名詞 + S + V.",
+            "description": "兩個 the 都要保留。形容詞描述狀態，副詞修飾動作。more 可接可數複數或不可數名詞，fewer 接可數複數，less 接不可數名詞或表示程度較低。談未來時，前半通常用現在式，後半可用 will。簡短慣用語可省略主詞和動詞。",
+            "examples": [
+              "The sooner, the better. 愈快愈好。",
+              "The more carefully you read, the fewer mistakes you make. 讀得愈仔細，犯的錯就愈少。",
+              "The earlier we start tomorrow, the sooner we will finish. 明天愈早開始就愈早完成。"
+            ]
+          },
+          {
+            "title": "表示目的的子句與不定詞",
+            "rule": "so that / in order that + S + can / could / will / would + V\n(in order / so as) to V\nin order / so as + not to V",
+            "description": "先找誰要達成目的。兩個動作的主詞不同時，保留完整子句。相同時可改成不定詞。句首可用 To 或 In order to，本課的 so as to 放在主句後。in order that 語氣較正式。",
+            "examples": [
+              "We left early so that we could get seats. 我們早出門，好讓自己有位子坐。",
+              "In order to get seats, we left early. 為了有位子坐，我們早出門。",
+              "I stood aside so that you could see. 我站到旁邊，好讓你看見。",
+              "He whispered so as not to wake me. 他小聲說話以免吵醒我。"
+            ]
+          }
+        ],
+        "tips": [
+          {
+            "label": "p. 310",
+            "text": "看到第二個 the，回頭檢查兩邊是否都有比較級。"
+          },
+          {
+            "label": "p. 311",
+            "text": "空格後有主詞和動詞就用目的子句，只有原形動詞可用 in order to。"
+          }
+        ]
+      },
+      "grammar_tags": [
+        "雙比較級",
+        "表示目的的子句與不定詞"
+      ],
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "h2-3-u8-sv001",
+            "vocab_id": "h2-3-u8-v001",
+            "sentence": "Japanese cartoon characters such as Doraemon, Pikachu, and Totoro are familiar to kids all over the world.",
+            "sentence_chinese": "世界各地的小孩都熟悉哆啦 A 夢、皮卡丘和龍貓等日本卡通人物。"
+          },
+          {
+            "id": "h2-3-u8-sv002",
+            "vocab_id": "h2-3-u8-v002",
+            "sentence": "Jason had an urge to change his daily routine, so he went swimming after work instead of going straight home.",
+            "sentence_chinese": "Jason 一時想改變日常作息，所以下班後去游泳，沒有直接回家。"
+          },
+          {
+            "id": "h2-3-u8-sv003",
+            "vocab_id": "h2-3-u8-v003",
+            "sentence": "The salesman’s strategy for closing a deal is to describe the features that make his products better than other companies’.",
+            "sentence_chinese": "這位業務員達成交易的策略是說明自家產品優於其他公司的特色。"
+          },
+          {
+            "id": "h2-3-u8-sv004",
+            "vocab_id": "h2-3-u8-v004",
+            "sentence": "In the sky there are 9,096 stars that are visible to the naked eye.",
+            "sentence_chinese": "天空中有 9,096 顆星星是肉眼可以看見的。"
+          },
+          {
+            "id": "h2-3-u8-sv005",
+            "vocab_id": "h2-3-u8-v005",
+            "sentence": "Many people like to purchase goods inside international airports because they do not have to pay taxes.",
+            "sentence_chinese": "許多人喜歡在國際機場內購物，因為不用付稅金。"
+          },
+          {
+            "id": "h2-3-u8-sv006",
+            "vocab_id": "h2-3-u8-v006",
+            "sentence": "The locals that live near this harbor have opened several highly profitable seafood restaurants.",
+            "sentence_chinese": "住在港口附近的居民開了幾家高利潤的海鮮餐廳。"
+          },
+          {
+            "id": "h2-3-u8-sv007",
+            "vocab_id": "h2-3-u8-v007",
+            "sentence": "Many Arctic birds fly south when winter approaches. Similarly, monarch butterflies fly to warmer places during the cold season.",
+            "sentence_chinese": "許多極地鳥類在冬季來臨時往南飛。同樣地，帝王斑蝶在寒冷季節會飛到較溫暖的地方。"
+          },
+          {
+            "id": "h2-3-u8-sv008",
+            "vocab_id": "h2-3-u8-v008",
+            "sentence": "This picture book is aimed primarily at children under the age of five.",
+            "sentence_chinese": "這本繪本主要以五歲以下兒童為對象。"
+          },
+          {
+            "id": "h2-3-u8-sv009",
+            "vocab_id": "h2-3-u8-v009",
+            "sentence": "Kate bought an expensive pair of shoes on impulse but later realized she didn’t need them.",
+            "sentence_chinese": "Kate 一時衝動買了一雙昂貴的鞋，後來才發現並不需要。"
+          },
+          {
+            "id": "h2-3-u8-sv010",
+            "vocab_id": "h2-3-u8-v010",
+            "sentence": "The scooter shop displays some of its most popular models on the front sidewalk to attract potential buyers.",
+            "sentence_chinese": "這間機車行在門口人行道展示熱門車款，以吸引潛在買家。"
+          },
+          {
+            "id": "h2-3-u8-sv011",
+            "vocab_id": "h2-3-u8-v011",
+            "sentence": "The buy-two-get-one-free offer on all baked items at this bakery will only last until October 31.",
+            "sentence_chinese": "麵包店所有烘焙品買二送一的優惠只到 10 月 31 日。"
+          },
+          {
+            "id": "h2-3-u8-sv012",
+            "vocab_id": "h2-3-u8-v012",
+            "sentence": "Mrs. Stewart is used to dealing with angry people because she handles all the customer complaints for a large store.",
+            "sentence_chinese": "Stewart 太太習慣應付生氣的人，因為她負責一家大商店的所有客訴。"
+          },
+          {
+            "id": "h2-3-u8-sv013",
+            "vocab_id": "h2-3-u8-v013",
+            "sentence": "It would be to the company’s advantage to promote their new product because the public is not familiar with it.",
+            "sentence_chinese": "推廣新產品對公司有利，因為大眾還不熟悉這項產品。"
+          },
+          {
+            "id": "h2-3-u8-sv014",
+            "vocab_id": "h2-3-u8-v014",
+            "sentence": "Raymond failed the GEPT the first time, but he tried again and eventually got an excellent score.",
+            "sentence_chinese": "Raymond 第一次全民英檢沒通過，但再試一次後終於取得好成績。"
+          },
+          {
+            "id": "h2-3-u8-sv015",
+            "vocab_id": "h2-3-u8-v015",
+            "sentence": "When the boy acted like he was crying, the mother fell into his trap and bought the cookies for him.",
+            "sentence_chinese": "男孩假哭時，媽媽中了他的圈套，買了餅乾給他。"
+          },
+          {
+            "id": "h2-3-u8-sv016",
+            "vocab_id": "h2-3-u8-v016",
+            "sentence": "None of the students were aware that their teacher was actually a famous author.",
+            "sentence_chinese": "沒有學生知道老師其實是位知名作家。"
+          },
+          {
+            "id": "h2-3-u8-sv017",
+            "vocab_id": "h2-3-u8-v017",
+            "sentence": "The teacher was really impressed with the students’ clever ideas in their report.",
+            "sentence_chinese": "老師對學生報告中巧妙的點子印象深刻。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "h2-3-u8-sp001",
+            "phrase_id": "h2-3-u8-p001",
+            "sentence": "The home team is likely to beat the visiting team with the support of all their fans.",
+            "sentence_chinese": "有了所有球迷的支持，地主隊有可能打敗來賓隊。"
+          },
+          {
+            "id": "h2-3-u8-sp002",
+            "phrase_id": "h2-3-u8-p002",
+            "sentence": "Parents should never leave scissors or other dangerous items within arm’s reach of their young children.",
+            "sentence_chinese": "父母絕不能把剪刀或其他危險物品放在幼兒伸手可及的地方。"
+          },
+          {
+            "id": "h2-3-u8-sp003",
+            "phrase_id": "h2-3-u8-p003",
+            "sentence": "The announcement reminded passengers to line up before they boarded the plane.",
+            "sentence_chinese": "廣播提醒乘客登機前要排隊。"
+          },
+          {
+            "id": "h2-3-u8-sp004",
+            "phrase_id": "h2-3-u8-p004",
+            "sentence": "Some people take advantage of Eva’s kindness by asking her too many favors.",
+            "sentence_chinese": "有些人利用 Eva 的好心，請她幫忙太多事情。"
+          },
+          {
+            "id": "h2-3-u8-sp005",
+            "phrase_id": "h2-3-u8-p005",
+            "sentence": "When it started to rain, the campers set up their tent immediately.",
+            "sentence_chinese": "開始下雨時，露營的人馬上搭起帳篷。"
+          },
+          {
+            "id": "h2-3-u8-sp006",
+            "phrase_id": "h2-3-u8-p006",
+            "sentence": "Mia and Noah started off their journey in France, then traveled across Europe, and eventually returned home safe and sound to England.",
+            "sentence_chinese": "Mia 和 Noah 在法國開始旅程，接著遊遍歐洲，最後平安回到英國。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "h2-3-u8-sg001",
+            "sentence": "The earlier we leave, the better.",
+            "sentence_chinese": "我們愈早離開愈好。"
+          },
+          {
+            "id": "h2-3-u8-sg002",
+            "sentence": "The more you listen, the more you learn.",
+            "sentence_chinese": "你聽得愈多，就學得愈多。"
+          },
+          {
+            "id": "h2-3-u8-sg003",
+            "sentence": "The harder I try, the better I get.",
+            "sentence_chinese": "我愈努力就進步愈多。"
+          },
+          {
+            "id": "h2-3-u8-sg004",
+            "sentence": "The longer we wait, the colder it gets.",
+            "sentence_chinese": "我們等得愈久，天氣就愈冷。"
+          },
+          {
+            "id": "h2-3-u8-sg005",
+            "sentence": "The faster you walk, the sooner you arrive.",
+            "sentence_chinese": "你走得愈快，就愈早到。"
+          },
+          {
+            "id": "h2-3-u8-sg006",
+            "sentence": "The less I buy, the more I save.",
+            "sentence_chinese": "我買得愈少，省得愈多。"
+          },
+          {
+            "id": "h2-3-u8-sg007",
+            "sentence": "The higher the price, the fewer people buy it.",
+            "sentence_chinese": "價格愈高，買的人就愈少。"
+          },
+          {
+            "id": "h2-3-u8-sg008",
+            "sentence": "The bigger the box, the heavier it is.",
+            "sentence_chinese": "盒子愈大就愈重。"
+          },
+          {
+            "id": "h2-3-u8-sg009",
+            "sentence": "The more water you add, the thinner the soup gets.",
+            "sentence_chinese": "水加得愈多，湯就愈稀。"
+          },
+          {
+            "id": "h2-3-u8-sg010",
+            "sentence": "The more often we meet, the closer we become.",
+            "sentence_chinese": "我們愈常見面，感情就愈好。"
+          },
+          {
+            "id": "h2-3-u8-sg011",
+            "sentence": "The less time I have, the faster I work.",
+            "sentence_chinese": "我的時間愈少，工作就愈快。"
+          },
+          {
+            "id": "h2-3-u8-sg012",
+            "sentence": "The busier the store gets, the longer the line becomes.",
+            "sentence_chinese": "店裡愈忙，排隊的人龍就愈長。"
+          },
+          {
+            "id": "h2-3-u8-sg013",
+            "sentence": "The more clearly you speak, the more easily I can understand you.",
+            "sentence_chinese": "你說得愈清楚，我就愈容易聽懂。"
+          },
+          {
+            "id": "h2-3-u8-sg014",
+            "sentence": "The darker the room, the brighter the stars look.",
+            "sentence_chinese": "房間愈暗，星星看起來就愈亮。"
+          },
+          {
+            "id": "h2-3-u8-sg015",
+            "sentence": "The earlier you arrive tomorrow, the more time we will have.",
+            "sentence_chinese": "你明天愈早到，我們就會有愈多時間。"
+          },
+          {
+            "id": "h2-3-u8-sg016",
+            "sentence": "We left early so that we could walk slowly.",
+            "sentence_chinese": "我們提早出門，好讓我們可以慢慢走。"
+          },
+          {
+            "id": "h2-3-u8-sg017",
+            "sentence": "I spoke up so that everyone could hear me.",
+            "sentence_chinese": "我提高音量，讓大家都能聽到我。"
+          },
+          {
+            "id": "h2-3-u8-sg018",
+            "sentence": "She saved money to buy a camera.",
+            "sentence_chinese": "她為了買相機而存錢。"
+          },
+          {
+            "id": "h2-3-u8-sg019",
+            "sentence": "He ran in order to catch the bus.",
+            "sentence_chinese": "他為了趕公車而跑步。"
+          },
+          {
+            "id": "h2-3-u8-sg020",
+            "sentence": "We whispered so as not to wake Dad.",
+            "sentence_chinese": "我們輕聲說話，以免吵醒爸爸。"
+          },
+          {
+            "id": "h2-3-u8-sg021",
+            "sentence": "I set a timer so that I would not forget.",
+            "sentence_chinese": "我設了計時器，以免自己忘記。"
+          },
+          {
+            "id": "h2-3-u8-sg022",
+            "sentence": "They moved the table to make more space.",
+            "sentence_chinese": "他們搬開桌子以騰出更多空間。"
+          },
+          {
+            "id": "h2-3-u8-sg023",
+            "sentence": "We took a taxi in order not to be late.",
+            "sentence_chinese": "我們搭計程車以免遲到。"
+          },
+          {
+            "id": "h2-3-u8-sg024",
+            "sentence": "She opened the window so that we could see outside.",
+            "sentence_chinese": "她打開窗戶，好讓我們看見外面。"
+          },
+          {
+            "id": "h2-3-u8-sg025",
+            "sentence": "He wore a hat so as to hide his face.",
+            "sentence_chinese": "他戴了帽子來遮住臉。"
+          },
+          {
+            "id": "h2-3-u8-sg026",
+            "sentence": "I made a list to avoid buying extra food.",
+            "sentence_chinese": "我列了清單，以免買過多食物。"
+          },
+          {
+            "id": "h2-3-u8-sg027",
+            "sentence": "We put up signs so that visitors can find us.",
+            "sentence_chinese": "我們掛上招牌，讓訪客找得到我們。"
+          },
+          {
+            "id": "h2-3-u8-sg028",
+            "sentence": "In order to save time, we ordered online.",
+            "sentence_chinese": "為了節省時間，我們在網路上下單。"
+          },
+          {
+            "id": "h2-3-u8-sg029",
+            "sentence": "She sent a map in order that we could find her house.",
+            "sentence_chinese": "她傳了地圖，好讓我們找到她家。"
+          },
+          {
+            "id": "h2-3-u8-sg030",
+            "sentence": "The store offers gifts to attract new customers.",
+            "sentence_chinese": "這家店提供贈品以吸引新顧客。"
+          }
+        ]
+      }
+    }
+  }
+}

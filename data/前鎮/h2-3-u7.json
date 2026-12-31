@@ -1,0 +1,5331 @@
+{
+  "units": {
+    "h2-3-u7": {
+      "title": "From Trash to Triumph",
+      "level": 1,
+      "lesson": 7,
+      "vocab": [
+        {
+          "id": "h2-3-u7-v001",
+          "source": "課本 L7 1",
+          "files": [
+            "26"
+          ],
+          "examples": [
+            {
+              "en": "The soccer team’s moment of triumph came when the final goal was scored.",
+              "translation": "足球隊射進最後一球時，勝利時刻來臨。",
+              "source": "課本 L7 1"
+            },
+            {
+              "en": "The success of the pop star’s new album is a triumph over critics who said she would never make great music again.",
+              "translation": "這位流行歌星新專輯的成功，是對那些曾說她無法再製作出好音樂的評論家的勝利。",
+              "source": "課本 L7 1"
+            },
+            {
+              "en": "When the actor was presented with the award, he smiled in triumph and waved to the audience.",
+              "translation": "演員獲獎時，得意地笑了，並向觀眾揮手。",
+              "source": "課本 L7 1"
+            }
+          ],
+          "note": "另見 victory、triumphant。名詞的兩種意思合併計算。",
+          "word": "triumph",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "勝利、成就、因勝利而生的喜悅",
+              "en": "The soccer team’s moment of triumph came when the final goal was scored.",
+              "translation": "足球隊射進最後一球時，勝利時刻來臨。",
+              "source": "課本 L7 1",
+              "target": "triumph",
+              "questions": [
+                {
+                  "en": "The win was a great |triumph| for us.",
+                  "zh": "這場勝利對我們是一大成就。",
+                  "hint": "a great 後面接名詞，表示一項成就。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "獲勝、戰勝",
+              "en": "Our team triumphed in the end.",
+              "translation": "我們隊最後獲勝了。",
+              "source": "AI A01",
+              "target": "triumphed",
+              "questions": [
+                {
+                  "en": "Good can |triumph| over evil.",
+                  "zh": "正義能戰勝邪惡。",
+                  "hint": "can 後面接原形動詞，triumph over 表示戰勝。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "勝利、成就、因勝利而生的喜悅；獲勝、戰勝",
+          "sentence": "The soccer team’s moment of triumph came when the final goal was scored.",
+          "sentence_chinese": "足球隊射進最後一球時，勝利時刻來臨。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f001",
+              "links": [
+                "h2-3-u7-v001"
+              ],
+              "source": "課本 L7 1，練習情境由 AI 編寫",
+              "display": "moment of triumph",
+              "zh": "勝利時刻",
+              "cue": "勝利時刻",
+              "en": "It was our moment of triumph.",
+              "translation": "那是我們的勝利時刻。",
+              "frame": "It was our |.",
+              "tokens": [
+                "moment",
+                "of",
+                "triumph"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f002",
+              "links": [
+                "h2-3-u7-v001"
+              ],
+              "source": "課本 L7 1，練習情境由 AI 編寫",
+              "display": "a triumph over …",
+              "zh": "戰勝⋯⋯",
+              "cue": "戰勝恐懼",
+              "en": "It was a triumph over fear.",
+              "translation": "那是一次戰勝恐懼的勝利。",
+              "frame": "It was |.",
+              "tokens": [
+                "a",
+                "triumph",
+                "over",
+                "fear"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "over",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f003",
+              "links": [
+                "h2-3-u7-v001"
+              ],
+              "source": "課本 L7 1，練習情境由 AI 編寫",
+              "display": "in triumph",
+              "zh": "得意地",
+              "cue": "得意地",
+              "en": "He smiled in triumph.",
+              "translation": "他得意地笑了。",
+              "frame": "He smiled |.",
+              "tokens": [
+                "in",
+                "triumph"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v001",
+              "word": "triumph",
+              "part_of_speech": "名",
+              "marked": "The win was a great |triumph| for us.",
+              "sentence": "The win was a great triumph for us.",
+              "sentence_chinese": "這場勝利對我們是一大成就。",
+              "hint": "a great 後面接名詞，表示一項成就。"
+            },
+            {
+              "id": "h2-3-u7-v001",
+              "word": "triumph",
+              "part_of_speech": "動",
+              "marked": "Good can |triumph| over evil.",
+              "sentence": "Good can triumph over evil.",
+              "sentence_chinese": "正義能戰勝邪惡。",
+              "hint": "can 後面接原形動詞，triumph over 表示戰勝。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v002",
+          "source": "課本 L7 2",
+          "files": [
+            "26",
+            "27"
+          ],
+          "examples": [
+            {
+              "en": "To apply for the job, Mary had to fill out several forms and send them to the company.",
+              "translation": "為了申請這份工作，Mary 必須填寫幾份表格並寄到那間公司。",
+              "source": "課本 L7 2"
+            },
+            {
+              "en": "In Joy’s letter of application, she explained why she wanted to study at the university.",
+              "translation": "Joy 在申請信中解釋她想就讀該大學的原因。",
+              "source": "課本 L7 2"
+            },
+            {
+              "en": "You should fill out your passport application right away in case it takes longer than you expect.",
+              "translation": "你應該立刻填寫護照申請書，以免需要的時間比預期長。",
+              "source": "課本 L7 2"
+            },
+            {
+              "en": "A suitable applicant for the position of manager will be someone with strong leadership and communication skills.",
+              "translation": "合適的經理職位申請人要有很強的領導力與溝通技巧。",
+              "source": "課本 L7 2"
+            }
+          ],
+          "note": "applied / applied / applying。application 和 applicant 不另立考字。fill out 的 out 不挖空。",
+          "word": "apply",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "申請、報名、運用",
+              "en": "To apply for the job, Mary had to fill out several forms and send them to the company.",
+              "translation": "為了申請這份工作，Mary 必須填寫幾份表格並寄到那間公司。",
+              "source": "課本 L7 2",
+              "target": "apply",
+              "questions": [
+                {
+                  "en": "You can |apply| online today.",
+                  "zh": "你今天就能在線上申請。",
+                  "hint": "can 後面要用原形動詞，online 說明申請方式。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "申請、報名、運用",
+          "sentence": "To apply for the job, Mary had to fill out several forms and send them to the company.",
+          "sentence_chinese": "為了申請這份工作，Mary 必須填寫幾份表格並寄到那間公司。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f004",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "課本 L7 2，練習情境由 AI 編寫",
+              "display": "apply for sth.",
+              "zh": "申請某事物",
+              "cue": "申請工作",
+              "en": "I want to apply for the job.",
+              "translation": "我想申請這份工作。",
+              "frame": "I want to |.",
+              "tokens": [
+                "apply",
+                "for",
+                "the",
+                "job"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f005",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "課本 L7 2，練習情境由 AI 編寫",
+              "display": "letter of application",
+              "zh": "申請信",
+              "cue": "申請信",
+              "en": "Please send a letter of application.",
+              "translation": "請寄一封申請信。",
+              "frame": "Please send a |.",
+              "tokens": [
+                "letter",
+                "of",
+                "application"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f006",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "課本 L7 2，練習情境由 AI 編寫",
+              "display": "fill out an application",
+              "zh": "填寫申請書",
+              "cue": "填寫申請書",
+              "en": "Please fill out an application.",
+              "translation": "請填寫一份申請書。",
+              "frame": "Please |.",
+              "tokens": [
+                "fill",
+                "out",
+                "an",
+                "application"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f007",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "課本 L7 2，練習情境由 AI 編寫",
+              "display": "applicant for sth.",
+              "zh": "某事物的申請人",
+              "cue": "職位的申請人",
+              "en": "She is an applicant for the job.",
+              "translation": "她是這份工作的申請人。",
+              "frame": "She is an |.",
+              "tokens": [
+                "applicant",
+                "for",
+                "the",
+                "job"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f043",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "AI A02，練習情境由 AI 編寫",
+              "display": "apply to a school",
+              "zh": "向學校提出申請",
+              "cue": "向學校提出申請",
+              "en": "I plan to apply to a school in Taipei.",
+              "translation": "我打算向臺北的一所學校提出申請。",
+              "frame": "I plan to | in Taipei.",
+              "tokens": [
+                "apply",
+                "to",
+                "a",
+                "school"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "I applied to three schools.",
+              "example_zh": "我向三所學校提出申請。"
+            },
+            {
+              "id": "h2-3-u7-f044",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "AI A03，練習情境由 AI 編寫",
+              "display": "apply A to B",
+              "zh": "把 A 運用到 B",
+              "cue": "把規則用在這裡",
+              "en": "We can apply this rule to the problem.",
+              "translation": "我們能把這條規則用在這個問題上。",
+              "frame": "We can |.",
+              "tokens": [
+                "apply",
+                "this",
+                "rule",
+                "to",
+                "the",
+                "problem"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "We can apply this rule to other problems.",
+              "example_zh": "我們可以把這條規則用在其他問題上。"
+            },
+            {
+              "id": "h2-3-u7-f045",
+              "links": [
+                "h2-3-u7-v002"
+              ],
+              "source": "AI A04，練習情境由 AI 編寫",
+              "display": "apply to sb. / sth.",
+              "zh": "適用於某人或某事",
+              "cue": "適用於每個人",
+              "en": "These rules apply to everyone.",
+              "translation": "這些規則適用於每個人。",
+              "frame": "These rules |.",
+              "tokens": [
+                "apply",
+                "to",
+                "everyone"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "This rule applies to everyone.",
+              "example_zh": "這條規則適用於每個人。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v002",
+              "word": "apply",
+              "part_of_speech": "動",
+              "marked": "You can |apply| online today.",
+              "sentence": "You can apply online today.",
+              "sentence_chinese": "你今天就能在線上申請。",
+              "hint": "can 後面要用原形動詞，online 說明申請方式。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v003",
+          "source": "課本 L7 3",
+          "files": [
+            "27"
+          ],
+          "examples": [
+            {
+              "en": "Harry can play several instruments, such as the piano and the trumpet.",
+              "translation": "Harry 能演奏幾種樂器，如鋼琴與小號。",
+              "source": "課本 L7 3"
+            },
+            {
+              "en": "In our testing center, we use many different scientific instruments to do our experiments.",
+              "translation": "在測試中心，我們使用許多不同的科學儀器進行實驗。",
+              "source": "課本 L7 3"
+            }
+          ],
+          "note": "several、many 後用複數。instrumental 表示起重要作用的。",
+          "word": "instrument",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "樂器、儀器、器具",
+              "en": "Harry can play several instruments, such as the piano and the trumpet.",
+              "translation": "Harry 能演奏幾種樂器，如鋼琴與小號。",
+              "source": "課本 L7 3",
+              "target": "instruments",
+              "questions": [
+                {
+                  "en": "Which |instrument| do you play?",
+                  "zh": "你演奏哪一種樂器？",
+                  "hint": "which 問的是你演奏的東西，整組是 play 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "樂器、儀器、器具",
+          "sentence": "Harry can play several instruments, such as the piano and the trumpet.",
+          "sentence_chinese": "Harry 能演奏幾種樂器，如鋼琴與小號。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f008",
+              "links": [
+                "h2-3-u7-v003"
+              ],
+              "source": "課本 L7 3，練習情境由 AI 編寫",
+              "display": "play an instrument",
+              "zh": "演奏樂器",
+              "cue": "演奏樂器",
+              "en": "Can you play an instrument?",
+              "translation": "你會演奏樂器嗎？",
+              "frame": "Can you |?",
+              "tokens": [
+                "play",
+                "an",
+                "instrument"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f009",
+              "links": [
+                "h2-3-u7-v003"
+              ],
+              "source": "課本 L7 3，練習情境由 AI 編寫",
+              "display": "scientific instrument",
+              "zh": "科學儀器",
+              "cue": "科學儀器",
+              "en": "This is a scientific instrument.",
+              "translation": "這是一件科學儀器。",
+              "frame": "This is a |.",
+              "tokens": [
+                "scientific",
+                "instrument"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v003",
+              "word": "instrument",
+              "part_of_speech": "名",
+              "marked": "Which |instrument| do you play?",
+              "sentence": "Which instrument do you play?",
+              "sentence_chinese": "你演奏哪一種樂器？",
+              "hint": "which 問的是你演奏的東西，整組是 play 的受詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v004",
+          "source": "課本 L7 4",
+          "files": [
+            "27"
+          ],
+          "examples": [
+            {
+              "en": "When Gina lost her keys, her dog somehow knew exactly where to find them.",
+              "translation": "Gina 弄丟鑰匙時，她的狗不知怎麼地知道去哪裡找到鑰匙。",
+              "source": "課本 L7 4"
+            }
+          ],
+          "note": "",
+          "word": "somehow",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "以某種方式、不知怎麼地",
+              "en": "When Gina lost her keys, her dog somehow knew exactly where to find them.",
+              "translation": "Gina 弄丟鑰匙時，她的狗不知怎麼地知道去哪裡找到鑰匙。",
+              "source": "課本 L7 4",
+              "target": "somehow",
+              "questions": [
+                {
+                  "en": "We |somehow| found our way home.",
+                  "zh": "我們不知怎麼地找到了回家的路。",
+                  "hint": "修飾 found，交代找到路的方式。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "以某種方式、不知怎麼地",
+          "sentence": "When Gina lost her keys, her dog somehow knew exactly where to find them.",
+          "sentence_chinese": "Gina 弄丟鑰匙時，她的狗不知怎麼地知道去哪裡找到鑰匙。",
+          "patterns": [],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v004",
+              "word": "somehow",
+              "part_of_speech": "副",
+              "marked": "We |somehow| found our way home.",
+              "sentence": "We somehow found our way home.",
+              "sentence_chinese": "我們不知怎麼地找到了回家的路。",
+              "hint": "修飾 found，交代找到路的方式。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v005",
+          "source": "課本 L7 5",
+          "files": [
+            "27"
+          ],
+          "examples": [
+            {
+              "en": "Justin and Kate could barely believe their ears when the doctor told them they were going to have twins.",
+              "translation": "醫生告訴 Justin 和 Kate 他們將有雙胞胎時，他們幾乎不敢相信自己的耳朵。",
+              "source": "課本 L7 5（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "It is traditional in Thailand to enter temples in bare feet or socks.",
+              "translation": "赤腳或穿著襪子進入寺廟是泰國的傳統。",
+              "source": "課本 L7 5"
+            }
+          ],
+          "note": "hardly 為近義字。bare 是另一個字，不能把形容詞勾成 barely 的詞性。",
+          "word": "barely",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "幾乎不、僅僅、勉強",
+              "en": "Justin and Kate could barely believe their ears when the doctor told them they were going to have twins.",
+              "translation": "醫生告訴 Justin 和 Kate 他們將有雙胞胎時，他們幾乎不敢相信自己的耳朵。",
+              "source": "課本 L7 5（裁切處由 AI 補寫）",
+              "target": "barely",
+              "questions": [
+                {
+                  "en": "I could |barely| hear you.",
+                  "zh": "我幾乎聽不見你說話。",
+                  "hint": "放在 could 和 hear 之間，說明聽得見的程度。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "幾乎不、僅僅、勉強",
+          "sentence": "Justin and Kate could barely believe their ears when the doctor told them they were going to have twins.",
+          "sentence_chinese": "醫生告訴 Justin 和 Kate 他們將有雙胞胎時，他們幾乎不敢相信自己的耳朵。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f010",
+              "links": [
+                "h2-3-u7-v005"
+              ],
+              "source": "課本 L7 5，練習情境由 AI 編寫",
+              "display": "barely believe",
+              "zh": "幾乎不敢相信",
+              "cue": "幾乎無法相信",
+              "en": "I could barely believe my eyes.",
+              "translation": "我幾乎不敢相信自己的眼睛。",
+              "frame": "I could | my eyes.",
+              "tokens": [
+                "barely",
+                "believe"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f011",
+              "links": [
+                "h2-3-u7-v005"
+              ],
+              "source": "課本 L7 5，練習情境由 AI 編寫",
+              "display": "in bare feet",
+              "zh": "赤腳",
+              "cue": "赤腳",
+              "en": "He ran outside in bare feet.",
+              "translation": "他光著腳跑到外面。",
+              "frame": "He ran outside |.",
+              "tokens": [
+                "in",
+                "bare",
+                "feet"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v005",
+              "word": "barely",
+              "part_of_speech": "副",
+              "marked": "I could |barely| hear you.",
+              "sentence": "I could barely hear you.",
+              "sentence_chinese": "我幾乎聽不見你說話。",
+              "hint": "放在 could 和 hear 之間，說明聽得見的程度。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v006",
+          "source": "課本 L7 6",
+          "files": [
+            "28"
+          ],
+          "examples": [
+            {
+              "en": "Eric’s grandma has a lot of life experience, so her advice is invaluable to him.",
+              "translation": "Eric 的奶奶有豐富的人生經驗，所以她的建議對他非常寶貴。",
+              "source": "課本 L7 6"
+            }
+          ],
+          "note": "valuable 寶貴的，value 重視。invaluable 不能譯為沒有價值。",
+          "word": "invaluable",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "非常寶貴的",
+              "en": "Eric’s grandma has a lot of life experience, so her advice is invaluable to him.",
+              "translation": "Eric 的奶奶有豐富的人生經驗，所以她的建議對他非常寶貴。",
+              "source": "課本 L7 6",
+              "target": "invaluable",
+              "questions": [
+                {
+                  "en": "Your help was |invaluable| to me.",
+                  "zh": "你的幫助對我極為寶貴。",
+                  "hint": "接在 was 後面，描述 your help 的價值。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "非常寶貴的",
+          "sentence": "Eric’s grandma has a lot of life experience, so her advice is invaluable to him.",
+          "sentence_chinese": "Eric 的奶奶有豐富的人生經驗，所以她的建議對他非常寶貴。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f012",
+              "links": [
+                "h2-3-u7-v006"
+              ],
+              "source": "課本 L7 6，練習情境由 AI 編寫",
+              "display": "be invaluable to sb.",
+              "zh": "對某人非常寶貴",
+              "cue": "對我非常寶貴",
+              "en": "Your help will be invaluable to me.",
+              "translation": "你的幫忙對我將非常寶貴。",
+              "frame": "Your help will |.",
+              "tokens": [
+                "be",
+                "invaluable",
+                "to",
+                "me"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "for",
+                "in",
+                "of",
+                "with",
+                "on"
+              ],
+              "alternatives": [
+                [
+                  "for"
+                ]
+              ]
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v006",
+              "word": "invaluable",
+              "part_of_speech": "形",
+              "marked": "Your help was |invaluable| to me.",
+              "sentence": "Your help was invaluable to me.",
+              "sentence_chinese": "你的幫助對我極為寶貴。",
+              "hint": "接在 was 後面，描述 your help 的價值。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v007",
+          "source": "課本 L7 7",
+          "files": [
+            "28"
+          ],
+          "examples": [
+            {
+              "en": "My mom’s encouragement helped me feel less nervous before the school play.",
+              "translation": "媽媽的鼓勵讓我在學校戲劇表演前沒那麼緊張。",
+              "source": "課本 L7 7"
+            },
+            {
+              "en": "Sarah’s friends encouraged her to improve her health by jogging every morning and eating more fruit and vegetables.",
+              "translation": "Sarah 的朋友鼓勵她每天晨跑、多吃蔬果來改善健康。",
+              "source": "課本 L7 7（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Because Lisa’s parents worried about her safety, they discouraged her from staying out late at night.",
+              "translation": "Lisa 的父母擔心她的安全，勸她晚上不要在外面待到很晚。",
+              "source": "課本 L7 7"
+            }
+          ],
+          "note": "encourage 另有促進之意，discourage 另有使灰心之意。兩字都不另考詞性。",
+          "word": "encouragement",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "鼓勵、鼓舞",
+              "en": "My mom’s encouragement helped me feel less nervous before the school play.",
+              "translation": "媽媽的鼓勵讓我在學校戲劇表演前沒那麼緊張。",
+              "source": "課本 L7 7",
+              "target": "encouragement",
+              "questions": [
+                {
+                  "en": "Thank you for your |encouragement|.",
+                  "zh": "謝謝你的鼓勵。",
+                  "hint": "your 修飾名詞，整組接在介系詞 for 後面。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "鼓勵、鼓舞",
+          "sentence": "My mom’s encouragement helped me feel less nervous before the school play.",
+          "sentence_chinese": "媽媽的鼓勵讓我在學校戲劇表演前沒那麼緊張。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f013",
+              "links": [
+                "h2-3-u7-v007"
+              ],
+              "source": "課本 L7 7，練習情境由 AI 編寫",
+              "display": "encourage sb. to V",
+              "zh": "鼓勵某人做某事",
+              "cue": "鼓勵我嘗試",
+              "en": "They encourage me to try new things.",
+              "translation": "他們鼓勵我嘗試新事物。",
+              "frame": "They | new things.",
+              "tokens": [
+                "encourage",
+                "me",
+                "to",
+                "try"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f014",
+              "links": [
+                "h2-3-u7-v007"
+              ],
+              "source": "課本 L7 7，練習情境由 AI 編寫",
+              "display": "discourage sb. from V-ing",
+              "zh": "勸阻某人做某事",
+              "cue": "勸阻我放棄",
+              "en": "My friends discourage me from quitting.",
+              "translation": "朋友們勸我別放棄。",
+              "frame": "My friends |.",
+              "tokens": [
+                "discourage",
+                "me",
+                "from",
+                "quitting"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "from",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f046",
+              "links": [
+                "h2-3-u7-v007"
+              ],
+              "source": "AI A05，練習情境由 AI 編寫",
+              "display": "words of encouragement",
+              "zh": "鼓勵的話",
+              "cue": "鼓勵的話",
+              "en": "Her words of encouragement helped me.",
+              "translation": "她鼓勵的話幫了我。",
+              "frame": "Her | helped me.",
+              "tokens": [
+                "words",
+                "of",
+                "encouragement"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "Her words of encouragement helped me.",
+              "example_zh": "她鼓勵的話幫了我。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v007",
+              "word": "encouragement",
+              "part_of_speech": "名",
+              "marked": "Thank you for your |encouragement|.",
+              "sentence": "Thank you for your encouragement.",
+              "sentence_chinese": "謝謝你的鼓勵。",
+              "hint": "your 修飾名詞，整組接在介系詞 for 後面。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v008",
+          "source": "課本 L7 8",
+          "files": [
+            "28"
+          ],
+          "examples": [
+            {
+              "en": "Tom and Karen went to a classical concert to celebrate one year of marriage.",
+              "translation": "Tom 和 Karen 去聽古典音樂會慶祝結婚一週年。",
+              "source": "課本 L7 8（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "concerted 共同籌劃的，用在名詞前。",
+          "word": "concert",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "音樂會",
+              "en": "Tom and Karen went to a classical concert to celebrate one year of marriage.",
+              "translation": "Tom 和 Karen 去聽古典音樂會慶祝結婚一週年。",
+              "source": "課本 L7 8（裁切處由 AI 補寫）",
+              "target": "concert",
+              "questions": [
+                {
+                  "en": "The |concert| ended at nine.",
+                  "zh": "音樂會九點結束。",
+                  "hint": "The concert 是 ended 的主詞，指一場活動。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "音樂會",
+          "sentence": "Tom and Karen went to a classical concert to celebrate one year of marriage.",
+          "sentence_chinese": "Tom 和 Karen 去聽古典音樂會慶祝結婚一週年。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f015",
+              "links": [
+                "h2-3-u7-v008"
+              ],
+              "source": "課本 L7 8，練習情境由 AI 編寫",
+              "display": "classical concert",
+              "zh": "古典音樂會",
+              "cue": "古典音樂會",
+              "en": "We went to a classical concert.",
+              "translation": "我們去聽了一場古典音樂會。",
+              "frame": "We went to a |.",
+              "tokens": [
+                "classical",
+                "concert"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f047",
+              "links": [
+                "h2-3-u7-v008"
+              ],
+              "source": "AI A06，練習情境由 AI 編寫",
+              "display": "give a concert",
+              "zh": "舉辦音樂會",
+              "cue": "舉辦音樂會",
+              "en": "We will give a concert next week.",
+              "translation": "我們下週將舉辦音樂會。",
+              "frame": "We will | next week.",
+              "tokens": [
+                "give",
+                "a",
+                "concert"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "Our band gave a concert at school.",
+              "example_zh": "我們樂團在學校辦了一場音樂會。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v008",
+              "word": "concert",
+              "part_of_speech": "名",
+              "marked": "The |concert| ended at nine.",
+              "sentence": "The concert ended at nine.",
+              "sentence_chinese": "音樂會九點結束。",
+              "hint": "The concert 是 ended 的主詞，指一場活動。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v009",
+          "source": "課本 L7 9",
+          "files": [
+            "29"
+          ],
+          "examples": [
+            {
+              "en": "Andy received a pair of gloves from his girlfriend as a Christmas gift.",
+              "translation": "Andy 從女友那裡收到一雙手套作為聖誕禮物。",
+              "source": "課本 L7 9"
+            }
+          ],
+          "note": "按語境補過去式 received。",
+          "word": "receive",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "收到、獲得、對某事做出反應",
+              "en": "Andy received a pair of gloves from his girlfriend as a Christmas gift.",
+              "translation": "Andy 從女友那裡收到一雙手套作為聖誕禮物。",
+              "source": "課本 L7 9",
+              "target": "received",
+              "questions": [
+                {
+                  "en": "Did you |receive| my letter?",
+                  "zh": "你收到我的信了嗎？",
+                  "hint": "助動詞 Did 提到句首，主詞 you 後接原形動詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "收到、獲得、對某事做出反應",
+          "sentence": "Andy received a pair of gloves from his girlfriend as a Christmas gift.",
+          "sentence_chinese": "Andy 從女友那裡收到一雙手套作為聖誕禮物。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f016",
+              "links": [
+                "h2-3-u7-v009"
+              ],
+              "source": "課本 L7 9，練習情境由 AI 編寫",
+              "display": "receive sth. from sb.",
+              "zh": "從某人那裡收到某物",
+              "cue": "收到她的信",
+              "en": "Did you receive a letter from her?",
+              "translation": "你收到她的信了嗎？",
+              "frame": "Did you |?",
+              "tokens": [
+                "receive",
+                "a",
+                "letter",
+                "from",
+                "her"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "from",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f048",
+              "links": [
+                "h2-3-u7-v009"
+              ],
+              "source": "AI A07，練習情境由 AI 編寫",
+              "display": "be well received",
+              "zh": "廣受好評",
+              "cue": "廣受好評",
+              "en": "I think the song will be well received.",
+              "translation": "我覺得這首歌會廣受好評。",
+              "frame": "I think the song will |.",
+              "tokens": [
+                "be",
+                "well",
+                "received"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "The new song was well received.",
+              "example_zh": "這首新歌廣受好評。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v009",
+              "word": "receive",
+              "part_of_speech": "動",
+              "marked": "Did you |receive| my letter?",
+              "sentence": "Did you receive my letter?",
+              "sentence_chinese": "你收到我的信了嗎？",
+              "hint": "助動詞 Did 提到句首，主詞 you 後接原形動詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v010",
+          "source": "課本 L7 10",
+          "files": [
+            "29"
+          ],
+          "examples": [
+            {
+              "en": "During his performance, the guitar player dazzled the audience with his unbelievable skills.",
+              "translation": "表演時，這位吉他手以不可思議的技巧使觀眾讚嘆。",
+              "source": "課本 L7 10"
+            },
+            {
+              "en": "While Jerry was driving at night, the lights from an oncoming car dazzled him, and he almost had an accident.",
+              "translation": "Jerry 夜間開車時，被迎面而來的車燈照得眼花，差點發生車禍。",
+              "source": "課本 L7 10"
+            }
+          ],
+          "note": "dazzling 燦爛的。",
+          "word": "dazzle",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "使讚嘆、使傾倒、使目眩",
+              "en": "During his performance, the guitar player dazzled the audience with his unbelievable skills.",
+              "translation": "表演時，這位吉他手以不可思議的技巧使觀眾讚嘆。",
+              "source": "課本 L7 10",
+              "target": "dazzled",
+              "questions": [
+                {
+                  "en": "Bright lights can |dazzle| drivers.",
+                  "zh": "強光會讓駕駛眼花。",
+                  "hint": "can 後面用原形動詞，受詞是 drivers。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "使讚嘆、使傾倒、使目眩",
+          "sentence": "During his performance, the guitar player dazzled the audience with his unbelievable skills.",
+          "sentence_chinese": "表演時，這位吉他手以不可思議的技巧使觀眾讚嘆。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f017",
+              "links": [
+                "h2-3-u7-v010"
+              ],
+              "source": "課本 L7 10，練習情境由 AI 編寫",
+              "display": "dazzle sb. with sth.",
+              "zh": "以某事讓某人驚嘆",
+              "cue": "用魔術讓觀眾驚嘆",
+              "en": "He can dazzle us with magic.",
+              "translation": "他能用魔術讓我們驚嘆。",
+              "frame": "He can |.",
+              "tokens": [
+                "dazzle",
+                "us",
+                "with",
+                "magic"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v010",
+              "word": "dazzle",
+              "part_of_speech": "動",
+              "marked": "Bright lights can |dazzle| drivers.",
+              "sentence": "Bright lights can dazzle drivers.",
+              "sentence_chinese": "強光會讓駕駛眼花。",
+              "hint": "can 後面用原形動詞，受詞是 drivers。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v011",
+          "source": "課本 L7 11",
+          "files": [
+            "29"
+          ],
+          "examples": [
+            {
+              "en": "With the help of their new coach, the baseball players are able to reach their full potential in games.",
+              "translation": "在新教練的幫助下，棒球選手們能在比賽中發揮全部潛力。",
+              "source": "課本 L7 11"
+            },
+            {
+              "en": "This report shows that the potential for traffic accidents increases on rainy days.",
+              "translation": "這份報告顯示，雨天發生交通事故的可能性會增加。",
+              "source": "課本 L7 11（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Self-driving cars pose potential dangers, including technical problems and difficulties in understanding road situations.",
+              "translation": "自動駕駛汽車有潛在危險，包括技術問題及理解道路情況的困難。",
+              "source": "課本 L7 11（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "名詞兩義合併。possibility 只作近義提示。",
+          "word": "potential",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "潛力、可能性",
+              "en": "With the help of their new coach, the baseball players are able to reach their full potential in games.",
+              "translation": "在新教練的幫助下，棒球選手們能在比賽中發揮全部潛力。",
+              "source": "課本 L7 11",
+              "target": "potential",
+              "questions": [
+                {
+                  "en": "Our teacher sees great |potential| in you.",
+                  "zh": "老師看出你很有潛力。",
+                  "hint": "great 修飾名詞，great potential 是 sees 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "形",
+              "zh": "潛在的、可能的",
+              "en": "Self-driving cars pose potential dangers, including technical problems and difficulties in understanding road situations.",
+              "translation": "自動駕駛汽車有潛在危險，包括技術問題及理解道路情況的困難。",
+              "source": "課本 L7 11（裁切處由 AI 補寫）",
+              "target": "potential",
+              "questions": [
+                {
+                  "en": "We found two |potential| problems.",
+                  "zh": "我們找到了兩個潛在問題。",
+                  "hint": "修飾後面的 problems，說明問題可能發生。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "潛力、可能性；潛在的、可能的",
+          "sentence": "With the help of their new coach, the baseball players are able to reach their full potential in games.",
+          "sentence_chinese": "在新教練的幫助下，棒球選手們能在比賽中發揮全部潛力。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f018",
+              "links": [
+                "h2-3-u7-v011"
+              ],
+              "source": "課本 L7 11，練習情境由 AI 編寫",
+              "display": "reach one’s full potential",
+              "zh": "發揮全部潛力",
+              "cue": "發揮全部潛力",
+              "en": "You can reach your full potential.",
+              "translation": "你能發揮全部潛力。",
+              "frame": "You can |.",
+              "tokens": [
+                "reach",
+                "your",
+                "full",
+                "potential"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f019",
+              "links": [
+                "h2-3-u7-v011"
+              ],
+              "source": "課本 L7 11，練習情境由 AI 編寫",
+              "display": "potential for sth.",
+              "zh": "某事的可能性",
+              "cue": "成長的潛力",
+              "en": "The team has potential for growth.",
+              "translation": "這支隊伍有成長的潛力。",
+              "frame": "The team has |.",
+              "tokens": [
+                "potential",
+                "for",
+                "growth"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f020",
+              "links": [
+                "h2-3-u7-v011"
+              ],
+              "source": "課本 L7 11，練習情境由 AI 編寫",
+              "display": "potential danger",
+              "zh": "潛在危險",
+              "cue": "潛在危險",
+              "en": "We saw a potential danger.",
+              "translation": "我們發現一個潛在危險。",
+              "frame": "We saw a |.",
+              "tokens": [
+                "potential",
+                "danger"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f049",
+              "links": [
+                "h2-3-u7-v011"
+              ],
+              "source": "AI A08，練習情境由 AI 編寫",
+              "display": "have the potential to V",
+              "zh": "有潛力做某事",
+              "cue": "有潛力成為⋯",
+              "en": "You have the potential to be a great leader.",
+              "translation": "你有潛力成為出色的領導者。",
+              "frame": "You | a great leader.",
+              "tokens": [
+                "have",
+                "the",
+                "potential",
+                "to",
+                "be"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "You have the potential to be a great leader.",
+              "example_zh": "你有潛力成為出色的領導者。"
+            }
+          ],
+          "answers": [
+            "名",
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v011",
+              "word": "potential",
+              "part_of_speech": "名",
+              "marked": "Our teacher sees great |potential| in you.",
+              "sentence": "Our teacher sees great potential in you.",
+              "sentence_chinese": "老師看出你很有潛力。",
+              "hint": "great 修飾名詞，great potential 是 sees 的受詞。"
+            },
+            {
+              "id": "h2-3-u7-v011",
+              "word": "potential",
+              "part_of_speech": "形",
+              "marked": "We found two |potential| problems.",
+              "sentence": "We found two potential problems.",
+              "sentence_chinese": "我們找到了兩個潛在問題。",
+              "hint": "修飾後面的 problems，說明問題可能發生。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v012",
+          "source": "課本 L7 12",
+          "files": [
+            "30"
+          ],
+          "examples": [
+            {
+              "en": "The children let out screams of delight during the roller-coaster ride.",
+              "translation": "孩子們在搭乘雲霄飛車時發出歡樂的尖叫聲。",
+              "source": "課本 L7 12（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Nancy screamed in terror when she was shaken awake by a powerful earthquake in the middle of the night.",
+              "translation": "Nancy 半夜被強震搖醒，驚恐地尖叫。",
+              "source": "課本 L7 12（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "名詞用 of，動詞情境用 in。依語境保留自然變體。",
+          "word": "scream",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "尖叫聲",
+              "en": "The children let out screams of delight during the roller-coaster ride.",
+              "translation": "孩子們在搭乘雲霄飛車時發出歡樂的尖叫聲。",
+              "source": "課本 L7 12（裁切處由 AI 補寫）",
+              "target": "screams",
+              "questions": [
+                {
+                  "en": "I heard a loud |scream| outside.",
+                  "zh": "我聽見外面傳來一聲尖叫。",
+                  "hint": "a loud 後面要接可數名詞，表示一聲尖叫。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "尖叫",
+              "en": "Nancy screamed in terror when she was shaken awake by a powerful earthquake in the middle of the night.",
+              "translation": "Nancy 半夜被強震搖醒，驚恐地尖叫。",
+              "source": "課本 L7 12（裁切處由 AI 補寫）",
+              "target": "screamed",
+              "questions": [
+                {
+                  "en": "Please don’t |scream| at your sister.",
+                  "zh": "請別對妹妹大吼。",
+                  "hint": "don’t 後接原形動詞，表示不要做的動作。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "尖叫聲；尖叫",
+          "sentence": "The children let out screams of delight during the roller-coaster ride.",
+          "sentence_chinese": "孩子們在搭乘雲霄飛車時發出歡樂的尖叫聲。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f021",
+              "links": [
+                "h2-3-u7-v012"
+              ],
+              "source": "課本 L7 12，練習情境由 AI 編寫",
+              "display": "a scream of delight / pain / terror",
+              "zh": "歡樂、痛苦或恐懼的尖叫聲",
+              "cue": "歡樂的尖叫聲",
+              "en": "She gave a scream of delight.",
+              "translation": "她高興地尖叫了一聲。",
+              "frame": "She gave |.",
+              "tokens": [
+                "a",
+                "scream",
+                "of",
+                "delight"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f022",
+              "links": [
+                "h2-3-u7-v012"
+              ],
+              "source": "課本 L7 12，練習情境由 AI 編寫",
+              "display": "let out a (piercing / shrill) scream",
+              "zh": "發出（刺耳的）尖叫聲",
+              "cue": "發出尖叫聲",
+              "en": "I heard him let out a scream.",
+              "translation": "我聽見他發出尖叫聲。",
+              "frame": "I heard him |.",
+              "tokens": [
+                "let",
+                "out",
+                "a",
+                "scream"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f023",
+              "links": [
+                "h2-3-u7-v012"
+              ],
+              "source": "課本 L7 12，練習情境由 AI 編寫",
+              "display": "scream in terror / pain",
+              "zh": "驚恐地或痛苦地尖叫",
+              "cue": "驚恐地尖叫",
+              "en": "The loud noise made me scream in terror.",
+              "translation": "那聲巨響讓我驚恐地尖叫。",
+              "frame": "The loud noise made me |.",
+              "tokens": [
+                "scream",
+                "in",
+                "terror"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "in",
+                "with",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": [
+                [
+                  "with"
+                ]
+              ]
+            },
+            {
+              "id": "h2-3-u7-f050",
+              "links": [
+                "h2-3-u7-v012"
+              ],
+              "source": "AI A09，練習情境由 AI 編寫",
+              "display": "scream at sb.",
+              "zh": "對某人吼叫",
+              "cue": "對我吼叫",
+              "en": "Please don’t scream at me.",
+              "translation": "請別對我吼叫。",
+              "frame": "Please don’t |.",
+              "tokens": [
+                "scream",
+                "at",
+                "me"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "at",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "Please don’t scream at me.",
+              "example_zh": "請別對我吼叫。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v012",
+              "word": "scream",
+              "part_of_speech": "名",
+              "marked": "I heard a loud |scream| outside.",
+              "sentence": "I heard a loud scream outside.",
+              "sentence_chinese": "我聽見外面傳來一聲尖叫。",
+              "hint": "a loud 後面要接可數名詞，表示一聲尖叫。"
+            },
+            {
+              "id": "h2-3-u7-v012",
+              "word": "scream",
+              "part_of_speech": "動",
+              "marked": "Please don’t |scream| at your sister.",
+              "sentence": "Please don’t scream at your sister.",
+              "sentence_chinese": "請別對妹妹大吼。",
+              "hint": "don’t 後接原形動詞，表示不要做的動作。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v013",
+          "source": "課本 L7 13",
+          "files": [
+            "30"
+          ],
+          "examples": [
+            {
+              "en": "When my favorite band announced that they were coming to perform in my hometown, I felt dizzy with excitement.",
+              "translation": "最喜愛的樂團宣布要來家鄉表演時，我興奮得頭暈目眩。",
+              "source": "課本 L7 13"
+            }
+          ],
+          "note": "dizziness 是名詞，另字處理。",
+          "word": "dizzy",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "頭暈目眩的",
+              "en": "When my favorite band announced that they were coming to perform in my hometown, I felt dizzy with excitement.",
+              "translation": "最喜愛的樂團宣布要來家鄉表演時，我興奮得頭暈目眩。",
+              "source": "課本 L7 13",
+              "target": "dizzy",
+              "questions": [
+                {
+                  "en": "I felt |dizzy| after the ride.",
+                  "zh": "玩完遊樂設施後我覺得頭暈。",
+                  "hint": "felt 是連綴動詞，後面用形容詞描述我的狀態。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "頭暈目眩的",
+          "sentence": "When my favorite band announced that they were coming to perform in my hometown, I felt dizzy with excitement.",
+          "sentence_chinese": "最喜愛的樂團宣布要來家鄉表演時，我興奮得頭暈目眩。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f024",
+              "links": [
+                "h2-3-u7-v013"
+              ],
+              "source": "課本 L7 13，練習情境由 AI 編寫",
+              "display": "feel dizzy with excitement / anger / relief",
+              "zh": "因興奮、憤怒或如釋重負而暈眩",
+              "cue": "興奮得暈眩",
+              "en": "I feel dizzy with excitement.",
+              "translation": "我興奮得頭暈目眩。",
+              "frame": "I |.",
+              "tokens": [
+                "feel",
+                "dizzy",
+                "with",
+                "excitement"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "from",
+                "in",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [
+                [
+                  "from"
+                ]
+              ]
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v013",
+              "word": "dizzy",
+              "part_of_speech": "形",
+              "marked": "I felt |dizzy| after the ride.",
+              "sentence": "I felt dizzy after the ride.",
+              "sentence_chinese": "玩完遊樂設施後我覺得頭暈。",
+              "hint": "felt 是連綴動詞，後面用形容詞描述我的狀態。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v014",
+          "source": "課本 L7 14",
+          "files": [
+            "30"
+          ],
+          "examples": [
+            {
+              "en": "After Tina quit her job, she lived overseas in South America for a year to experience life in a different culture.",
+              "translation": "Tina 辭職後在南美洲生活了一年，體驗不同文化。",
+              "source": "課本 L7 14（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Many overseas students come to this university to study and make friends from all over the world.",
+              "translation": "許多海外學生來這所大學學習並結交世界各地的朋友。",
+              "source": "課本 L7 14（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "保留字尾 s。abroad 在課本中作副詞。",
+          "word": "overseas",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "在海外、到海外",
+              "en": "After Tina quit her job, she lived overseas in South America for a year to experience life in a different culture.",
+              "translation": "Tina 辭職後在南美洲生活了一年，體驗不同文化。",
+              "source": "課本 L7 14（裁切處由 AI 補寫）",
+              "target": "overseas",
+              "questions": [
+                {
+                  "en": "My cousins moved |overseas| last year.",
+                  "zh": "我的表兄妹去年搬到海外。",
+                  "hint": "修飾 moved，交代搬去哪裡。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "形",
+              "zh": "海外的",
+              "en": "Many overseas students come to this university to study and make friends from all over the world.",
+              "translation": "許多海外學生來這所大學學習並結交世界各地的朋友。",
+              "source": "課本 L7 14（裁切處由 AI 補寫）",
+              "target": "overseas",
+              "questions": [
+                {
+                  "en": "The shop takes |overseas| orders.",
+                  "zh": "這家店接受海外訂單。",
+                  "hint": "修飾 orders，說明是哪一類訂單。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "在海外、到海外；海外的",
+          "sentence": "After Tina quit her job, she lived overseas in South America for a year to experience life in a different culture.",
+          "sentence_chinese": "Tina 辭職後在南美洲生活了一年，體驗不同文化。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f025",
+              "links": [
+                "h2-3-u7-v014"
+              ],
+              "source": "課本 L7 14，練習情境由 AI 編寫",
+              "display": "live overseas",
+              "zh": "在海外生活",
+              "cue": "住在海外",
+              "en": "My cousins live overseas.",
+              "translation": "我的表兄妹住在海外。",
+              "frame": "My cousins |.",
+              "tokens": [
+                "live",
+                "overseas"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f026",
+              "links": [
+                "h2-3-u7-v014"
+              ],
+              "source": "課本 L7 14，練習情境由 AI 編寫",
+              "display": "overseas student",
+              "zh": "海外學生",
+              "cue": "海外學生",
+              "en": "He is an overseas student.",
+              "translation": "他是海外學生。",
+              "frame": "He is an |.",
+              "tokens": [
+                "overseas",
+                "student"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "副",
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v014",
+              "word": "overseas",
+              "part_of_speech": "副",
+              "marked": "My cousins moved |overseas| last year.",
+              "sentence": "My cousins moved overseas last year.",
+              "sentence_chinese": "我的表兄妹去年搬到海外。",
+              "hint": "修飾 moved，交代搬去哪裡。"
+            },
+            {
+              "id": "h2-3-u7-v014",
+              "word": "overseas",
+              "part_of_speech": "形",
+              "marked": "The shop takes |overseas| orders.",
+              "sentence": "The shop takes overseas orders.",
+              "sentence_chinese": "這家店接受海外訂單。",
+              "hint": "修飾 orders，說明是哪一類訂單。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v015",
+          "source": "課本 L7 15",
+          "files": [
+            "30",
+            "31"
+          ],
+          "examples": [
+            {
+              "en": "Kevin showed strong determination to improve his swimming skills by taking lessons every week and practicing hard in his free time.",
+              "translation": "Kevin 每週上課，並利用空閒時間努力練習，表現出提升游泳技巧的決心。",
+              "source": "課本 L7 15（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The meeting will determine when we can start hiring new workers.",
+              "translation": "這場會議將決定我們何時能開始招募新員工。",
+              "source": "課本 L7 15"
+            }
+          ],
+          "note": "determine 決定、影響、查明、測定。to V 只考拼圖。",
+          "word": "determination",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "決心",
+              "en": "Kevin showed strong determination to improve his swimming skills by taking lessons every week and practicing hard in his free time.",
+              "translation": "Kevin 每週上課，並利用空閒時間努力練習，表現出提升游泳技巧的決心。",
+              "source": "課本 L7 15（裁切處由 AI 補寫）",
+              "target": "determination",
+              "questions": [
+                {
+                  "en": "It takes |determination| to keep trying.",
+                  "zh": "持續嘗試需要決心。",
+                  "hint": "takes 後面接所需要的事物，這裡是抽象名詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "決心",
+          "sentence": "Kevin showed strong determination to improve his swimming skills by taking lessons every week and practicing hard in his free time.",
+          "sentence_chinese": "Kevin 每週上課，並利用空閒時間努力練習，表現出提升游泳技巧的決心。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f027",
+              "links": [
+                "h2-3-u7-v015"
+              ],
+              "source": "課本 L7 15，練習情境由 AI 編寫",
+              "display": "show determination to V",
+              "zh": "表現出做某事的決心",
+              "cue": "展現求勝的決心",
+              "en": "The players show determination to win.",
+              "translation": "選手們展現求勝的決心。",
+              "frame": "The players |.",
+              "tokens": [
+                "show",
+                "determination",
+                "to",
+                "win"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v015",
+              "word": "determination",
+              "part_of_speech": "名",
+              "marked": "It takes |determination| to keep trying.",
+              "sentence": "It takes determination to keep trying.",
+              "sentence_chinese": "持續嘗試需要決心。",
+              "hint": "takes 後面接所需要的事物，這裡是抽象名詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v016",
+          "source": "課本 L7 16",
+          "files": [
+            "31"
+          ],
+          "examples": [
+            {
+              "en": "Although we were losing at halftime, our teacher had faith in our ability to turn the game around and win.",
+              "translation": "儘管中場休息時落後，老師仍相信我們有能力扭轉局勢、贏得比賽。",
+              "source": "課本 L7 16"
+            },
+            {
+              "en": "At their wedding, Nick and Fiona promised to remain faithful to each other forever.",
+              "translation": "Nick 和 Fiona 在婚禮上承諾永遠忠於彼此。",
+              "source": "課本 L7 16"
+            }
+          ],
+          "note": "confidence、trust 只作近義提示。faithful 忠誠的。",
+          "word": "faith",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "信心、信任、信仰",
+              "en": "Although we were losing at halftime, our teacher had faith in our ability to turn the game around and win.",
+              "translation": "儘管中場休息時落後，老師仍相信我們有能力扭轉局勢、贏得比賽。",
+              "source": "課本 L7 16",
+              "target": "faith",
+              "questions": [
+                {
+                  "en": "I have |faith| in you.",
+                  "zh": "我對你有信心。",
+                  "hint": "是 have 的受詞，have faith in 表示信任。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "信心、信任、信仰",
+          "sentence": "Although we were losing at halftime, our teacher had faith in our ability to turn the game around and win.",
+          "sentence_chinese": "儘管中場休息時落後，老師仍相信我們有能力扭轉局勢、贏得比賽。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f028",
+              "links": [
+                "h2-3-u7-v016"
+              ],
+              "source": "課本 L7 16，練習情境由 AI 編寫",
+              "display": "have faith in …",
+              "zh": "對⋯⋯有信心",
+              "cue": "對自己有信心",
+              "en": "You should have faith in yourself.",
+              "translation": "你應該對自己有信心。",
+              "frame": "You should |.",
+              "tokens": [
+                "have",
+                "faith",
+                "in",
+                "yourself"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f029",
+              "links": [
+                "h2-3-u7-v016"
+              ],
+              "source": "課本 L7 16，練習情境由 AI 編寫",
+              "display": "remain faithful to sb.",
+              "zh": "對某人保持忠誠",
+              "cue": "忠於彼此",
+              "en": "They promised to remain faithful to each other.",
+              "translation": "他們承諾忠於彼此。",
+              "frame": "They promised to |.",
+              "tokens": [
+                "remain",
+                "faithful",
+                "to",
+                "each",
+                "other"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f051",
+              "links": [
+                "h2-3-u7-v016"
+              ],
+              "source": "AI A10，練習情境由 AI 編寫",
+              "display": "lose faith in …",
+              "zh": "對⋯失去信心",
+              "cue": "對團隊失去信心",
+              "en": "Don’t lose faith in your team.",
+              "translation": "別對你的團隊失去信心。",
+              "frame": "Don’t |.",
+              "tokens": [
+                "lose",
+                "faith",
+                "in",
+                "your",
+                "team"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "I never lost faith in my team.",
+              "example_zh": "我從沒對自己的隊伍失去信心。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v016",
+              "word": "faith",
+              "part_of_speech": "名",
+              "marked": "I have |faith| in you.",
+              "sentence": "I have faith in you.",
+              "sentence_chinese": "我對你有信心。",
+              "hint": "是 have 的受詞，have faith in 表示信任。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-v017",
+          "source": "課本 L7 17",
+          "files": [
+            "31"
+          ],
+          "examples": [
+            {
+              "en": "Harriet practices very hard to pursue her goal of becoming a successful dancer.",
+              "translation": "Harriet 努力練習，追求成為成功舞者的目標。",
+              "source": "課本 L7 17"
+            },
+            {
+              "en": "The police officers pursued the thief through the streets of the city until they caught him.",
+              "translation": "警員穿梭在城市的街道追捕小偷，直到抓到他為止。",
+              "source": "課本 L7 17（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Many young people are leaving this poor village in pursuit of a better job.",
+              "translation": "許多年輕人正離開這個貧窮的村莊，追求更好的工作機會。",
+              "source": "課本 L7 17"
+            }
+          ],
+          "note": "pursuit 是名詞，in pursuit of 前後都考。chase 是近義字。",
+          "word": "pursue",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "追求、從事、追逐、追捕",
+              "en": "Harriet practices very hard to pursue her goal of becoming a successful dancer.",
+              "translation": "Harriet 努力練習，追求成為成功舞者的目標。",
+              "source": "課本 L7 17",
+              "target": "pursue",
+              "questions": [
+                {
+                  "en": "She decided to |pursue| her dream.",
+                  "zh": "她決定追求自己的夢想。",
+                  "hint": "decided to 後接原形動詞，her dream 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "追求、從事、追逐、追捕",
+          "sentence": "Harriet practices very hard to pursue her goal of becoming a successful dancer.",
+          "sentence_chinese": "Harriet 努力練習，追求成為成功舞者的目標。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f030",
+              "links": [
+                "h2-3-u7-v017"
+              ],
+              "source": "課本 L7 17，練習情境由 AI 編寫",
+              "display": "pursue one’s / the goal of V-ing",
+              "zh": "追求做某事的目標",
+              "cue": "追求奪冠的目標",
+              "en": "We pursue the goal of winning the cup.",
+              "translation": "我們追求贏得獎盃的目標。",
+              "frame": "We | the cup.",
+              "tokens": [
+                "pursue",
+                "the",
+                "goal",
+                "of",
+                "winning"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f031",
+              "links": [
+                "h2-3-u7-v017"
+              ],
+              "source": "課本 L7 17，練習情境由 AI 編寫",
+              "display": "pursue a thief",
+              "zh": "追捕小偷",
+              "cue": "追捕小偷",
+              "en": "I saw the police pursue a thief.",
+              "translation": "我看見警方追捕一名小偷。",
+              "frame": "I saw the police |.",
+              "tokens": [
+                "pursue",
+                "a",
+                "thief"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f032",
+              "links": [
+                "h2-3-u7-v017"
+              ],
+              "source": "課本 L7 17，練習情境由 AI 編寫",
+              "display": "in pursuit of sth.",
+              "zh": "追求某事物",
+              "cue": "為了追求夢想",
+              "en": "She left home in pursuit of her dream.",
+              "translation": "她離家追求夢想。",
+              "frame": "She left home |.",
+              "tokens": [
+                "in",
+                "pursuit",
+                "of",
+                "her",
+                "dream"
+              ],
+              "prep": [
+                0,
+                2
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f052",
+              "links": [
+                "h2-3-u7-v017"
+              ],
+              "source": "AI A11，練習情境由 AI 編寫",
+              "display": "pursue a career in …",
+              "zh": "從事某領域的工作",
+              "cue": "以音樂為業",
+              "en": "She wants to pursue a career in music.",
+              "translation": "她想以音樂為業。",
+              "frame": "She wants to |.",
+              "tokens": [
+                "pursue",
+                "a",
+                "career",
+                "in",
+                "music"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "She wants to pursue a career in music.",
+              "example_zh": "她想以音樂為業。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u7-v017",
+              "word": "pursue",
+              "part_of_speech": "動",
+              "marked": "She decided to |pursue| her dream.",
+              "sentence": "She decided to pursue her dream.",
+              "sentence_chinese": "她決定追求自己的夢想。",
+              "hint": "decided to 後接原形動詞，her dream 是受詞。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h2-3-u7-p001",
+          "source": "課本 L7 P1",
+          "files": [
+            "32"
+          ],
+          "examples": [
+            {
+              "en": "Emily spends little time with her family because she has tons of work to do every day.",
+              "translation": "Emily 每天有很多工作要做，很少有時間與家人相處。",
+              "source": "課本 L7 P1"
+            }
+          ],
+          "note": "tons 用複數，可接複數可數名詞或不可數名詞。lots of、scores of、loads of 作旁註。",
+          "phrase": "tons of",
+          "chinese": "大量、許多",
+          "sentence": "Emily spends little time with her family because she has tons of work to do every day.",
+          "sentence_chinese": "Emily 每天有很多工作要做，很少有時間與家人相處。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f033",
+              "links": [
+                "h2-3-u7-p001"
+              ],
+              "source": "課本 L7 P1，練習情境由 AI 編寫",
+              "display": "tons of …",
+              "zh": "大量、許多",
+              "cue": "大量、許多",
+              "en": "We have tons of work to do.",
+              "translation": "我們有許多工作要做。",
+              "frame": "We have | work to do.",
+              "tokens": [
+                "tons",
+                "of"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-p002",
+          "source": "課本 L7 P2",
+          "files": [
+            "32"
+          ],
+          "examples": [
+            {
+              "en": "David looked for his lost phone all over the house but couldn’t find it.",
+              "translation": "David 在整間屋子找遺失的手機，卻找不到。",
+              "source": "課本 L7 P2"
+            }
+          ],
+          "note": "search for 供理解。",
+          "phrase": "look for",
+          "chinese": "尋找、盼望",
+          "sentence": "David looked for his lost phone all over the house but couldn’t find it.",
+          "sentence_chinese": "David 在整間屋子找遺失的手機，卻找不到。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f034",
+              "links": [
+                "h2-3-u7-p002"
+              ],
+              "source": "課本 L7 P2，練習情境由 AI 編寫",
+              "display": "look for …",
+              "zh": "尋找、盼望",
+              "cue": "尋找",
+              "en": "Help me look for my keys.",
+              "translation": "幫我找鑰匙。",
+              "frame": "Help me | my keys.",
+              "tokens": [
+                "look",
+                "for"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-p003",
+          "source": "課本 L7 P3",
+          "files": [
+            "32"
+          ],
+          "examples": [
+            {
+              "en": "Joe makes a living by working as a cook in an Italian restaurant.",
+              "translation": "Joe 靠在義大利餐廳當廚師謀生。",
+              "source": "課本 L7 P3（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "phrase": "make a living",
+          "chinese": "謀生",
+          "sentence": "Joe makes a living by working as a cook in an Italian restaurant.",
+          "sentence_chinese": "Joe 靠在義大利餐廳當廚師謀生。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f035",
+              "links": [
+                "h2-3-u7-p003"
+              ],
+              "source": "課本 L7 P3，練習情境由 AI 編寫",
+              "display": "make a living",
+              "zh": "謀生",
+              "cue": "謀生",
+              "en": "How do you make a living?",
+              "translation": "你靠什麼謀生？",
+              "frame": "How do you |?",
+              "tokens": [
+                "make",
+                "a",
+                "living"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f036",
+              "links": [
+                "h2-3-u7-p003"
+              ],
+              "source": "課本 L7 P3，練習情境由 AI 編寫",
+              "display": "make a good / decent living",
+              "zh": "收入不錯、過著體面的生活",
+              "cue": "過著富足的生活",
+              "en": "They make a good living as cooks.",
+              "translation": "他們當廚師，收入不錯。",
+              "frame": "They | as cooks.",
+              "tokens": [
+                "make",
+                "a",
+                "good",
+                "living"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f037",
+              "links": [
+                "h2-3-u7-p003"
+              ],
+              "source": "課本 L7 P3，練習情境由 AI 編寫",
+              "display": "make a living by V-ing",
+              "zh": "靠做某事謀生",
+              "cue": "靠教書謀生",
+              "en": "I make a living by teaching.",
+              "translation": "我靠教書謀生。",
+              "frame": "I |.",
+              "tokens": [
+                "make",
+                "a",
+                "living",
+                "by",
+                "teaching"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "by",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-p004",
+          "source": "課本 L7 P4",
+          "files": [
+            "32"
+          ],
+          "examples": [
+            {
+              "en": "Betsy is really looking forward to her first trip to Europe this summer.",
+              "translation": "Betsy 非常期待今年夏天首次到歐洲旅行。",
+              "source": "課本 L7 P4"
+            }
+          ],
+          "note": "to 為介系詞。",
+          "phrase": "look forward to",
+          "chinese": "期待",
+          "sentence": "Betsy is really looking forward to her first trip to Europe this summer.",
+          "sentence_chinese": "Betsy 非常期待今年夏天首次到歐洲旅行。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f038",
+              "links": [
+                "h2-3-u7-p004"
+              ],
+              "source": "課本 L7 P4，練習情境由 AI 編寫",
+              "display": "look forward to N / V-ing",
+              "zh": "期待某事或做某事",
+              "cue": "期待",
+              "en": "I look forward to seeing you.",
+              "translation": "我期待見到你。",
+              "frame": "I | seeing you.",
+              "tokens": [
+                "look",
+                "forward",
+                "to"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-p005",
+          "source": "課本 L7 P5",
+          "files": [
+            "32",
+            "33"
+          ],
+          "examples": [
+            {
+              "en": "During the movie, I was carried away by the touching love story between the two main characters.",
+              "translation": "看電影時，我陶醉於兩位主角之間感人的愛情故事。",
+              "source": "課本 L7 P5"
+            },
+            {
+              "en": "While Sam was watching the basketball game, he got carried away and cheered louder than everyone else in the gymnasium.",
+              "translation": "Sam 看籃球賽時激動得無法自持，歡呼聲比體育館裡其他人都大。",
+              "source": "課本 L7 P5"
+            }
+          ],
+          "note": "只挖 by，不挖 away。",
+          "phrase": "be/get carried away",
+          "chinese": "陶醉、激動得無法自持",
+          "sentence": "During the movie, I was carried away by the touching love story between the two main characters.",
+          "sentence_chinese": "看電影時，我陶醉於兩位主角之間感人的愛情故事。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f039",
+              "links": [
+                "h2-3-u7-p005"
+              ],
+              "source": "課本 L7 P5，練習情境由 AI 編寫",
+              "display": "be / get carried away",
+              "zh": "陶醉、得意忘形",
+              "cue": "激動得忘形",
+              "en": "Don’t get carried away!",
+              "translation": "別得意忘形！",
+              "frame": "Don’t |!",
+              "tokens": [
+                "get",
+                "carried",
+                "away"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u7-f040",
+              "links": [
+                "h2-3-u7-p005"
+              ],
+              "source": "課本 L7 P5，練習情境由 AI 編寫",
+              "display": "be carried away by …",
+              "zh": "陶醉於⋯⋯",
+              "cue": "陶醉於音樂",
+              "en": "It’s easy to be carried away by music.",
+              "translation": "人很容易陶醉在音樂中。",
+              "frame": "It’s easy to |.",
+              "tokens": [
+                "be",
+                "carried",
+                "away",
+                "by",
+                "music"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "by",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ],
+          "accepted_forms": [
+            "be carried away",
+            "get carried away"
+          ],
+          "spoken": "be carried away"
+        },
+        {
+          "id": "h2-3-u7-p006",
+          "source": "課本 L7 P6",
+          "files": [
+            "33"
+          ],
+          "examples": [
+            {
+              "en": "The athlete’s victory at the swim meet came out of many months of hard work.",
+              "translation": "這名運動員在游泳比賽中的勝利來自多個月的辛苦訓練。",
+              "source": "課本 L7 P6"
+            }
+          ],
+          "note": "out of 作一組。come from 作近義提示。",
+          "phrase": "come out of",
+          "chinese": "由⋯⋯產生",
+          "sentence": "The athlete’s victory at the swim meet came out of many months of hard work.",
+          "sentence_chinese": "這名運動員在游泳比賽中的勝利來自多個月的辛苦訓練。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f041",
+              "links": [
+                "h2-3-u7-p006"
+              ],
+              "source": "課本 L7 P6，練習情境由 AI 編寫",
+              "display": "come out of …",
+              "zh": "由⋯⋯產生",
+              "cue": "由⋯⋯產生",
+              "en": "Good ideas can come out of a simple question.",
+              "translation": "好點子可以來自一個簡單的問題。",
+              "frame": "Good ideas can | a simple question.",
+              "tokens": [
+                "come",
+                "out of"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "out of",
+                "from",
+                "in",
+                "of",
+                "to",
+                "with"
+              ],
+              "alternatives": [
+                [
+                  "from"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u7-p007",
+          "source": "課本 L7 P7",
+          "files": [
+            "33"
+          ],
+          "examples": [
+            {
+              "en": "As soon as the rain stopped, the children rushed outside to play in the sunny park.",
+              "translation": "雨一停，孩子們就衝到外面，在陽光下的公園玩耍。",
+              "source": "課本 L7 P7（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "此處引導時間副詞子句。",
+          "phrase": "as soon as",
+          "chinese": "一⋯⋯就⋯⋯",
+          "sentence": "As soon as the rain stopped, the children rushed outside to play in the sunny park.",
+          "sentence_chinese": "雨一停，孩子們就衝到外面，在陽光下的公園玩耍。",
+          "patterns": [
+            {
+              "id": "h2-3-u7-f042",
+              "links": [
+                "h2-3-u7-p007"
+              ],
+              "source": "課本 L7 P7，練習情境由 AI 編寫",
+              "display": "as soon as",
+              "zh": "一⋯⋯就⋯⋯",
+              "cue": "一⋯⋯就⋯⋯",
+              "en": "Call me as soon as you get home.",
+              "translation": "你一到家就打給我。",
+              "frame": "Call me | you get home.",
+              "tokens": [
+                "as",
+                "soon",
+                "as"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {
+            "pattern": "moment _ triumph",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "勝利時刻",
+            "en": "It was our moment of triumph.",
+            "tr": "那是我們的勝利時刻。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "a triumph _ fear",
+            "groups": [
+              [
+                "over"
+              ]
+            ],
+            "zh": "戰勝恐懼",
+            "en": "It was a triumph over fear.",
+            "tr": "那是一次戰勝恐懼的勝利。",
+            "bank": [
+              "over",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ triumph",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "得意地",
+            "en": "He smiled in triumph.",
+            "tr": "他得意地笑了。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "apply _ the job",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "申請工作",
+            "en": "I want to apply for the job.",
+            "tr": "我想申請這份工作。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "letter _ application",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "申請信",
+            "en": "Please send a letter of application.",
+            "tr": "請寄一封申請信。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "applicant _ the job",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "職位的申請人",
+            "en": "She is an applicant for the job.",
+            "tr": "她是這份工作的申請人。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ bare feet",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "赤腳",
+            "en": "He ran outside in bare feet.",
+            "tr": "他光著腳跑到外面。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "be invaluable _ me",
+            "groups": [
+              [
+                "to"
+              ],
+              [
+                "for"
+              ]
+            ],
+            "zh": "對我非常寶貴",
+            "en": "Your help will be invaluable to me.",
+            "tr": "你的幫忙對我將非常寶貴。",
+            "bank": [
+              "to",
+              "for",
+              "in",
+              "of",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "discourage me _ quitting",
+            "groups": [
+              [
+                "from"
+              ]
+            ],
+            "zh": "勸阻我放棄",
+            "en": "My friends discourage me from quitting.",
+            "tr": "朋友們勸我別放棄。",
+            "bank": [
+              "from",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "receive a letter _ her",
+            "groups": [
+              [
+                "from"
+              ]
+            ],
+            "zh": "收到她的信",
+            "en": "Did you receive a letter from her?",
+            "tr": "你收到她的信了嗎？",
+            "bank": [
+              "from",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "dazzle us _ magic",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "用魔術讓觀眾驚嘆",
+            "en": "He can dazzle us with magic.",
+            "tr": "他能用魔術讓我們驚嘆。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "potential _ growth",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "成長的潛力",
+            "en": "The team has potential for growth.",
+            "tr": "這支隊伍有成長的潛力。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "a scream _ delight",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "歡樂的尖叫聲",
+            "en": "She gave a scream of delight.",
+            "tr": "她高興地尖叫了一聲。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "scream _ terror",
+            "groups": [
+              [
+                "in"
+              ],
+              [
+                "with"
+              ]
+            ],
+            "zh": "驚恐地尖叫",
+            "en": "The loud noise made me scream in terror.",
+            "tr": "那聲巨響讓我驚恐地尖叫。",
+            "bank": [
+              "in",
+              "with",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "feel dizzy _ excitement",
+            "groups": [
+              [
+                "with"
+              ],
+              [
+                "from"
+              ]
+            ],
+            "zh": "興奮得暈眩",
+            "en": "I feel dizzy with excitement.",
+            "tr": "我興奮得頭暈目眩。",
+            "bank": [
+              "with",
+              "from",
+              "in",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "have faith _ yourself",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "對自己有信心",
+            "en": "You should have faith in yourself.",
+            "tr": "你應該對自己有信心。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "remain faithful _ each other",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "忠於彼此",
+            "en": "They promised to remain faithful to each other.",
+            "tr": "他們承諾忠於彼此。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "pursue the goal _ winning",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "追求奪冠的目標",
+            "en": "We pursue the goal of winning the cup.",
+            "tr": "我們追求贏得獎盃的目標。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ pursuit _ her dream",
+            "groups": [
+              [
+                "in",
+                "of"
+              ]
+            ],
+            "zh": "為了追求夢想",
+            "en": "She left home in pursuit of her dream.",
+            "tr": "她離家追求夢想。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "tons _",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "大量、許多",
+            "en": "We have tons of work to do.",
+            "tr": "我們有許多工作要做。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "look _",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "尋找",
+            "en": "Help me look for my keys.",
+            "tr": "幫我找鑰匙。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "make a living _ teaching",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "靠教書謀生",
+            "en": "I make a living by teaching.",
+            "tr": "我靠教書謀生。",
+            "bank": [
+              "by",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "look forward _",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "期待",
+            "en": "I look forward to seeing you.",
+            "tr": "我期待見到你。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "be carried away _ music",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "陶醉於音樂",
+            "en": "It’s easy to be carried away by music.",
+            "tr": "人很容易陶醉在音樂中。",
+            "bank": [
+              "by",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "come _",
+            "groups": [
+              [
+                "out of"
+              ],
+              [
+                "from"
+              ]
+            ],
+            "zh": "由⋯⋯產生",
+            "en": "Good ideas can come out of a simple question.",
+            "tr": "好點子可以來自一個簡單的問題。",
+            "bank": [
+              "out of",
+              "from",
+              "in",
+              "of",
+              "to",
+              "with"
+            ]
+          },
+          {
+            "pattern": "apply _ a school",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "向學校提出申請",
+            "en": "I plan to apply to a school in Taipei.",
+            "tr": "我打算向臺北的一所學校提出申請。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "apply this rule _ the problem",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "把規則用在這裡",
+            "en": "We can apply this rule to the problem.",
+            "tr": "我們能把這條規則用在這個問題上。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "apply _ everyone",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "適用於每個人",
+            "en": "These rules apply to everyone.",
+            "tr": "這些規則適用於每個人。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "words _ encouragement",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "鼓勵的話",
+            "en": "Her words of encouragement helped me.",
+            "tr": "她鼓勵的話幫了我。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "scream _ me",
+            "groups": [
+              [
+                "at"
+              ]
+            ],
+            "zh": "對我吼叫",
+            "en": "Please don’t scream at me.",
+            "tr": "請別對我吼叫。",
+            "bank": [
+              "at",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "lose faith _ your team",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "對團隊失去信心",
+            "en": "Don’t lose faith in your team.",
+            "tr": "別對你的團隊失去信心。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "pursue a career _ music",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "以音樂為業",
+            "en": "She wants to pursue a career in music.",
+            "tr": "她想以音樂為業。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ]
+      ],
+      "puzzles": [
+        {
+          "id": "h2-3-u7-f001",
+          "tokens": [
+            "moment",
+            "of",
+            "triumph"
+          ],
+          "x": [
+            "moment of triumph",
+            "勝利時刻",
+            "It was our |.",
+            "那是我們的勝利時刻。"
+          ],
+          "orders": [
+            "moment of triumph"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f002",
+          "tokens": [
+            "a",
+            "triumph",
+            "over",
+            "fear"
+          ],
+          "x": [
+            "a triumph over fear",
+            "戰勝⋯⋯",
+            "It was |.",
+            "那是一次戰勝恐懼的勝利。"
+          ],
+          "orders": [
+            "a triumph over fear"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f003",
+          "tokens": [
+            "in",
+            "triumph"
+          ],
+          "x": [
+            "in triumph",
+            "得意地",
+            "He smiled |.",
+            "他得意地笑了。"
+          ],
+          "orders": [
+            "in triumph"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f004",
+          "tokens": [
+            "apply",
+            "for",
+            "the",
+            "job"
+          ],
+          "x": [
+            "apply for the job",
+            "申請某事物",
+            "I want to |.",
+            "我想申請這份工作。"
+          ],
+          "orders": [
+            "apply for the job"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f005",
+          "tokens": [
+            "letter",
+            "of",
+            "application"
+          ],
+          "x": [
+            "letter of application",
+            "申請信",
+            "Please send a |.",
+            "請寄一封申請信。"
+          ],
+          "orders": [
+            "letter of application"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f006",
+          "tokens": [
+            "fill",
+            "out",
+            "an",
+            "application"
+          ],
+          "x": [
+            "fill out an application",
+            "填寫申請書",
+            "Please |.",
+            "請填寫一份申請書。"
+          ],
+          "orders": [
+            "fill out an application"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f007",
+          "tokens": [
+            "applicant",
+            "for",
+            "the",
+            "job"
+          ],
+          "x": [
+            "applicant for the job",
+            "某事物的申請人",
+            "She is an |.",
+            "她是這份工作的申請人。"
+          ],
+          "orders": [
+            "applicant for the job"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f008",
+          "tokens": [
+            "play",
+            "an",
+            "instrument"
+          ],
+          "x": [
+            "play an instrument",
+            "演奏樂器",
+            "Can you |?",
+            "你會演奏樂器嗎？"
+          ],
+          "orders": [
+            "play an instrument"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f009",
+          "tokens": [
+            "scientific",
+            "instrument"
+          ],
+          "x": [
+            "scientific instrument",
+            "科學儀器",
+            "This is a |.",
+            "這是一件科學儀器。"
+          ],
+          "orders": [
+            "scientific instrument"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f010",
+          "tokens": [
+            "barely",
+            "believe"
+          ],
+          "x": [
+            "barely believe",
+            "幾乎不敢相信",
+            "I could | my eyes.",
+            "我幾乎不敢相信自己的眼睛。"
+          ],
+          "orders": [
+            "barely believe"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f011",
+          "tokens": [
+            "in",
+            "bare",
+            "feet"
+          ],
+          "x": [
+            "in bare feet",
+            "赤腳",
+            "He ran outside |.",
+            "他光著腳跑到外面。"
+          ],
+          "orders": [
+            "in bare feet"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f012",
+          "tokens": [
+            "be",
+            "invaluable",
+            "to",
+            "me"
+          ],
+          "x": [
+            "be invaluable to me",
+            "對某人非常寶貴",
+            "Your help will |.",
+            "你的幫忙對我將非常寶貴。"
+          ],
+          "orders": [
+            "be invaluable to me"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f013",
+          "tokens": [
+            "encourage",
+            "me",
+            "to",
+            "try"
+          ],
+          "x": [
+            "encourage me to try",
+            "鼓勵某人做某事",
+            "They | new things.",
+            "他們鼓勵我嘗試新事物。"
+          ],
+          "orders": [
+            "encourage me to try"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f014",
+          "tokens": [
+            "discourage",
+            "me",
+            "from",
+            "quitting"
+          ],
+          "x": [
+            "discourage me from quitting",
+            "勸阻某人做某事",
+            "My friends |.",
+            "朋友們勸我別放棄。"
+          ],
+          "orders": [
+            "discourage me from quitting"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f015",
+          "tokens": [
+            "classical",
+            "concert"
+          ],
+          "x": [
+            "classical concert",
+            "古典音樂會",
+            "We went to a |.",
+            "我們去聽了一場古典音樂會。"
+          ],
+          "orders": [
+            "classical concert"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f016",
+          "tokens": [
+            "receive",
+            "a",
+            "letter",
+            "from",
+            "her"
+          ],
+          "x": [
+            "receive a letter from her",
+            "從某人那裡收到某物",
+            "Did you |?",
+            "你收到她的信了嗎？"
+          ],
+          "orders": [
+            "receive a letter from her"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f017",
+          "tokens": [
+            "dazzle",
+            "us",
+            "with",
+            "magic"
+          ],
+          "x": [
+            "dazzle us with magic",
+            "以某事讓某人驚嘆",
+            "He can |.",
+            "他能用魔術讓我們驚嘆。"
+          ],
+          "orders": [
+            "dazzle us with magic"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f018",
+          "tokens": [
+            "reach",
+            "your",
+            "full",
+            "potential"
+          ],
+          "x": [
+            "reach your full potential",
+            "發揮全部潛力",
+            "You can |.",
+            "你能發揮全部潛力。"
+          ],
+          "orders": [
+            "reach your full potential"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f019",
+          "tokens": [
+            "potential",
+            "for",
+            "growth"
+          ],
+          "x": [
+            "potential for growth",
+            "某事的可能性",
+            "The team has |.",
+            "這支隊伍有成長的潛力。"
+          ],
+          "orders": [
+            "potential for growth"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f020",
+          "tokens": [
+            "potential",
+            "danger"
+          ],
+          "x": [
+            "potential danger",
+            "潛在危險",
+            "We saw a |.",
+            "我們發現一個潛在危險。"
+          ],
+          "orders": [
+            "potential danger"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f021",
+          "tokens": [
+            "a",
+            "scream",
+            "of",
+            "delight"
+          ],
+          "x": [
+            "a scream of delight",
+            "歡樂、痛苦或恐懼的尖叫聲",
+            "She gave |.",
+            "她高興地尖叫了一聲。"
+          ],
+          "orders": [
+            "a scream of delight"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f022",
+          "tokens": [
+            "let",
+            "out",
+            "a",
+            "scream"
+          ],
+          "x": [
+            "let out a scream",
+            "發出（刺耳的）尖叫聲",
+            "I heard him |.",
+            "我聽見他發出尖叫聲。"
+          ],
+          "orders": [
+            "let out a scream"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f023",
+          "tokens": [
+            "scream",
+            "in",
+            "terror"
+          ],
+          "x": [
+            "scream in terror",
+            "驚恐地或痛苦地尖叫",
+            "The loud noise made me |.",
+            "那聲巨響讓我驚恐地尖叫。"
+          ],
+          "orders": [
+            "scream in terror"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f024",
+          "tokens": [
+            "feel",
+            "dizzy",
+            "with",
+            "excitement"
+          ],
+          "x": [
+            "feel dizzy with excitement",
+            "因興奮、憤怒或如釋重負而暈眩",
+            "I |.",
+            "我興奮得頭暈目眩。"
+          ],
+          "orders": [
+            "feel dizzy with excitement"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f025",
+          "tokens": [
+            "live",
+            "overseas"
+          ],
+          "x": [
+            "live overseas",
+            "在海外生活",
+            "My cousins |.",
+            "我的表兄妹住在海外。"
+          ],
+          "orders": [
+            "live overseas"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f026",
+          "tokens": [
+            "overseas",
+            "student"
+          ],
+          "x": [
+            "overseas student",
+            "海外學生",
+            "He is an |.",
+            "他是海外學生。"
+          ],
+          "orders": [
+            "overseas student"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f027",
+          "tokens": [
+            "show",
+            "determination",
+            "to",
+            "win"
+          ],
+          "x": [
+            "show determination to win",
+            "表現出做某事的決心",
+            "The players |.",
+            "選手們展現求勝的決心。"
+          ],
+          "orders": [
+            "show determination to win"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f028",
+          "tokens": [
+            "have",
+            "faith",
+            "in",
+            "yourself"
+          ],
+          "x": [
+            "have faith in yourself",
+            "對⋯⋯有信心",
+            "You should |.",
+            "你應該對自己有信心。"
+          ],
+          "orders": [
+            "have faith in yourself"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f029",
+          "tokens": [
+            "remain",
+            "faithful",
+            "to",
+            "each",
+            "other"
+          ],
+          "x": [
+            "remain faithful to each other",
+            "對某人保持忠誠",
+            "They promised to |.",
+            "他們承諾忠於彼此。"
+          ],
+          "orders": [
+            "remain faithful to each other"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f030",
+          "tokens": [
+            "pursue",
+            "the",
+            "goal",
+            "of",
+            "winning"
+          ],
+          "x": [
+            "pursue the goal of winning",
+            "追求做某事的目標",
+            "We | the cup.",
+            "我們追求贏得獎盃的目標。"
+          ],
+          "orders": [
+            "pursue the goal of winning"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f031",
+          "tokens": [
+            "pursue",
+            "a",
+            "thief"
+          ],
+          "x": [
+            "pursue a thief",
+            "追捕小偷",
+            "I saw the police |.",
+            "我看見警方追捕一名小偷。"
+          ],
+          "orders": [
+            "pursue a thief"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f032",
+          "tokens": [
+            "in",
+            "pursuit",
+            "of",
+            "her",
+            "dream"
+          ],
+          "x": [
+            "in pursuit of her dream",
+            "追求某事物",
+            "She left home |.",
+            "她離家追求夢想。"
+          ],
+          "orders": [
+            "in pursuit of her dream"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f033",
+          "tokens": [
+            "tons",
+            "of"
+          ],
+          "x": [
+            "tons of",
+            "大量、許多",
+            "We have | work to do.",
+            "我們有許多工作要做。"
+          ],
+          "orders": [
+            "tons of"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f034",
+          "tokens": [
+            "look",
+            "for"
+          ],
+          "x": [
+            "look for",
+            "尋找、盼望",
+            "Help me | my keys.",
+            "幫我找鑰匙。"
+          ],
+          "orders": [
+            "look for"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f035",
+          "tokens": [
+            "make",
+            "a",
+            "living"
+          ],
+          "x": [
+            "make a living",
+            "謀生",
+            "How do you |?",
+            "你靠什麼謀生？"
+          ],
+          "orders": [
+            "make a living"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f036",
+          "tokens": [
+            "make",
+            "a",
+            "good",
+            "living"
+          ],
+          "x": [
+            "make a good living",
+            "收入不錯、過著體面的生活",
+            "They | as cooks.",
+            "他們當廚師，收入不錯。"
+          ],
+          "orders": [
+            "make a good living"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f037",
+          "tokens": [
+            "make",
+            "a",
+            "living",
+            "by",
+            "teaching"
+          ],
+          "x": [
+            "make a living by teaching",
+            "靠做某事謀生",
+            "I |.",
+            "我靠教書謀生。"
+          ],
+          "orders": [
+            "make a living by teaching"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f038",
+          "tokens": [
+            "look",
+            "forward",
+            "to"
+          ],
+          "x": [
+            "look forward to",
+            "期待某事或做某事",
+            "I | seeing you.",
+            "我期待見到你。"
+          ],
+          "orders": [
+            "look forward to"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f039",
+          "tokens": [
+            "get",
+            "carried",
+            "away"
+          ],
+          "x": [
+            "get carried away",
+            "陶醉、得意忘形",
+            "Don’t |!",
+            "別得意忘形！"
+          ],
+          "orders": [
+            "get carried away"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f040",
+          "tokens": [
+            "be",
+            "carried",
+            "away",
+            "by",
+            "music"
+          ],
+          "x": [
+            "be carried away by music",
+            "陶醉於⋯⋯",
+            "It’s easy to |.",
+            "人很容易陶醉在音樂中。"
+          ],
+          "orders": [
+            "be carried away by music"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f041",
+          "tokens": [
+            "come",
+            "out of"
+          ],
+          "x": [
+            "come out of",
+            "由⋯⋯產生",
+            "Good ideas can | a simple question.",
+            "好點子可以來自一個簡單的問題。"
+          ],
+          "orders": [
+            "come out of"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f042",
+          "tokens": [
+            "as",
+            "soon",
+            "as"
+          ],
+          "x": [
+            "as soon as",
+            "一⋯⋯就⋯⋯",
+            "Call me | you get home.",
+            "你一到家就打給我。"
+          ],
+          "orders": [
+            "as soon as"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f043",
+          "tokens": [
+            "apply",
+            "to",
+            "a",
+            "school"
+          ],
+          "x": [
+            "apply to a school",
+            "向學校提出申請",
+            "I plan to | in Taipei.",
+            "我打算向臺北的一所學校提出申請。"
+          ],
+          "orders": [
+            "apply to a school"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f044",
+          "tokens": [
+            "apply",
+            "this",
+            "rule",
+            "to",
+            "the",
+            "problem"
+          ],
+          "x": [
+            "apply this rule to the problem",
+            "把 A 運用到 B",
+            "We can |.",
+            "我們能把這條規則用在這個問題上。"
+          ],
+          "orders": [
+            "apply this rule to the problem"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f045",
+          "tokens": [
+            "apply",
+            "to",
+            "everyone"
+          ],
+          "x": [
+            "apply to everyone",
+            "適用於某人或某事",
+            "These rules |.",
+            "這些規則適用於每個人。"
+          ],
+          "orders": [
+            "apply to everyone"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f046",
+          "tokens": [
+            "words",
+            "of",
+            "encouragement"
+          ],
+          "x": [
+            "words of encouragement",
+            "鼓勵的話",
+            "Her | helped me.",
+            "她鼓勵的話幫了我。"
+          ],
+          "orders": [
+            "words of encouragement"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f047",
+          "tokens": [
+            "give",
+            "a",
+            "concert"
+          ],
+          "x": [
+            "give a concert",
+            "舉辦音樂會",
+            "We will | next week.",
+            "我們下週將舉辦音樂會。"
+          ],
+          "orders": [
+            "give a concert"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f048",
+          "tokens": [
+            "be",
+            "well",
+            "received"
+          ],
+          "x": [
+            "be well received",
+            "廣受好評",
+            "I think the song will |.",
+            "我覺得這首歌會廣受好評。"
+          ],
+          "orders": [
+            "be well received"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f049",
+          "tokens": [
+            "have",
+            "the",
+            "potential",
+            "to",
+            "be"
+          ],
+          "x": [
+            "have the potential to be",
+            "有潛力做某事",
+            "You | a great leader.",
+            "你有潛力成為出色的領導者。"
+          ],
+          "orders": [
+            "have the potential to be"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f050",
+          "tokens": [
+            "scream",
+            "at",
+            "me"
+          ],
+          "x": [
+            "scream at me",
+            "對某人吼叫",
+            "Please don’t |.",
+            "請別對我吼叫。"
+          ],
+          "orders": [
+            "scream at me"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f051",
+          "tokens": [
+            "lose",
+            "faith",
+            "in",
+            "your",
+            "team"
+          ],
+          "x": [
+            "lose faith in your team",
+            "對⋯失去信心",
+            "Don’t |.",
+            "別對你的團隊失去信心。"
+          ],
+          "orders": [
+            "lose faith in your team"
+          ]
+        },
+        {
+          "id": "h2-3-u7-f052",
+          "tokens": [
+            "pursue",
+            "a",
+            "career",
+            "in",
+            "music"
+          ],
+          "x": [
+            "pursue a career in music",
+            "從事某領域的工作",
+            "She wants to |.",
+            "她想以音樂為業。"
+          ],
+          "orders": [
+            "pursue a career in music"
+          ]
+        }
+      ],
+      "grammar": {
+        "quiz": [
+          {
+            "id": "h2-3-u7-q001",
+            "question": "Mia had her violin ______ before the concert.",
+            "options": [
+              "A. repair",
+              "B. to repair",
+              "C. repaired",
+              "D. repairs"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "小提琴是被修理的物品，had 後用過去分詞。",
+            "sentence_chinese": "音樂會前米雅請人修了小提琴。"
+          },
+          {
+            "id": "h2-3-u7-q002",
+            "question": "Dad had the mechanic ______ both brakes.",
+            "options": [
+              "A. checks",
+              "B. check",
+              "C. checked",
+              "D. to check"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "技師親自檢查，have 加人後接原形。",
+            "sentence_chinese": "爸爸請技師檢查兩個煞車。"
+          },
+          {
+            "id": "h2-3-u7-q003",
+            "question": "We had our names ______ on the tickets.",
+            "options": [
+              "A. printing",
+              "B. print",
+              "C. printed",
+              "D. to print"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "名字被印上去，用過去分詞。",
+            "sentence_chinese": "我們請人把名字印在票上。"
+          },
+          {
+            "id": "h2-3-u7-q004",
+            "question": "The director made us ______ the last line.",
+            "options": [
+              "A. to repeat",
+              "B. repeated",
+              "C. repeating",
+              "D. repeat"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "我們主動說台詞，make 後不加 to。",
+            "sentence_chinese": "導演要我們重說最後一句。"
+          },
+          {
+            "id": "h2-3-u7-q005",
+            "question": "I spoke slowly to make myself ______ by the visitors.",
+            "options": [
+              "A. understood",
+              "B. understanding",
+              "C. understand",
+              "D. to understand"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "by the visitors 表示我是被理解的一方。",
+            "sentence_chinese": "我放慢語速，好讓訪客聽懂我說的話。"
+          },
+          {
+            "id": "h2-3-u7-q006",
+            "question": "Please let the children ______ their own instruments.",
+            "options": [
+              "A. chosen",
+              "B. to choose",
+              "C. choose",
+              "D. choosing"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "孩子主動選擇，let 加人後接原形。",
+            "sentence_chinese": "請讓孩子自己選樂器。"
+          },
+          {
+            "id": "h2-3-u7-q007",
+            "question": "Do not let your password ______ by strangers.",
+            "options": [
+              "A. seen",
+              "B. seeing",
+              "C. to be seen",
+              "D. be seen"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "密碼被看見，let 的被動補語要保留 be。",
+            "sentence_chinese": "別讓陌生人看到你的密碼。"
+          },
+          {
+            "id": "h2-3-u7-q008",
+            "question": "How did you get your brother ______ the band?",
+            "options": [
+              "A. joins",
+              "B. join",
+              "C. joined",
+              "D. to join"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "弟弟主動加入，get 加人再接不定詞。",
+            "sentence_chinese": "你怎麼說服弟弟加入樂團的？"
+          },
+          {
+            "id": "h2-3-u7-q009",
+            "question": "I need to get this form ______ by Friday.",
+            "options": [
+              "A. signed",
+              "B. signs",
+              "C. to sign",
+              "D. sign"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "表格接受簽署，get 加物再接過去分詞。",
+            "sentence_chinese": "我得在星期五前找人簽好這張表。"
+          },
+          {
+            "id": "h2-3-u7-q010",
+            "question": "Our coach had each player ______ down a goal.",
+            "options": [
+              "A. wrote",
+              "B. write",
+              "C. written",
+              "D. to write"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "球員自己寫，had 是使役動詞，後接原形。",
+            "sentence_chinese": "教練請每位球員寫下一個目標。"
+          },
+          {
+            "id": "h2-3-u7-q011",
+            "question": "Ada had a new house ______ for her family.",
+            "options": [
+              "A. built",
+              "B. build",
+              "C. to build",
+              "D. building"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "房子被建造，build 的過去分詞是 built。",
+            "sentence_chinese": "艾達請人為家人蓋了新房子。"
+          },
+          {
+            "id": "h2-3-u7-q012",
+            "question": "The loud noise made the baby ______.",
+            "options": [
+              "A. crying",
+              "B. to cry",
+              "C. cry",
+              "D. cried"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "嬰兒發出哭聲，主動補語用原形。",
+            "sentence_chinese": "巨響把寶寶嚇哭了。"
+          },
+          {
+            "id": "h2-3-u7-q013",
+            "question": "The singer used a microphone to make her voice ______ above the crowd.",
+            "options": [
+              "A. to hear",
+              "B. hear",
+              "C. heard",
+              "D. hearing"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "聲音被聽見，用 hear 的過去分詞。",
+            "sentence_chinese": "歌手用麥克風讓人群聽見她的歌聲。"
+          },
+          {
+            "id": "h2-3-u7-q014",
+            "question": "Will you let the old chairs ______ away by the workers?",
+            "options": [
+              "A. take",
+              "B. be taken",
+              "C. to be taken",
+              "D. taken"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "椅子被搬走，let 後用 be 加過去分詞。",
+            "sentence_chinese": "你願意讓工人搬走舊椅子嗎？"
+          },
+          {
+            "id": "h2-3-u7-q015",
+            "question": "We got a local artist ______ the stage wall.",
+            "options": [
+              "A. paint",
+              "B. paints",
+              "C. to paint",
+              "D. painted"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "藝術家執行彩繪，get 後要用 to 加原形。",
+            "sentence_chinese": "我們請到當地藝術家彩繪舞台牆面。"
+          },
+          {
+            "id": "h2-3-u7-q016",
+            "question": "Can I have this letter ______ by air?",
+            "options": [
+              "A. sent",
+              "B. to send",
+              "C. sending",
+              "D. send"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "信被寄出，send 的過去分詞是 sent。",
+            "sentence_chinese": "我可以請你把這封信寄航空郵件嗎？"
+          },
+          {
+            "id": "h2-3-u7-q017",
+            "question": "My teacher let me ______ for the music camp.",
+            "options": [
+              "A. applied",
+              "B. to apply",
+              "C. apply",
+              "D. applying"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "我主動申請，let me 後接原形。",
+            "sentence_chinese": "老師讓我申請音樂營。"
+          },
+          {
+            "id": "h2-3-u7-q018",
+            "question": "We got the broken windows ______ before winter.",
+            "options": [
+              "A. to replace",
+              "B. replace",
+              "C. replacing",
+              "D. replaced"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "窗戶是被更換的對象。",
+            "sentence_chinese": "入冬前我們請人換掉破窗。"
+          },
+          {
+            "id": "h2-3-u7-q019",
+            "question": "The guide made everyone ______ on the path.",
+            "options": [
+              "A. to stay",
+              "B. stayed",
+              "C. stay",
+              "D. stays"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "everyone 是留在步道上的人，make 後用原形。",
+            "sentence_chinese": "嚮導要求大家留在步道上。"
+          },
+          {
+            "id": "h2-3-u7-q020",
+            "question": "I had my photo ______ at the station.",
+            "options": [
+              "A. taking",
+              "B. take",
+              "C. took",
+              "D. taken"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "照片被拍攝，take 要改為過去分詞。",
+            "sentence_chinese": "我在車站請人拍照。"
+          },
+          {
+            "id": "h2-3-u7-q021",
+            "question": "Never let yourself ______ by a fake offer.",
+            "options": [
+              "A. fooled",
+              "B. be fooled",
+              "C. fooling",
+              "D. to be fooled"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "by 引出欺騙者，let yourself 後接被動原形。",
+            "sentence_chinese": "別讓自己被假優惠騙了。"
+          },
+          {
+            "id": "h2-3-u7-q022",
+            "question": "She got her friends ______ cans for the project.",
+            "options": [
+              "A. collects",
+              "B. collect",
+              "C. to collect",
+              "D. collected"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "朋友主動收集，get 的主動補語要帶 to。",
+            "sentence_chinese": "她說服朋友為專題收集罐子。"
+          },
+          {
+            "id": "h2-3-u7-q023",
+            "question": "The school had a bus ______ to the village.",
+            "options": [
+              "A. brought",
+              "B. to bring",
+              "C. bringing",
+              "D. bring"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "巴士被帶到村裡，bring 的過去分詞是 brought。",
+            "sentence_chinese": "學校安排人把巴士開到村裡。"
+          },
+          {
+            "id": "h2-3-u7-q024",
+            "question": "The judge had the winners ______ in a row.",
+            "options": [
+              "A. stand",
+              "B. to stand",
+              "C. stands",
+              "D. stood"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "得獎者自己站立，用 have 加受詞加原形。",
+            "sentence_chinese": "評審請得獎者站成一排。"
+          },
+          {
+            "id": "h2-3-u7-q025",
+            "question": "We must get the roof ______ before it rains.",
+            "options": [
+              "A. to fix",
+              "B. fixes",
+              "C. fixed",
+              "D. fix"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "屋頂需要被修理，用過去分詞。",
+            "sentence_chinese": "我們得趁下雨前請人修好屋頂。"
+          },
+          {
+            "id": "h2-3-u7-q026",
+            "question": "Could you show me how ______ this guitar?",
+            "options": [
+              "A. tune",
+              "B. tuned",
+              "C. tuning",
+              "D. to tune"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "how 引導方法，後接不定詞。",
+            "sentence_chinese": "能教我怎麼調這把吉他的音嗎？"
+          },
+          {
+            "id": "h2-3-u7-q027",
+            "question": "I know the date but not ______ to meet. Which gate is it?",
+            "options": [
+              "A. whose",
+              "B. who",
+              "C. where",
+              "D. when"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "問哪個門是在問地點。",
+            "sentence_chinese": "我知道日期卻不知道在哪裡集合，是哪個門呢？"
+          },
+          {
+            "id": "h2-3-u7-q028",
+            "question": "We have a place to practice but no time set. We must decide ______ to begin.",
+            "options": [
+              "A. when",
+              "B. where",
+              "C. whom",
+              "D. whose"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "缺的是開始時間。",
+            "sentence_chinese": "練習地點定了但時間還沒定，我們得決定何時開始。"
+          },
+          {
+            "id": "h2-3-u7-q029",
+            "question": "The twins cannot decide ______ of the two songs to sing.",
+            "options": [
+              "A. how",
+              "B. where",
+              "C. which",
+              "D. who"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "限定兩個選項，用 which of。",
+            "sentence_chinese": "雙胞胎無法決定兩首歌中要唱哪一首。"
+          },
+          {
+            "id": "h2-3-u7-q030",
+            "question": "Nobody told Sam what ______ after the show.",
+            "options": [
+              "A. doing",
+              "B. to do",
+              "C. do",
+              "D. did"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "what 代替動作的受詞，後接 to 加原形。",
+            "sentence_chinese": "沒人告訴山姆演出後該做什麼。"
+          },
+          {
+            "id": "h2-3-u7-q031",
+            "question": "How to reduce waste ______ our main concern today.",
+            "options": [
+              "A. have been",
+              "B. is",
+              "C. are",
+              "D. were"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "整個疑問詞不定詞片語當單一主詞。",
+            "sentence_chinese": "如何減少廢棄物是我們今天最關心的事。"
+          },
+          {
+            "id": "h2-3-u7-q032",
+            "question": "The question is how ______ enough money.",
+            "options": [
+              "A. raising",
+              "B. raise",
+              "C. raised",
+              "D. to raise"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "be 後用 how 加不定詞作補語。",
+            "sentence_chinese": "問題是如何籌到足夠的錢。"
+          },
+          {
+            "id": "h2-3-u7-q033",
+            "question": "I wonder why ______ so early yesterday.",
+            "options": [
+              "A. did he leave",
+              "B. he to leave",
+              "C. to leave",
+              "D. he left"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "why 在這裡保留完整間接問句，主詞在動詞前。",
+            "sentence_chinese": "我想知道他昨天為什麼那麼早離開。"
+          },
+          {
+            "id": "h2-3-u7-q034",
+            "question": "Do you know where ______ my bike?",
+            "options": [
+              "A. I can park",
+              "B. can I park",
+              "C. to parking",
+              "D. I can parking"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "間接問句用主詞加 can 加原形，不能倒裝。",
+            "sentence_chinese": "你知道我可以在哪裡停腳踏車嗎？"
+          },
+          {
+            "id": "h2-3-u7-q035",
+            "question": "The map shows visitors ______ to the concert hall.",
+            "options": [
+              "A. how to get",
+              "B. how getting",
+              "C. how get",
+              "D. how to getting"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "表示到達方法，用 how to 接原形。",
+            "sentence_chinese": "地圖告訴訪客如何到音樂廳。"
+          },
+          {
+            "id": "h2-3-u7-q036",
+            "question": "Please tell me ______ to the picnic.",
+            "options": [
+              "A. what to bringing",
+              "B. what to bring",
+              "C. what bring",
+              "D. what bringing"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "bring 缺受詞，what 後接不定詞。",
+            "sentence_chinese": "請告訴我野餐要帶什麼。"
+          },
+          {
+            "id": "h2-3-u7-q037",
+            "question": "Nina has not decided whether ______ overseas.",
+            "options": [
+              "A. going",
+              "B. go",
+              "C. went",
+              "D. to go"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "whether 加不定詞表示是否要做。",
+            "sentence_chinese": "妮娜還沒決定是否要出國。"
+          },
+          {
+            "id": "h2-3-u7-q038",
+            "question": "I know the price but not ______ tickets to buy.",
+            "options": [
+              "A. how often",
+              "B. how many",
+              "C. how long",
+              "D. how much"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "tickets 是可數複數，詢問數量用 how many。",
+            "sentence_chinese": "我知道票價但不知道該買幾張。"
+          },
+          {
+            "id": "h2-3-u7-q039",
+            "question": "The recipe tells us ______ water to add.",
+            "options": [
+              "A. how far",
+              "B. how often",
+              "C. how many",
+              "D. how much"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "water 不可數，用 how much。",
+            "sentence_chinese": "食譜告訴我們要加多少水。"
+          },
+          {
+            "id": "h2-3-u7-q040",
+            "question": "The nurse told me ______ to take the pills. Twice a day is enough.",
+            "options": [
+              "A. how many",
+              "B. how often",
+              "C. how far",
+              "D. how heavy"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "twice a day 是頻率。",
+            "sentence_chinese": "護理師告訴我多久吃一次藥，一天兩次就夠了。"
+          },
+          {
+            "id": "h2-3-u7-q041",
+            "question": "Where to put these boxes ______ a problem.",
+            "options": [
+              "A. remains",
+              "B. are remaining",
+              "C. have remained",
+              "D. remain"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "主詞是整個片語，不能跟著 boxes 用複數。",
+            "sentence_chinese": "這些箱子放哪裡仍是個問題。"
+          },
+          {
+            "id": "h2-3-u7-q042",
+            "question": "I cannot decide which instrument ______ first.",
+            "options": [
+              "A. to learn",
+              "B. learning",
+              "C. learn",
+              "D. learned"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "which 加名詞之後接 to 加原形。",
+            "sentence_chinese": "我無法決定先學哪種樂器。"
+          },
+          {
+            "id": "h2-3-u7-q043",
+            "question": "The teacher showed us ______ the new app.",
+            "options": [
+              "A. how use",
+              "B. how using",
+              "C. how to use",
+              "D. how to used"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "show 加受詞後用 how to 表方法。",
+            "sentence_chinese": "老師示範如何使用新程式。"
+          },
+          {
+            "id": "h2-3-u7-q044",
+            "question": "Ben asked me when ______ at our stop.",
+            "options": [
+              "A. the bus arrive",
+              "B. would the bus arrive",
+              "C. to arriving",
+              "D. the bus would arrive"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "到站的主詞是公車，保留主詞並用直述語序。",
+            "sentence_chinese": "班問我公車何時會到我們這站。"
+          },
+          {
+            "id": "h2-3-u7-q045",
+            "question": "I know what to say but not how ______ it in English.",
+            "options": [
+              "A. say",
+              "B. saying",
+              "C. said",
+              "D. to say"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "與 what to say 平行，how 後也接不定詞。",
+            "sentence_chinese": "我知道要說什麼，卻不知道怎麼用英文說。"
+          },
+          {
+            "id": "h2-3-u7-q046",
+            "question": "The choice is ______ or leave.",
+            "options": [
+              "A. whether stay",
+              "B. whether to stay",
+              "C. if stay",
+              "D. if to stay"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "不定詞前用 whether，不能以 if 代替。",
+            "sentence_chinese": "要選的是留下還是離開。"
+          },
+          {
+            "id": "h2-3-u7-q047",
+            "question": "Tell us where ______ our applications.",
+            "options": [
+              "A. sending",
+              "B. sent",
+              "C. send",
+              "D. to send"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "申請人也是寄件人，可用 where 加不定詞。",
+            "sentence_chinese": "請告訴我們申請書要寄到哪裡。"
+          },
+          {
+            "id": "h2-3-u7-q048",
+            "question": "I wonder ______ the team last week.",
+            "options": [
+              "A. why she quitting",
+              "B. why she quit",
+              "C. why did she quit",
+              "D. why to quit"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "why 引導的間接問句保留主詞，不倒裝。",
+            "sentence_chinese": "我想知道她上週為何退出球隊。"
+          },
+          {
+            "id": "h2-3-u7-q049",
+            "question": "When to start the concert ______ on the weather.",
+            "options": [
+              "A. depends",
+              "B. have depended",
+              "C. depending",
+              "D. depend"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "When to start the concert 整體視為單數。",
+            "sentence_chinese": "音樂會何時開始取決於天氣。"
+          },
+          {
+            "id": "h2-3-u7-q050",
+            "question": "My little sister is learning ______ her shoes.",
+            "options": [
+              "A. how tying",
+              "B. how to tie",
+              "C. how to tying",
+              "D. how tie"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "how 後的不定詞用原形 tie。",
+            "sentence_chinese": "妹妹正在學怎麼綁鞋帶。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "使役動詞與受詞的關係",
+            "rule": "have / make / let + 人 + 原形動詞\nget + 人 + to V\nhave / get + 受詞 + p.p.\nmake + 受詞 + p.p.\nlet + 受詞 + be + p.p.",
+            "description": "先看受詞有沒有做出動作。請人做事時，have 接原形，get 接 to V。安排某物被處理時，have 和 get 都接過去分詞。make oneself understood 表示「讓別人明白自己的意思」。",
+            "examples": [
+              "I had Leo fix the bike. 我請里歐修車。",
+              "I had the bike fixed. 我請人把車修好了。",
+              "I got Leo to fix it. 我說服里歐修好它。",
+              "She made herself heard. 她讓大家聽見她的聲音。",
+              "Do not let yourself be fooled. 別讓自己受騙。"
+            ]
+          },
+          {
+            "title": "疑問詞 + 不定詞",
+            "rule": "what / where / when / how / which + to V\n疑問詞 + 主詞 + should / can + V → 疑問詞 + to V",
+            "description": "當動作執行者能從主句的主詞或受詞判斷，可簡化表示該做或能做什麼的間接問句。這種簡化不用 why。整個片語可以當受詞、主詞或主詞補語，作主詞時視為單數。",
+            "examples": [
+              "I know what I should do. = I know what to do. 我知道該做什麼。",
+              "Tell me where to wait. 告訴我在哪裡等。",
+              "How to get home is the problem. 問題是怎麼回家。",
+              "The question is when to go. 問題是何時去。"
+            ]
+          }
+        ],
+        "tips": [
+          {
+            "label": "p. 279",
+            "text": "先找受詞。是人修車，用 have him fix；是車被修，用 have it fixed。"
+          },
+          {
+            "label": "p. 280",
+            "text": "簡化前先問「誰要做？」。問原因時，保留 why + 主詞 + 動詞。"
+          }
+        ]
+      },
+      "grammar_tags": [
+        "使役動詞與受詞的關係",
+        "疑問詞 + 不定詞"
+      ],
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "h2-3-u7-sv001",
+            "vocab_id": "h2-3-u7-v001",
+            "sentence": "The soccer team’s moment of triumph came when the final goal was scored.",
+            "sentence_chinese": "足球隊射進最後一球時，勝利時刻來臨。"
+          },
+          {
+            "id": "h2-3-u7-sv002",
+            "vocab_id": "h2-3-u7-v002",
+            "sentence": "To apply for the job, Mary had to fill out several forms and send them to the company.",
+            "sentence_chinese": "為了申請這份工作，Mary 必須填寫幾份表格並寄到那間公司。"
+          },
+          {
+            "id": "h2-3-u7-sv003",
+            "vocab_id": "h2-3-u7-v003",
+            "sentence": "Harry can play several instruments, such as the piano and the trumpet.",
+            "sentence_chinese": "Harry 能演奏幾種樂器，如鋼琴與小號。"
+          },
+          {
+            "id": "h2-3-u7-sv004",
+            "vocab_id": "h2-3-u7-v004",
+            "sentence": "When Gina lost her keys, her dog somehow knew exactly where to find them.",
+            "sentence_chinese": "Gina 弄丟鑰匙時，她的狗不知怎麼地知道去哪裡找到鑰匙。"
+          },
+          {
+            "id": "h2-3-u7-sv005",
+            "vocab_id": "h2-3-u7-v005",
+            "sentence": "Justin and Kate could barely believe their ears when the doctor told them they were going to have twins.",
+            "sentence_chinese": "醫生告訴 Justin 和 Kate 他們將有雙胞胎時，他們幾乎不敢相信自己的耳朵。"
+          },
+          {
+            "id": "h2-3-u7-sv006",
+            "vocab_id": "h2-3-u7-v006",
+            "sentence": "Eric’s grandma has a lot of life experience, so her advice is invaluable to him.",
+            "sentence_chinese": "Eric 的奶奶有豐富的人生經驗，所以她的建議對他非常寶貴。"
+          },
+          {
+            "id": "h2-3-u7-sv007",
+            "vocab_id": "h2-3-u7-v007",
+            "sentence": "My mom’s encouragement helped me feel less nervous before the school play.",
+            "sentence_chinese": "媽媽的鼓勵讓我在學校戲劇表演前沒那麼緊張。"
+          },
+          {
+            "id": "h2-3-u7-sv008",
+            "vocab_id": "h2-3-u7-v008",
+            "sentence": "Tom and Karen went to a classical concert to celebrate one year of marriage.",
+            "sentence_chinese": "Tom 和 Karen 去聽古典音樂會慶祝結婚一週年。"
+          },
+          {
+            "id": "h2-3-u7-sv009",
+            "vocab_id": "h2-3-u7-v009",
+            "sentence": "Andy received a pair of gloves from his girlfriend as a Christmas gift.",
+            "sentence_chinese": "Andy 從女友那裡收到一雙手套作為聖誕禮物。"
+          },
+          {
+            "id": "h2-3-u7-sv010",
+            "vocab_id": "h2-3-u7-v010",
+            "sentence": "During his performance, the guitar player dazzled the audience with his unbelievable skills.",
+            "sentence_chinese": "表演時，這位吉他手以不可思議的技巧使觀眾讚嘆。"
+          },
+          {
+            "id": "h2-3-u7-sv011",
+            "vocab_id": "h2-3-u7-v011",
+            "sentence": "With the help of their new coach, the baseball players are able to reach their full potential in games.",
+            "sentence_chinese": "在新教練的幫助下，棒球選手們能在比賽中發揮全部潛力。"
+          },
+          {
+            "id": "h2-3-u7-sv012",
+            "vocab_id": "h2-3-u7-v012",
+            "sentence": "The children let out screams of delight during the roller-coaster ride.",
+            "sentence_chinese": "孩子們在搭乘雲霄飛車時發出歡樂的尖叫聲。"
+          },
+          {
+            "id": "h2-3-u7-sv013",
+            "vocab_id": "h2-3-u7-v013",
+            "sentence": "When my favorite band announced that they were coming to perform in my hometown, I felt dizzy with excitement.",
+            "sentence_chinese": "最喜愛的樂團宣布要來家鄉表演時，我興奮得頭暈目眩。"
+          },
+          {
+            "id": "h2-3-u7-sv014",
+            "vocab_id": "h2-3-u7-v014",
+            "sentence": "After Tina quit her job, she lived overseas in South America for a year to experience life in a different culture.",
+            "sentence_chinese": "Tina 辭職後在南美洲生活了一年，體驗不同文化。"
+          },
+          {
+            "id": "h2-3-u7-sv015",
+            "vocab_id": "h2-3-u7-v015",
+            "sentence": "Kevin showed strong determination to improve his swimming skills by taking lessons every week and practicing hard in his free time.",
+            "sentence_chinese": "Kevin 每週上課，並利用空閒時間努力練習，表現出提升游泳技巧的決心。"
+          },
+          {
+            "id": "h2-3-u7-sv016",
+            "vocab_id": "h2-3-u7-v016",
+            "sentence": "Although we were losing at halftime, our teacher had faith in our ability to turn the game around and win.",
+            "sentence_chinese": "儘管中場休息時落後，老師仍相信我們有能力扭轉局勢、贏得比賽。"
+          },
+          {
+            "id": "h2-3-u7-sv017",
+            "vocab_id": "h2-3-u7-v017",
+            "sentence": "Harriet practices very hard to pursue her goal of becoming a successful dancer.",
+            "sentence_chinese": "Harriet 努力練習，追求成為成功舞者的目標。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "h2-3-u7-sp001",
+            "phrase_id": "h2-3-u7-p001",
+            "sentence": "Emily spends little time with her family because she has tons of work to do every day.",
+            "sentence_chinese": "Emily 每天有很多工作要做，很少有時間與家人相處。"
+          },
+          {
+            "id": "h2-3-u7-sp002",
+            "phrase_id": "h2-3-u7-p002",
+            "sentence": "David looked for his lost phone all over the house but couldn’t find it.",
+            "sentence_chinese": "David 在整間屋子找遺失的手機，卻找不到。"
+          },
+          {
+            "id": "h2-3-u7-sp003",
+            "phrase_id": "h2-3-u7-p003",
+            "sentence": "Joe makes a living by working as a cook in an Italian restaurant.",
+            "sentence_chinese": "Joe 靠在義大利餐廳當廚師謀生。"
+          },
+          {
+            "id": "h2-3-u7-sp004",
+            "phrase_id": "h2-3-u7-p004",
+            "sentence": "Betsy is really looking forward to her first trip to Europe this summer.",
+            "sentence_chinese": "Betsy 非常期待今年夏天首次到歐洲旅行。"
+          },
+          {
+            "id": "h2-3-u7-sp005",
+            "phrase_id": "h2-3-u7-p005",
+            "sentence": "During the movie, I was carried away by the touching love story between the two main characters.",
+            "sentence_chinese": "看電影時，我陶醉於兩位主角之間感人的愛情故事。"
+          },
+          {
+            "id": "h2-3-u7-sp006",
+            "phrase_id": "h2-3-u7-p006",
+            "sentence": "The athlete’s victory at the swim meet came out of many months of hard work.",
+            "sentence_chinese": "這名運動員在游泳比賽中的勝利來自多個月的辛苦訓練。"
+          },
+          {
+            "id": "h2-3-u7-sp007",
+            "phrase_id": "h2-3-u7-p007",
+            "sentence": "As soon as the rain stopped, the children rushed outside to play in the sunny park.",
+            "sentence_chinese": "雨一停，孩子們就衝到外面，在陽光下的公園玩耍。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "h2-3-u7-sg001",
+            "sentence": "We had our piano tuned.",
+            "sentence_chinese": "我們請人調了鋼琴的音。"
+          },
+          {
+            "id": "h2-3-u7-sg002",
+            "sentence": "I had my bike fixed yesterday.",
+            "sentence_chinese": "我昨天請人修了腳踏車。"
+          },
+          {
+            "id": "h2-3-u7-sg003",
+            "sentence": "Ella had her dress made in Paris.",
+            "sentence_chinese": "艾拉請人在巴黎訂做了洋裝。"
+          },
+          {
+            "id": "h2-3-u7-sg004",
+            "sentence": "The teacher had us sing together.",
+            "sentence_chinese": "老師要我們一起唱歌。"
+          },
+          {
+            "id": "h2-3-u7-sg005",
+            "sentence": "She had a friend check the form.",
+            "sentence_chinese": "她請朋友檢查表格。"
+          },
+          {
+            "id": "h2-3-u7-sg006",
+            "sentence": "We got the broken lock replaced.",
+            "sentence_chinese": "我們請人換了壞掉的鎖。"
+          },
+          {
+            "id": "h2-3-u7-sg007",
+            "sentence": "Dad got me to wash the car.",
+            "sentence_chinese": "爸爸說服我洗車。"
+          },
+          {
+            "id": "h2-3-u7-sg008",
+            "sentence": "Tom got his eyes checked last week.",
+            "sentence_chinese": "湯姆上週去檢查了眼睛。"
+          },
+          {
+            "id": "h2-3-u7-sg009",
+            "sentence": "The music made us smile.",
+            "sentence_chinese": "音樂讓我們露出笑容。"
+          },
+          {
+            "id": "h2-3-u7-sg010",
+            "sentence": "She made herself heard above the noise.",
+            "sentence_chinese": "她讓大家在吵雜聲中聽見她的聲音。"
+          },
+          {
+            "id": "h2-3-u7-sg011",
+            "sentence": "Ben made himself understood with pictures.",
+            "sentence_chinese": "班用圖片讓別人明白他的意思。"
+          },
+          {
+            "id": "h2-3-u7-sg012",
+            "sentence": "My parents let me study overseas.",
+            "sentence_chinese": "父母讓我到海外念書。"
+          },
+          {
+            "id": "h2-3-u7-sg013",
+            "sentence": "Please let the kids play outside.",
+            "sentence_chinese": "請讓孩子們到外面玩。"
+          },
+          {
+            "id": "h2-3-u7-sg014",
+            "sentence": "Never let your dreams be forgotten.",
+            "sentence_chinese": "千萬別讓你的夢想被遺忘。"
+          },
+          {
+            "id": "h2-3-u7-sg015",
+            "sentence": "The coach made us run faster.",
+            "sentence_chinese": "教練要我們跑快一點。"
+          },
+          {
+            "id": "h2-3-u7-sg016",
+            "sentence": "We learned how to play the drums.",
+            "sentence_chinese": "我們學會了如何打鼓。"
+          },
+          {
+            "id": "h2-3-u7-sg017",
+            "sentence": "I know where to buy tickets.",
+            "sentence_chinese": "我知道去哪裡買票。"
+          },
+          {
+            "id": "h2-3-u7-sg018",
+            "sentence": "Nobody knew what to say.",
+            "sentence_chinese": "沒有人知道該說什麼。"
+          },
+          {
+            "id": "h2-3-u7-sg019",
+            "sentence": "Please tell me when to start.",
+            "sentence_chinese": "請告訴我何時開始。"
+          },
+          {
+            "id": "h2-3-u7-sg020",
+            "sentence": "She showed us how to apply.",
+            "sentence_chinese": "她示範如何申請。"
+          },
+          {
+            "id": "h2-3-u7-sg021",
+            "sentence": "He cannot decide which shirt to wear.",
+            "sentence_chinese": "他無法決定要穿哪件襯衫。"
+          },
+          {
+            "id": "h2-3-u7-sg022",
+            "sentence": "I wonder whether to join the band.",
+            "sentence_chinese": "我在想要不要加入樂團。"
+          },
+          {
+            "id": "h2-3-u7-sg023",
+            "sentence": "How to save water is our topic.",
+            "sentence_chinese": "如何節水是我們的主題。"
+          },
+          {
+            "id": "h2-3-u7-sg024",
+            "sentence": "The problem is where to practice.",
+            "sentence_chinese": "問題是要在哪裡練習。"
+          },
+          {
+            "id": "h2-3-u7-sg025",
+            "sentence": "Do you know how to get there?",
+            "sentence_chinese": "你知道怎麼去那裡嗎？"
+          },
+          {
+            "id": "h2-3-u7-sg026",
+            "sentence": "We discussed what to do next.",
+            "sentence_chinese": "我們討論了接下來該做什麼。"
+          },
+          {
+            "id": "h2-3-u7-sg027",
+            "sentence": "Anna asked how much to pay.",
+            "sentence_chinese": "安娜問該付多少錢。"
+          },
+          {
+            "id": "h2-3-u7-sg028",
+            "sentence": "I know who to ask for help.",
+            "sentence_chinese": "我知道該找誰幫忙。"
+          },
+          {
+            "id": "h2-3-u7-sg029",
+            "sentence": "Tell me why you chose this song.",
+            "sentence_chinese": "告訴我你為什麼選這首歌。"
+          },
+          {
+            "id": "h2-3-u7-sg030",
+            "sentence": "When to leave is still a question.",
+            "sentence_chinese": "何時離開仍是個問題。"
+          }
+        ]
+      }
+    }
+  }
+}

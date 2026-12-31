@@ -1,0 +1,5237 @@
+{
+  "units": {
+    "h2-3-u9": {
+      "title": "Fighting for or against Graffiti",
+      "level": 3,
+      "lesson": 9,
+      "vocab": [
+        {
+          "id": "h2-3-u9-v001",
+          "source": "課本 L9 1",
+          "files": [
+            "44"
+          ],
+          "examples": [
+            {
+              "en": "The art college students were asked to write a detailed description of their favorite work of art.",
+              "translation": "藝術學院學生被要求詳細描述自己最喜歡的藝術作品。",
+              "source": "課本 L9 1"
+            },
+            {
+              "en": "Zushi Temple in Sanxia, New Taipei City is famous for the details on its walls and roofs.",
+              "translation": "新北市三峽祖師廟以牆上及屋頂的細節聞名。",
+              "source": "課本 L9 1"
+            },
+            {
+              "en": "The weather expert explained in detail why he expected the next day to be very cool.",
+              "translation": "氣象專家詳細解釋為什麼他預期隔天會很涼爽。",
+              "source": "課本 L9 1"
+            }
+          ],
+          "note": "detail 另有名詞「細節」、動詞「詳細描述」。detailed 在本課為形容詞。",
+          "word": "detailed",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "詳細的、細緻的",
+              "en": "The art college students were asked to write a detailed description of their favorite work of art.",
+              "translation": "藝術學院學生被要求詳細描述自己最喜歡的藝術作品。",
+              "source": "課本 L9 1",
+              "target": "detailed",
+              "questions": [
+                {
+                  "en": "We need a |detailed| map of the town.",
+                  "zh": "我們需要一張詳細的城鎮地圖。",
+                  "hint": "修飾 map，說明地圖有多詳盡。這裡的 -ed 字尾不表示過去式。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "詳細的、細緻的",
+          "sentence": "The art college students were asked to write a detailed description of their favorite work of art.",
+          "sentence_chinese": "藝術學院學生被要求詳細描述自己最喜歡的藝術作品。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f001",
+              "links": [
+                "h2-3-u9-v001"
+              ],
+              "source": "課本 L9 1，練習情境由 AI 編寫",
+              "display": "detailed description of …",
+              "zh": "對⋯⋯的詳細描述",
+              "cue": "公園的詳細描述",
+              "en": "She wrote a detailed description of the park.",
+              "translation": "她寫了一份公園的詳細描述。",
+              "frame": "She wrote a |.",
+              "tokens": [
+                "detailed",
+                "description",
+                "of",
+                "the",
+                "park"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f002",
+              "links": [
+                "h2-3-u9-v001"
+              ],
+              "source": "課本 L9 1，練習情境由 AI 編寫",
+              "display": "in detail",
+              "zh": "詳細地",
+              "cue": "詳細地",
+              "en": "Please explain it in detail.",
+              "translation": "請詳細說明。",
+              "frame": "Please explain it |.",
+              "tokens": [
+                "in",
+                "detail"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v001",
+              "word": "detailed",
+              "part_of_speech": "形",
+              "marked": "We need a |detailed| map of the town.",
+              "sentence": "We need a detailed map of the town.",
+              "sentence_chinese": "我們需要一張詳細的城鎮地圖。",
+              "hint": "修飾 map，說明地圖有多詳盡。這裡的 -ed 字尾不表示過去式。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v002",
+          "source": "課本 L9 2",
+          "files": [
+            "44"
+          ],
+          "examples": [
+            {
+              "en": "A week after the typhoon left the country, many areas were in a mess.",
+              "translation": "颱風離開這個國家一週後，許多地區仍一片凌亂。",
+              "source": "課本 L9 2"
+            },
+            {
+              "en": "The teacher refused to accept Brian’s report because his handwriting was too messy.",
+              "translation": "老師拒收 Brian 的報告，因為他的字跡太亂。",
+              "source": "課本 L9 2"
+            }
+          ],
+          "note": "messy 是另一個字，表凌亂的。",
+          "word": "mess",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "凌亂、髒亂",
+              "en": "A week after the typhoon left the country, many areas were in a mess.",
+              "translation": "颱風離開這個國家一週後，許多地區仍一片凌亂。",
+              "source": "課本 L9 2",
+              "target": "mess",
+              "questions": [
+                {
+                  "en": "What a |mess|!",
+                  "zh": "真是一團亂！",
+                  "hint": "感嘆句中 a 後面接單數名詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "動",
+              "zh": "弄亂、搞砸",
+              "en": "Don’t mess up my room.",
+              "translation": "別把我的房間弄亂。",
+              "source": "AI A21",
+              "target": "mess",
+              "questions": [
+                {
+                  "en": "Don’t |mess| up my notes.",
+                  "zh": "別弄亂我的筆記。",
+                  "hint": "don’t 後接原形動詞，mess up 表示弄亂。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "凌亂、髒亂；弄亂、搞砸",
+          "sentence": "A week after the typhoon left the country, many areas were in a mess.",
+          "sentence_chinese": "颱風離開這個國家一週後，許多地區仍一片凌亂。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f003",
+              "links": [
+                "h2-3-u9-v002"
+              ],
+              "source": "課本 L9 2，練習情境由 AI 編寫",
+              "display": "in a mess",
+              "zh": "一片凌亂",
+              "cue": "一片凌亂",
+              "en": "My room is in a mess.",
+              "translation": "我的房間一片凌亂。",
+              "frame": "My room is |.",
+              "tokens": [
+                "in",
+                "a",
+                "mess"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f004",
+              "links": [
+                "h2-3-u9-v002"
+              ],
+              "source": "課本 L9 2，練習情境由 AI 編寫",
+              "display": "a real mess",
+              "zh": "一團糟",
+              "cue": "一團糟",
+              "en": "The kitchen was a real mess.",
+              "translation": "廚房真是一團糟。",
+              "frame": "The kitchen was |.",
+              "tokens": [
+                "a",
+                "real",
+                "mess"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f048",
+              "links": [
+                "h2-3-u9-v002"
+              ],
+              "source": "AI A22，練習情境由 AI 編寫",
+              "display": "mess up",
+              "zh": "搞砸、弄亂",
+              "cue": "弄亂",
+              "en": "Don’t mess up my desk.",
+              "translation": "別弄亂我的桌子。",
+              "frame": "Don’t | my desk.",
+              "tokens": [
+                "mess",
+                "up"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "I messed up the last question.",
+              "example_zh": "我把最後一題答砸了。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v002",
+              "word": "mess",
+              "part_of_speech": "名",
+              "marked": "What a |mess|!",
+              "sentence": "What a mess!",
+              "sentence_chinese": "真是一團亂！",
+              "hint": "感嘆句中 a 後面接單數名詞。"
+            },
+            {
+              "id": "h2-3-u9-v002",
+              "word": "mess",
+              "part_of_speech": "動",
+              "marked": "Don’t |mess| up my notes.",
+              "sentence": "Don’t mess up my notes.",
+              "sentence_chinese": "別弄亂我的筆記。",
+              "hint": "don’t 後接原形動詞，mess up 表示弄亂。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v003",
+          "source": "課本 L9 3",
+          "files": [
+            "44",
+            "45"
+          ],
+          "examples": [
+            {
+              "en": "Lady Gaga uses music to express her view that people are different but equal.",
+              "translation": "Lady Gaga 用音樂表達她認為人們生而不同但同樣平等的觀點。",
+              "source": "課本 L9 3（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Freedom of expression means that we can say anything, but this should not include words that harm others.",
+              "translation": "言論表達的自由指我們可以說任何話，但不應包括傷害他人的字眼。",
+              "source": "課本 L9 3（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "David wrote a poem as an expression of his love for his mother on her birthday.",
+              "translation": "David 在媽媽生日那天寫詩表達對她的愛。",
+              "source": "課本 L9 3（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "expression 表達、表情，單獨列為相關字。",
+          "word": "express",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "表達",
+              "en": "Lady Gaga uses music to express her view that people are different but equal.",
+              "translation": "Lady Gaga 用音樂表達她認為人們生而不同但同樣平等的觀點。",
+              "source": "課本 L9 3（裁切處由 AI 補寫）",
+              "target": "express",
+              "questions": [
+                {
+                  "en": "You can |express| your feelings in a letter.",
+                  "zh": "你可以在信裡表達感受。",
+                  "hint": "can 後接原形動詞，your feelings 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "形",
+              "zh": "快速的、特快的",
+              "en": "We took an express train to the city.",
+              "translation": "我們搭特快車進城。",
+              "source": "AI A23",
+              "target": "express",
+              "questions": [
+                {
+                  "en": "We sent it by |express| mail.",
+                  "zh": "我們用快遞寄出。",
+                  "hint": "修飾 mail，說明這是快速郵件。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "表達；快速的、特快的",
+          "sentence": "Lady Gaga uses music to express her view that people are different but equal.",
+          "sentence_chinese": "Lady Gaga 用音樂表達她認為人們生而不同但同樣平等的觀點。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f005",
+              "links": [
+                "h2-3-u9-v003"
+              ],
+              "source": "課本 L9 3，練習情境由 AI 編寫",
+              "display": "express one’s view",
+              "zh": "表達自己的觀點",
+              "cue": "表達你的觀點",
+              "en": "Please express your view clearly.",
+              "translation": "請清楚表達你的觀點。",
+              "frame": "Please | clearly.",
+              "tokens": [
+                "express",
+                "your",
+                "view"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f006",
+              "links": [
+                "h2-3-u9-v003"
+              ],
+              "source": "課本 L9 3，練習情境由 AI 編寫",
+              "display": "express oneself",
+              "zh": "表達自己的感受",
+              "cue": "表達自己",
+              "en": "I use art to express myself.",
+              "translation": "我透過藝術表達自己。",
+              "frame": "I use art to |.",
+              "tokens": [
+                "express",
+                "myself"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f007",
+              "links": [
+                "h2-3-u9-v003"
+              ],
+              "source": "課本 L9 3，練習情境由 AI 編寫",
+              "display": "freedom of expression",
+              "zh": "言論表達的自由",
+              "cue": "言論自由",
+              "en": "We value freedom of expression.",
+              "translation": "我們重視言論自由。",
+              "frame": "We value |.",
+              "tokens": [
+                "freedom",
+                "of",
+                "expression"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f008",
+              "links": [
+                "h2-3-u9-v003"
+              ],
+              "source": "課本 L9 3，練習情境由 AI 編寫",
+              "display": "an expression of sth.",
+              "zh": "某事物的表現",
+              "cue": "一種愛的表現",
+              "en": "The gift was an expression of love.",
+              "translation": "這份禮物是愛的表現。",
+              "frame": "The gift was |.",
+              "tokens": [
+                "an",
+                "expression",
+                "of",
+                "love"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f049",
+              "links": [
+                "h2-3-u9-v003"
+              ],
+              "source": "AI A24，練習情境由 AI 編寫",
+              "display": "express train",
+              "zh": "特快車",
+              "cue": "特快車",
+              "en": "We took the express train.",
+              "translation": "我們搭了特快車。",
+              "frame": "We took the |.",
+              "tokens": [
+                "express",
+                "train"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "The express train stops here.",
+              "example_zh": "特快車在這裡停靠。"
+            }
+          ],
+          "answers": [
+            "動",
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v003",
+              "word": "express",
+              "part_of_speech": "動",
+              "marked": "You can |express| your feelings in a letter.",
+              "sentence": "You can express your feelings in a letter.",
+              "sentence_chinese": "你可以在信裡表達感受。",
+              "hint": "can 後接原形動詞，your feelings 是受詞。"
+            },
+            {
+              "id": "h2-3-u9-v003",
+              "word": "express",
+              "part_of_speech": "形",
+              "marked": "We sent it by |express| mail.",
+              "sentence": "We sent it by express mail.",
+              "sentence_chinese": "我們用快遞寄出。",
+              "hint": "修飾 mail，說明這是快速郵件。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v004",
+          "source": "課本 L9 4",
+          "files": [
+            "45"
+          ],
+          "examples": [
+            {
+              "en": "In Cassandra’s opinion, borrowing books from the library is smarter than buying them because we usually only read them once.",
+              "translation": "依 Cassandra 之見，向圖書館借書比買書聰明，因為通常只讀一遍。",
+              "source": "課本 L9 4（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "word": "opinion",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "想法、意見",
+              "en": "In Cassandra’s opinion, borrowing books from the library is smarter than buying them because we usually only read them once.",
+              "translation": "依 Cassandra 之見，向圖書館借書比買書聰明，因為通常只讀一遍。",
+              "source": "課本 L9 4（裁切處由 AI 補寫）",
+              "target": "opinion",
+              "questions": [
+                {
+                  "en": "What is your |opinion| of this book?",
+                  "zh": "你對這本書有什麼看法？",
+                  "hint": "your 修飾後面的名詞，表示你的意見。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "想法、意見",
+          "sentence": "In Cassandra’s opinion, borrowing books from the library is smarter than buying them because we usually only read them once.",
+          "sentence_chinese": "依 Cassandra 之見，向圖書館借書比買書聰明，因為通常只讀一遍。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f009",
+              "links": [
+                "h2-3-u9-v004"
+              ],
+              "source": "課本 L9 4，練習情境由 AI 編寫",
+              "display": "in one’s opinion",
+              "zh": "依某人之見",
+              "cue": "依我之見",
+              "en": "It’s worth a try, in my opinion.",
+              "translation": "依我之見，這值得一試。",
+              "frame": "It’s worth a try, |.",
+              "tokens": [
+                "in",
+                "my",
+                "opinion"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f050",
+              "links": [
+                "h2-3-u9-v004"
+              ],
+              "source": "AI A25，練習情境由 AI 編寫",
+              "display": "give one’s opinion on sth.",
+              "zh": "對某事發表意見",
+              "cue": "就計畫發表意見",
+              "en": "Please give your opinion on the plan.",
+              "translation": "請就這項計畫發表意見。",
+              "frame": "Please |.",
+              "tokens": [
+                "give",
+                "your",
+                "opinion",
+                "on",
+                "the",
+                "plan"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "on",
+                "about",
+                "of",
+                "in",
+                "to",
+                "with"
+              ],
+              "alternatives": [
+                [
+                  "about"
+                ],
+                [
+                  "of"
+                ]
+              ],
+              "example": "Please give your opinion on the plan.",
+              "example_zh": "請說說你對計畫的看法。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v004",
+              "word": "opinion",
+              "part_of_speech": "名",
+              "marked": "What is your |opinion| of this book?",
+              "sentence": "What is your opinion of this book?",
+              "sentence_chinese": "你對這本書有什麼看法？",
+              "hint": "your 修飾後面的名詞，表示你的意見。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v005",
+          "source": "課本 L9 5",
+          "files": [
+            "45"
+          ],
+          "examples": [
+            {
+              "en": "The video contrasts a picture of a heavy smoker’s lungs with one of a non-smoker’s to discourage people from smoking.",
+              "translation": "影片把老菸槍與不吸菸者的肺部照片作對比，勸人不要吸菸。",
+              "source": "課本 L9 5（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "There are many contrasts between my two favorite movies. One is a light musical and the other is a serious drama.",
+              "translation": "我最喜愛的兩部電影有許多對比，一部是輕鬆的音樂劇，另一部是嚴肅的劇情片。",
+              "source": "課本 L9 5（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "In contrast with regular scooters, which run on gasoline, Gogoro scooters run on electricity, so they are environmentally friendly.",
+              "translation": "與一般使用汽油的機車相比，Gogoro 機車以電力驅動，因此較環保。",
+              "source": "課本 L9 5（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "名、動詞重音不同。in contrast to 也通，若作選項應接受。",
+          "word": "contrast",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "對比、對照",
+              "en": "The video contrasts a picture of a heavy smoker’s lungs with one of a non-smoker’s to discourage people from smoking.",
+              "translation": "影片把老菸槍與不吸菸者的肺部照片作對比，勸人不要吸菸。",
+              "source": "課本 L9 5（裁切處由 AI 補寫）",
+              "target": "contrasts",
+              "questions": [
+                {
+                  "en": "Let’s |contrast| these two pictures.",
+                  "zh": "我們來對照這兩張圖。",
+                  "hint": "Let’s 後接原形動詞，these two pictures 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "對比、對照",
+              "en": "There are many contrasts between my two favorite movies. One is a light musical and the other is a serious drama.",
+              "translation": "我最喜愛的兩部電影有許多對比，一部是輕鬆的音樂劇，另一部是嚴肅的劇情片。",
+              "source": "課本 L9 5（裁切處由 AI 補寫）",
+              "target": "contrasts",
+              "questions": [
+                {
+                  "en": "There is a clear |contrast| between the two rooms.",
+                  "zh": "這兩個房間有明顯的差異。",
+                  "hint": "a clear 後接可數名詞，between 指出比較的對象。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "對比、對照",
+          "sentence": "The video contrasts a picture of a heavy smoker’s lungs with one of a non-smoker’s to discourage people from smoking.",
+          "sentence_chinese": "影片把老菸槍與不吸菸者的肺部照片作對比，勸人不要吸菸。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f010",
+              "links": [
+                "h2-3-u9-v005"
+              ],
+              "source": "課本 L9 5，練習情境由 AI 編寫",
+              "display": "contrast A with B",
+              "zh": "把 A 和 B 作對比",
+              "cue": "把過去和現在作對比",
+              "en": "Let’s contrast the past with the present.",
+              "translation": "我們來對比過去和現在。",
+              "frame": "Let’s |.",
+              "tokens": [
+                "contrast",
+                "the",
+                "past",
+                "with",
+                "the",
+                "present"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f011",
+              "links": [
+                "h2-3-u9-v005"
+              ],
+              "source": "課本 L9 5，練習情境由 AI 編寫",
+              "display": "contrast between A and B",
+              "zh": "A 與 B 之間的對比",
+              "cue": "明暗之間的對比",
+              "en": "I love the contrast between light and dark.",
+              "translation": "我喜歡明暗之間的對比。",
+              "frame": "I love the |.",
+              "tokens": [
+                "contrast",
+                "between",
+                "light",
+                "and",
+                "dark"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "between",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f012",
+              "links": [
+                "h2-3-u9-v005"
+              ],
+              "source": "課本 L9 5，練習情境由 AI 編寫",
+              "display": "in contrast with …",
+              "zh": "與⋯⋯相比",
+              "cue": "與昨天相比",
+              "en": "Today is warm in contrast with yesterday.",
+              "translation": "跟昨天相比，今天很暖和。",
+              "frame": "Today is warm |.",
+              "tokens": [
+                "in",
+                "contrast",
+                "with",
+                "yesterday"
+              ],
+              "prep": [
+                0,
+                2
+              ],
+              "bank": [
+                "in",
+                "with",
+                "to",
+                "of",
+                "on",
+                "for"
+              ],
+              "alternatives": [
+                [
+                  "in",
+                  "to"
+                ]
+              ]
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v005",
+              "word": "contrast",
+              "part_of_speech": "動",
+              "marked": "Let’s |contrast| these two pictures.",
+              "sentence": "Let’s contrast these two pictures.",
+              "sentence_chinese": "我們來對照這兩張圖。",
+              "hint": "Let’s 後接原形動詞，these two pictures 是受詞。"
+            },
+            {
+              "id": "h2-3-u9-v005",
+              "word": "contrast",
+              "part_of_speech": "名",
+              "marked": "There is a clear |contrast| between the two rooms.",
+              "sentence": "There is a clear contrast between the two rooms.",
+              "sentence_chinese": "這兩個房間有明顯的差異。",
+              "hint": "a clear 後接可數名詞，between 指出比較的對象。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v006",
+          "source": "課本 L9 6",
+          "files": [
+            "45",
+            "46"
+          ],
+          "examples": [
+            {
+              "en": "It’s difficult for most of us to imagine the horror of war because we haven’t experienced it ourselves.",
+              "translation": "對多數人而言，戰爭的可怕很難想像，因為我們沒有親身經歷。",
+              "source": "課本 L9 6（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The kids watched in horror as the lions tore the deer to pieces on a wildlife TV show.",
+              "translation": "孩子們驚恐地看著野生動物節目裡的獅子把鹿撕成碎片。",
+              "source": "課本 L9 6（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The whole world was shocked by the horrible news that the World Trade Center in New York was under attack.",
+              "translation": "紐約世界貿易中心遭到攻擊的可怕消息震驚了全世界。",
+              "source": "課本 L9 6（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "It horrified Orlando to find out how much garbage is floating around in the ocean.",
+              "translation": "發現海洋中漂浮著大量垃圾，讓 Orlando 感到驚嚇。",
+              "source": "課本 L9 6"
+            }
+          ],
+          "note": "horrible 可怕的，horrify 使人恐懼。",
+          "word": "horror",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "可怕、恐怖、恐懼",
+              "en": "It’s difficult for most of us to imagine the horror of war because we haven’t experienced it ourselves.",
+              "translation": "對多數人而言，戰爭的可怕很難想像，因為我們沒有親身經歷。",
+              "source": "課本 L9 6（裁切處由 AI 補寫）",
+              "target": "horror",
+              "questions": [
+                {
+                  "en": "He shook with |horror|.",
+                  "zh": "他嚇得發抖。",
+                  "hint": "在介系詞 with 後面，表示恐懼這種情緒。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "可怕、恐怖、恐懼",
+          "sentence": "It’s difficult for most of us to imagine the horror of war because we haven’t experienced it ourselves.",
+          "sentence_chinese": "對多數人而言，戰爭的可怕很難想像，因為我們沒有親身經歷。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f013",
+              "links": [
+                "h2-3-u9-v006"
+              ],
+              "source": "課本 L9 6，練習情境由 AI 編寫",
+              "display": "in horror",
+              "zh": "驚恐地",
+              "cue": "驚恐地",
+              "en": "She watched in horror as the tree fell.",
+              "translation": "她驚恐地看著那棵樹倒下。",
+              "frame": "She watched | as the tree fell.",
+              "tokens": [
+                "in",
+                "horror"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "with",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": [
+                [
+                  "with"
+                ]
+              ]
+            },
+            {
+              "id": "h2-3-u9-f014",
+              "links": [
+                "h2-3-u9-v006"
+              ],
+              "source": "課本 L9 6，練習情境由 AI 編寫",
+              "display": "to one’s horror",
+              "zh": "令某人驚恐的是",
+              "cue": "令我驚恐的是",
+              "en": "The door opened by itself, to my horror.",
+              "translation": "令我驚恐的是，門自己打開了。",
+              "frame": "The door opened by itself, |.",
+              "tokens": [
+                "to",
+                "my",
+                "horror"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v006",
+              "word": "horror",
+              "part_of_speech": "名",
+              "marked": "He shook with |horror|.",
+              "sentence": "He shook with horror.",
+              "sentence_chinese": "他嚇得發抖。",
+              "hint": "在介系詞 with 後面，表示恐懼這種情緒。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v007",
+          "source": "課本 L9 7",
+          "files": [
+            "46"
+          ],
+          "examples": [
+            {
+              "en": "The salesman was good at getting customers to buy his products because he had a look of innocence.",
+              "translation": "這位業務員因為外表純真，很擅長讓客戶買他的產品。",
+              "source": "課本 L9 7"
+            },
+            {
+              "en": "The young travelers were so innocent that they didn’t realize they needed to lock their room.",
+              "translation": "年輕旅客太天真，沒意識到需要把房間上鎖。",
+              "source": "課本 L9 7（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "in all innocence 表示毫無惡意、不知嚴重性。innocent 無辜的、純真的。",
+          "word": "innocence",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "無辜、純真",
+              "en": "The salesman was good at getting customers to buy his products because he had a look of innocence.",
+              "translation": "這位業務員因為外表純真，很擅長讓客戶買他的產品。",
+              "source": "課本 L9 7",
+              "target": "innocence",
+              "questions": [
+                {
+                  "en": "The letter proved her |innocence|.",
+                  "zh": "這封信證明了她的清白。",
+                  "hint": "her 修飾名詞，整組是 proved 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "無辜、純真",
+          "sentence": "The salesman was good at getting customers to buy his products because he had a look of innocence.",
+          "sentence_chinese": "這位業務員因為外表純真，很擅長讓客戶買他的產品。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f015",
+              "links": [
+                "h2-3-u9-v007"
+              ],
+              "source": "課本 L9 7，練習情境由 AI 編寫",
+              "display": "a look of innocence",
+              "zh": "純真、無辜的神情",
+              "cue": "一臉無辜的神情",
+              "en": "He gave me a look of innocence.",
+              "translation": "他一臉無辜地看著我。",
+              "frame": "He gave me |.",
+              "tokens": [
+                "a",
+                "look",
+                "of",
+                "innocence"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f016",
+              "links": [
+                "h2-3-u9-v007"
+              ],
+              "source": "課本 L9 7，練習情境由 AI 編寫",
+              "display": "in all innocence",
+              "zh": "毫無惡意地",
+              "cue": "毫無惡意地",
+              "en": "I asked in all innocence.",
+              "translation": "我問這個問題時毫無惡意。",
+              "frame": "I asked |.",
+              "tokens": [
+                "in",
+                "all",
+                "innocence"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f051",
+              "links": [
+                "h2-3-u9-v007"
+              ],
+              "source": "AI A26，練習情境由 AI 編寫",
+              "display": "prove one’s innocence",
+              "zh": "證明自己的清白",
+              "cue": "證明他清白",
+              "en": "The photo could prove his innocence.",
+              "translation": "這張照片或許能證明他的清白。",
+              "frame": "The photo could |.",
+              "tokens": [
+                "prove",
+                "his",
+                "innocence"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "example": "The video proved his innocence.",
+              "example_zh": "這段影片證明了他的清白。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v007",
+              "word": "innocence",
+              "part_of_speech": "名",
+              "marked": "The letter proved her |innocence|.",
+              "sentence": "The letter proved her innocence.",
+              "sentence_chinese": "這封信證明了她的清白。",
+              "hint": "her 修飾名詞，整組是 proved 的受詞。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v008",
+          "source": "課本 L9 8",
+          "files": [
+            "46"
+          ],
+          "examples": [
+            {
+              "en": "Most people would agree that the use of violence against children is not right in any situation.",
+              "translation": "多數人同意，任何情況下對孩子使用暴力都是不對的。",
+              "source": "課本 L9 8"
+            },
+            {
+              "en": "The football player was removed from the game due to his repeated violent behavior on the field.",
+              "translation": "這位足球員因在場上一再出現暴力行為而被逐出比賽。",
+              "source": "課本 L9 8"
+            }
+          ],
+          "note": "use 在此為名詞。violent 是相關形容詞。",
+          "word": "violence",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "暴力",
+              "en": "Most people would agree that the use of violence against children is not right in any situation.",
+              "translation": "多數人同意，任何情況下對孩子使用暴力都是不對的。",
+              "source": "課本 L9 8",
+              "target": "violence",
+              "questions": [
+                {
+                  "en": "We must stop the |violence|.",
+                  "zh": "我們必須制止暴力。",
+                  "hint": "the violence 是 stop 的受詞，指要制止的行為。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "暴力",
+          "sentence": "Most people would agree that the use of violence against children is not right in any situation.",
+          "sentence_chinese": "多數人同意，任何情況下對孩子使用暴力都是不對的。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f017",
+              "links": [
+                "h2-3-u9-v008"
+              ],
+              "source": "課本 L9 8，練習情境由 AI 編寫",
+              "display": "use of violence against sb.",
+              "zh": "對某人使用暴力",
+              "cue": "對兒童使用暴力",
+              "en": "We oppose the use of violence against children.",
+              "translation": "我們反對對兒童使用暴力。",
+              "frame": "We oppose the |.",
+              "tokens": [
+                "use",
+                "of",
+                "violence",
+                "against",
+                "children"
+              ],
+              "prep": [
+                1,
+                3
+              ],
+              "bank": [
+                "of",
+                "against",
+                "in",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f018",
+              "links": [
+                "h2-3-u9-v008"
+              ],
+              "source": "課本 L9 8，練習情境由 AI 編寫",
+              "display": "domestic violence",
+              "zh": "家庭暴力",
+              "cue": "家庭暴力",
+              "en": "We must stop domestic violence.",
+              "translation": "我們必須制止家庭暴力。",
+              "frame": "We must stop |.",
+              "tokens": [
+                "domestic",
+                "violence"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f019",
+              "links": [
+                "h2-3-u9-v008"
+              ],
+              "source": "課本 L9 8，練習情境由 AI 編寫",
+              "display": "violent behavior",
+              "zh": "暴力行為",
+              "cue": "暴力行為",
+              "en": "The school does not allow violent behavior.",
+              "translation": "學校不容許暴力行為。",
+              "frame": "The school does not allow |.",
+              "tokens": [
+                "violent",
+                "behavior"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v008",
+              "word": "violence",
+              "part_of_speech": "名",
+              "marked": "We must stop the |violence|.",
+              "sentence": "We must stop the violence.",
+              "sentence_chinese": "我們必須制止暴力。",
+              "hint": "the violence 是 stop 的受詞，指要制止的行為。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v009",
+          "source": "課本 L9 9",
+          "files": [
+            "48"
+          ],
+          "examples": [
+            {
+              "en": "Debra loves all kinds of visual arts, including pottery, paintings, drawings, and films.",
+              "translation": "Debra 喜愛各種視覺藝術，包括陶藝、油畫、圖畫和電影。",
+              "source": "課本 L9 9（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "word": "visual",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "視覺的",
+              "en": "Debra loves all kinds of visual arts, including pottery, paintings, drawings, and films.",
+              "translation": "Debra 喜愛各種視覺藝術，包括陶藝、油畫、圖畫和電影。",
+              "source": "課本 L9 9（裁切處由 AI 補寫）",
+              "target": "visual",
+              "questions": [
+                {
+                  "en": "The movie has great |visual| effects.",
+                  "zh": "這部電影的視覺效果很棒。",
+                  "hint": "修飾 effects，說明是視覺方面的效果。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "圖片、視覺輔助資料，常用複數",
+              "en": "The teacher used visuals to explain the idea.",
+              "translation": "老師用圖像來解釋這個概念。",
+              "source": "AI A27",
+              "target": "visuals",
+              "questions": [
+                {
+                  "en": "The book uses |visuals| to explain each step.",
+                  "zh": "這本書用圖像解釋每一個步驟。",
+                  "hint": "visuals 是 uses 的受詞，複數形式指多張圖像。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "視覺的；圖片、視覺輔助資料，常用複數",
+          "sentence": "Debra loves all kinds of visual arts, including pottery, paintings, drawings, and films.",
+          "sentence_chinese": "Debra 喜愛各種視覺藝術，包括陶藝、油畫、圖畫和電影。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f020",
+              "links": [
+                "h2-3-u9-v009"
+              ],
+              "source": "課本 L9 9，練習情境由 AI 編寫",
+              "display": "visual arts",
+              "zh": "視覺藝術",
+              "cue": "視覺藝術",
+              "en": "She studies visual arts.",
+              "translation": "她學習視覺藝術。",
+              "frame": "She studies |.",
+              "tokens": [
+                "visual",
+                "arts"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f021",
+              "links": [
+                "h2-3-u9-v009"
+              ],
+              "source": "課本 L9 9，練習情境由 AI 編寫",
+              "display": "visual effect",
+              "zh": "視覺效果",
+              "cue": "視覺效果",
+              "en": "The lights create a great visual effect.",
+              "translation": "這些燈光營造出很棒的視覺效果。",
+              "frame": "The lights create a great |.",
+              "tokens": [
+                "visual",
+                "effect"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v009",
+              "word": "visual",
+              "part_of_speech": "形",
+              "marked": "The movie has great |visual| effects.",
+              "sentence": "The movie has great visual effects.",
+              "sentence_chinese": "這部電影的視覺效果很棒。",
+              "hint": "修飾 effects，說明是視覺方面的效果。"
+            },
+            {
+              "id": "h2-3-u9-v009",
+              "word": "visual",
+              "part_of_speech": "名",
+              "marked": "The book uses |visuals| to explain each step.",
+              "sentence": "The book uses visuals to explain each step.",
+              "sentence_chinese": "這本書用圖像解釋每一個步驟。",
+              "hint": "visuals 是 uses 的受詞，複數形式指多張圖像。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v010",
+          "source": "課本 L9 10",
+          "files": [
+            "48"
+          ],
+          "examples": [
+            {
+              "en": "This machine can check the level of air pollution in your apartment and help reduce it.",
+              "translation": "這台機器能檢查公寓裡的空氣污染程度，並協助降低污染。",
+              "source": "課本 L9 10（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The seaside factory was polluting the ocean with toxic chemicals.",
+              "translation": "海邊的工廠正用有毒化學物質污染海洋。",
+              "source": "課本 L9 10（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "air、water、noise、light 分別為不同常見搭配。pollute 是相關動詞。",
+          "word": "pollution",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "污染",
+              "en": "This machine can check the level of air pollution in your apartment and help reduce it.",
+              "translation": "這台機器能檢查公寓裡的空氣污染程度，並協助降低污染。",
+              "source": "課本 L9 10（裁切處由 AI 補寫）",
+              "target": "pollution",
+              "questions": [
+                {
+                  "en": "Air |pollution| can harm our health.",
+                  "zh": "空氣污染會危害健康。",
+                  "hint": "Air pollution 是 can harm 的主詞，核心名詞為 pollution。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "污染",
+          "sentence": "This machine can check the level of air pollution in your apartment and help reduce it.",
+          "sentence_chinese": "這台機器能檢查公寓裡的空氣污染程度，並協助降低污染。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f022",
+              "links": [
+                "h2-3-u9-v010"
+              ],
+              "source": "課本 L9 10，練習情境由 AI 編寫",
+              "display": "air pollution",
+              "zh": "空氣污染",
+              "cue": "空氣污染",
+              "en": "Cars can cause air pollution.",
+              "translation": "汽車會造成空氣污染。",
+              "frame": "Cars can cause |.",
+              "tokens": [
+                "air",
+                "pollution"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f023",
+              "links": [
+                "h2-3-u9-v010"
+              ],
+              "source": "課本 L9 10，練習情境由 AI 編寫",
+              "display": "water pollution",
+              "zh": "水污染",
+              "cue": "水污染",
+              "en": "The factory caused water pollution.",
+              "translation": "那座工廠造成了水污染。",
+              "frame": "The factory caused |.",
+              "tokens": [
+                "water",
+                "pollution"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f024",
+              "links": [
+                "h2-3-u9-v010"
+              ],
+              "source": "課本 L9 10，練習情境由 AI 編寫",
+              "display": "noise pollution",
+              "zh": "噪音污染",
+              "cue": "噪音污染",
+              "en": "We want to reduce noise pollution.",
+              "translation": "我們想降低噪音污染。",
+              "frame": "We want to reduce |.",
+              "tokens": [
+                "noise",
+                "pollution"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f025",
+              "links": [
+                "h2-3-u9-v010"
+              ],
+              "source": "課本 L9 10，練習情境由 AI 編寫",
+              "display": "light pollution",
+              "zh": "光害",
+              "cue": "光害",
+              "en": "It is hard to see stars because of light pollution.",
+              "translation": "因為光害，我們很難看到星星。",
+              "frame": "It is hard to see stars because of |.",
+              "tokens": [
+                "light",
+                "pollution"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f026",
+              "links": [
+                "h2-3-u9-v010"
+              ],
+              "source": "課本 L9 10，練習情境由 AI 編寫",
+              "display": "pollute A with B",
+              "zh": "用 B 污染 A",
+              "cue": "用廢棄物污染河川",
+              "en": "Some factories pollute rivers with waste.",
+              "translation": "有些工廠用廢棄物污染河川。",
+              "frame": "Some factories |.",
+              "tokens": [
+                "pollute",
+                "rivers",
+                "with",
+                "waste"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v010",
+              "word": "pollution",
+              "part_of_speech": "名",
+              "marked": "Air |pollution| can harm our health.",
+              "sentence": "Air pollution can harm our health.",
+              "sentence_chinese": "空氣污染會危害健康。",
+              "hint": "Air pollution 是 can harm 的主詞，核心名詞為 pollution。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v011",
+          "source": "課本 L9 11",
+          "files": [
+            "48"
+          ],
+          "examples": [
+            {
+              "en": "Excuse me, sir. You need to get special permission for using a camera in the museum.",
+              "translation": "不好意思，先生。在博物館內使用攝影機需要特別許可。",
+              "source": "課本 L9 11（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "When the seat belt signs are on, passengers on the airplane are not permitted to stand up.",
+              "translation": "安全帶警示燈亮起時，飛機上的乘客不能站起來。",
+              "source": "課本 L9 11"
+            }
+          ],
+          "note": "例句右側裁切，建議正式練習用 permission for the trip 表示對某事的許可。permit 為相關動詞。",
+          "word": "permission",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "許可、准許",
+              "en": "Excuse me, sir. You need to get special permission for using a camera in the museum.",
+              "translation": "不好意思，先生。在博物館內使用攝影機需要特別許可。",
+              "source": "課本 L9 11（裁切處由 AI 補寫）",
+              "target": "permission",
+              "questions": [
+                {
+                  "en": "We need your |permission| to enter.",
+                  "zh": "我們需要你的許可才能進入。",
+                  "hint": "your 後面接名詞，表示需要得到的許可。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "許可、准許",
+          "sentence": "Excuse me, sir. You need to get special permission for using a camera in the museum.",
+          "sentence_chinese": "不好意思，先生。在博物館內使用攝影機需要特別許可。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f027",
+              "links": [
+                "h2-3-u9-v011"
+              ],
+              "source": "課本 L9 11，練習情境由 AI 編寫",
+              "display": "permission for sth.",
+              "zh": "某事的許可",
+              "cue": "旅行所需的許可",
+              "en": "We need permission for the trip.",
+              "translation": "這趟旅行需要取得許可。",
+              "frame": "We need |.",
+              "tokens": [
+                "permission",
+                "for",
+                "the",
+                "trip"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f028",
+              "links": [
+                "h2-3-u9-v011"
+              ],
+              "source": "課本 L9 11，練習情境由 AI 編寫",
+              "display": "ask (sb.) for permission",
+              "zh": "請求某人許可",
+              "cue": "徵求老師的許可",
+              "en": "Please ask your teacher for permission.",
+              "translation": "請先徵求老師的許可。",
+              "frame": "Please |.",
+              "tokens": [
+                "ask",
+                "your",
+                "teacher",
+                "for",
+                "permission"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f029",
+              "links": [
+                "h2-3-u9-v011"
+              ],
+              "source": "課本 L9 11，練習情境由 AI 編寫",
+              "display": "be permitted to V",
+              "zh": "被允許做某事",
+              "cue": "獲准進入",
+              "en": "You will be permitted to enter at noon.",
+              "translation": "中午你就可以獲准進入。",
+              "frame": "You will | at noon.",
+              "tokens": [
+                "be",
+                "permitted",
+                "to",
+                "enter"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f052",
+              "links": [
+                "h2-3-u9-v011"
+              ],
+              "source": "AI A28，練習情境由 AI 編寫",
+              "display": "without permission",
+              "zh": "未經許可",
+              "cue": "未經許可",
+              "en": "Don’t enter without permission.",
+              "translation": "未經許可請勿進入。",
+              "frame": "Don’t enter |.",
+              "tokens": [
+                "without",
+                "permission"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "without",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": [],
+              "example": "Don’t enter without permission.",
+              "example_zh": "未經許可請勿進入。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v011",
+              "word": "permission",
+              "part_of_speech": "名",
+              "marked": "We need your |permission| to enter.",
+              "sentence": "We need your permission to enter.",
+              "sentence_chinese": "我們需要你的許可才能進入。",
+              "hint": "your 後面接名詞，表示需要得到的許可。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v012",
+          "source": "課本 L9 12",
+          "files": [
+            "48",
+            "49"
+          ],
+          "examples": [
+            {
+              "en": "Cassandra put a lot of effort into her science project and her teacher praised it in the end.",
+              "translation": "Cassandra 很努力做科學作業，最後老師稱讚了她的作品。",
+              "source": "課本 L9 12（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The father made an effort to get home in time for dinner, but he was still late.",
+              "translation": "爸爸努力趕回家吃晚餐，但還是遲到了。",
+              "source": "課本 L9 12（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "後兩項的 to 引導不定詞。",
+          "word": "effort",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "努力",
+              "en": "Cassandra put a lot of effort into her science project and her teacher praised it in the end.",
+              "translation": "Cassandra 很努力做科學作業，最後老師稱讚了她的作品。",
+              "source": "課本 L9 12（裁切處由 AI 補寫）",
+              "target": "effort",
+              "questions": [
+                {
+                  "en": "Your |effort| made a difference.",
+                  "zh": "你的努力帶來了改變。",
+                  "hint": "Your effort 是 made 的主詞，指付出的努力。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "努力",
+          "sentence": "Cassandra put a lot of effort into her science project and her teacher praised it in the end.",
+          "sentence_chinese": "Cassandra 很努力做科學作業，最後老師稱讚了她的作品。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f030",
+              "links": [
+                "h2-3-u9-v012"
+              ],
+              "source": "課本 L9 12，練習情境由 AI 編寫",
+              "display": "put effort into sth.",
+              "zh": "在某事上下功夫",
+              "cue": "在學習上付出努力",
+              "en": "I put effort into my studies.",
+              "translation": "我在課業上下功夫。",
+              "frame": "I |.",
+              "tokens": [
+                "put",
+                "effort",
+                "into",
+                "my",
+                "studies"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "into",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f031",
+              "links": [
+                "h2-3-u9-v012"
+              ],
+              "source": "課本 L9 12，練習情境由 AI 編寫",
+              "display": "make an effort to V",
+              "zh": "努力做某事",
+              "cue": "努力準時抵達",
+              "en": "Please make an effort to arrive on time.",
+              "translation": "請盡量準時到達。",
+              "frame": "Please | on time.",
+              "tokens": [
+                "make",
+                "an",
+                "effort",
+                "to",
+                "arrive"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f032",
+              "links": [
+                "h2-3-u9-v012"
+              ],
+              "source": "課本 L9 12，練習情境由 AI 編寫",
+              "display": "spare no effort to V",
+              "zh": "不遺餘力做某事",
+              "cue": "不遺餘力地幫忙",
+              "en": "We will spare no effort to help you.",
+              "translation": "我們會不遺餘力地幫助你。",
+              "frame": "We will | you.",
+              "tokens": [
+                "spare",
+                "no",
+                "effort",
+                "to",
+                "help"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v012",
+              "word": "effort",
+              "part_of_speech": "名",
+              "marked": "Your |effort| made a difference.",
+              "sentence": "Your effort made a difference.",
+              "sentence_chinese": "你的努力帶來了改變。",
+              "hint": "Your effort 是 made 的主詞，指付出的努力。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v013",
+          "source": "課本 L9 13",
+          "files": [
+            "49"
+          ],
+          "examples": [
+            {
+              "en": "Leaders of various local communities are meeting today to express their ideas about how to clean up their streets.",
+              "translation": "許多當地社區的領導者今天聚在一起，表達清理街道的想法。",
+              "source": "課本 L9 13（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "word": "community",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "社區",
+              "en": "Leaders of various local communities are meeting today to express their ideas about how to clean up their streets.",
+              "translation": "許多當地社區的領導者今天聚在一起，表達清理街道的想法。",
+              "source": "課本 L9 13（裁切處由 AI 補寫）",
+              "target": "communities",
+              "questions": [
+                {
+                  "en": "Our |community| has a new park.",
+                  "zh": "我們的社區有一座新公園。",
+                  "hint": "Our community 是 has 的主詞，指一個社區。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "社區",
+          "sentence": "Leaders of various local communities are meeting today to express their ideas about how to clean up their streets.",
+          "sentence_chinese": "許多當地社區的領導者今天聚在一起，表達清理街道的想法。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f033",
+              "links": [
+                "h2-3-u9-v013"
+              ],
+              "source": "課本 L9 13，練習情境由 AI 編寫",
+              "display": "local community",
+              "zh": "當地社區",
+              "cue": "當地社區",
+              "en": "The project helps the local community.",
+              "translation": "這項計畫能幫助當地社區。",
+              "frame": "The project helps the |.",
+              "tokens": [
+                "local",
+                "community"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f034",
+              "links": [
+                "h2-3-u9-v013"
+              ],
+              "source": "課本 L9 13，練習情境由 AI 編寫",
+              "display": "community service",
+              "zh": "社區服務",
+              "cue": "社區服務",
+              "en": "Our class does community service every month.",
+              "translation": "我們班每個月都做社區服務。",
+              "frame": "Our class does | every month.",
+              "tokens": [
+                "community",
+                "service"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v013",
+              "word": "community",
+              "part_of_speech": "名",
+              "marked": "Our |community| has a new park.",
+              "sentence": "Our community has a new park.",
+              "sentence_chinese": "我們的社區有一座新公園。",
+              "hint": "Our community 是 has 的主詞，指一個社區。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v014",
+          "source": "課本 L9 14",
+          "files": [
+            "49"
+          ],
+          "examples": [
+            {
+              "en": "Most people in Taiwan associate Beethoven’s “For Elise” with the coming of the garbage truck.",
+              "translation": "臺灣大多數人會把貝多芬的《給愛麗絲》和垃圾車的到來聯想在一起。",
+              "source": "課本 L9 14（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "In order to read, a person must be able to make an association between letters and the sounds they represent.",
+              "translation": "為了閱讀，人必須能把字母和它們代表的聲音聯想在一起。",
+              "source": "課本 L9 14"
+            }
+          ],
+          "note": "associated 有關的，association 聯想。兩者都不是 associate 的另一種詞性。",
+          "word": "associate",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "聯想",
+              "en": "Most people in Taiwan associate Beethoven’s “For Elise” with the coming of the garbage truck.",
+              "translation": "臺灣大多數人會把貝多芬的《給愛麗絲》和垃圾車的到來聯想在一起。",
+              "source": "課本 L9 14（裁切處由 AI 補寫）",
+              "target": "associate",
+              "questions": [
+                {
+                  "en": "I |associate| this song with summer.",
+                  "zh": "這首歌讓我聯想到夏天。",
+                  "hint": "主詞 I 後為主要動詞，this song 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "工作夥伴、同事",
+              "en": "She introduced me to a business associate.",
+              "translation": "她把我介紹給一位生意夥伴。",
+              "source": "AI A29",
+              "target": "associate",
+              "questions": [
+                {
+                  "en": "I met an |associate| of my father’s.",
+                  "zh": "我遇見了父親的一位工作夥伴。",
+                  "hint": "an 後接可數名詞，指一位工作夥伴。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "聯想；工作夥伴、同事",
+          "sentence": "Most people in Taiwan associate Beethoven’s “For Elise” with the coming of the garbage truck.",
+          "sentence_chinese": "臺灣大多數人會把貝多芬的《給愛麗絲》和垃圾車的到來聯想在一起。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f035",
+              "links": [
+                "h2-3-u9-v014"
+              ],
+              "source": "課本 L9 14，練習情境由 AI 編寫",
+              "display": "associate A with B",
+              "zh": "把 A 和 B 聯想在一起",
+              "cue": "把雪和冬天聯想在一起",
+              "en": "I associate snow with winter.",
+              "translation": "雪會讓我想到冬天。",
+              "frame": "I |.",
+              "tokens": [
+                "associate",
+                "snow",
+                "with",
+                "winter"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f036",
+              "links": [
+                "h2-3-u9-v014"
+              ],
+              "source": "課本 L9 14，練習情境由 AI 編寫",
+              "display": "association between A and B",
+              "zh": "A 和 B 之間的關聯",
+              "cue": "顏色和心情之間的關聯",
+              "en": "We studied the association between color and mood.",
+              "translation": "我們研究顏色和心情之間的關聯。",
+              "frame": "We studied the |.",
+              "tokens": [
+                "association",
+                "between",
+                "color",
+                "and",
+                "mood"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "between",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f053",
+              "links": [
+                "h2-3-u9-v014"
+              ],
+              "source": "AI A30，練習情境由 AI 編寫",
+              "display": "be associated with …",
+              "zh": "與⋯有關聯",
+              "cue": "與壓力有關",
+              "en": "Headaches can be associated with stress.",
+              "translation": "頭痛可能和壓力有關。",
+              "frame": "Headaches can |.",
+              "tokens": [
+                "be",
+                "associated",
+                "with",
+                "stress"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "of",
+                "to",
+                "on",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "This song is associated with summer.",
+              "example_zh": "這首歌讓人聯想到夏天。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v014",
+              "word": "associate",
+              "part_of_speech": "動",
+              "marked": "I |associate| this song with summer.",
+              "sentence": "I associate this song with summer.",
+              "sentence_chinese": "這首歌讓我聯想到夏天。",
+              "hint": "主詞 I 後為主要動詞，this song 是受詞。"
+            },
+            {
+              "id": "h2-3-u9-v014",
+              "word": "associate",
+              "part_of_speech": "名",
+              "marked": "I met an |associate| of my father’s.",
+              "sentence": "I met an associate of my father’s.",
+              "sentence_chinese": "我遇見了父親的一位工作夥伴。",
+              "hint": "an 後接可數名詞，指一位工作夥伴。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v015",
+          "source": "課本 L9 15",
+          "files": [
+            "49",
+            "50"
+          ],
+          "examples": [
+            {
+              "en": "Studies show that better education can lead to a drop in criminal behavior.",
+              "translation": "研究顯示，較好的教育能減少犯罪行為。",
+              "source": "課本 L9 15"
+            },
+            {
+              "en": "The police are searching the community for a criminal who just beat up two people for no reason.",
+              "translation": "警方在社區裡搜尋一名剛才無故毆打兩人的罪犯。",
+              "source": "課本 L9 15（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "Taiwan has one of the lowest rates of violent crime in the world.",
+              "translation": "臺灣是全球暴力犯罪率最低的地區之一。",
+              "source": "課本 L9 15（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "If you commit a crime, you may have trouble getting a passport in the future.",
+              "translation": "如果犯罪，將來申請護照可能會遇到困難。",
+              "source": "課本 L9 15（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "crime 為相關名詞。",
+          "word": "criminal",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "犯罪的",
+              "en": "Studies show that better education can lead to a drop in criminal behavior.",
+              "translation": "研究顯示，較好的教育能減少犯罪行為。",
+              "source": "課本 L9 15",
+              "target": "criminal",
+              "questions": [
+                {
+                  "en": "The police found no |criminal| activity.",
+                  "zh": "警方沒有發現犯罪活動。",
+                  "hint": "修飾 activity，說明活動的性質。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            },
+            {
+              "pos": "名",
+              "zh": "罪犯",
+              "en": "The police are searching the community for a criminal who just beat up two people for no reason.",
+              "translation": "警方在社區裡搜尋一名剛才無故毆打兩人的罪犯。",
+              "source": "課本 L9 15（裁切處由 AI 補寫）",
+              "target": "criminal",
+              "questions": [
+                {
+                  "en": "The police caught the |criminal|.",
+                  "zh": "警方抓到了罪犯。",
+                  "hint": "the criminal 是 caught 的受詞，指被抓到的人。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "犯罪的；罪犯",
+          "sentence": "Studies show that better education can lead to a drop in criminal behavior.",
+          "sentence_chinese": "研究顯示，較好的教育能減少犯罪行為。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f037",
+              "links": [
+                "h2-3-u9-v015"
+              ],
+              "source": "課本 L9 15，練習情境由 AI 編寫",
+              "display": "criminal behavior",
+              "zh": "犯罪行為",
+              "cue": "犯罪行為",
+              "en": "The report looks at criminal behavior.",
+              "translation": "這份報告探討犯罪行為。",
+              "frame": "The report looks at |.",
+              "tokens": [
+                "criminal",
+                "behavior"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f038",
+              "links": [
+                "h2-3-u9-v015"
+              ],
+              "source": "課本 L9 15，練習情境由 AI 編寫",
+              "display": "criminal record",
+              "zh": "犯罪紀錄",
+              "cue": "犯罪紀錄",
+              "en": "He has no criminal record.",
+              "translation": "他沒有犯罪紀錄。",
+              "frame": "He has no |.",
+              "tokens": [
+                "criminal",
+                "record"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f039",
+              "links": [
+                "h2-3-u9-v015"
+              ],
+              "source": "課本 L9 15，練習情境由 AI 編寫",
+              "display": "violent crime",
+              "zh": "暴力犯罪",
+              "cue": "暴力犯罪",
+              "en": "The city wants to reduce violent crime.",
+              "translation": "市政府希望減少暴力犯罪。",
+              "frame": "The city wants to reduce |.",
+              "tokens": [
+                "violent",
+                "crime"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f040",
+              "links": [
+                "h2-3-u9-v015"
+              ],
+              "source": "課本 L9 15，練習情境由 AI 編寫",
+              "display": "commit a crime",
+              "zh": "犯罪",
+              "cue": "犯罪",
+              "en": "Did he commit a crime?",
+              "translation": "他犯罪了嗎？",
+              "frame": "Did he |?",
+              "tokens": [
+                "commit",
+                "a",
+                "crime"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ],
+          "answers": [
+            "形",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v015",
+              "word": "criminal",
+              "part_of_speech": "形",
+              "marked": "The police found no |criminal| activity.",
+              "sentence": "The police found no criminal activity.",
+              "sentence_chinese": "警方沒有發現犯罪活動。",
+              "hint": "修飾 activity，說明活動的性質。"
+            },
+            {
+              "id": "h2-3-u9-v015",
+              "word": "criminal",
+              "part_of_speech": "名",
+              "marked": "The police caught the |criminal|.",
+              "sentence": "The police caught the criminal.",
+              "sentence_chinese": "警方抓到了罪犯。",
+              "hint": "the criminal 是 caught 的受詞，指被抓到的人。"
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-v016",
+          "source": "課本 L9 16",
+          "files": [
+            "50"
+          ],
+          "examples": [
+            {
+              "en": "It is hard for most people to imagine the destructive power of modern bombs.",
+              "translation": "大多數人很難想像現代炸彈的毀滅性威力。",
+              "source": "課本 L9 16（裁切處由 AI 補寫）"
+            },
+            {
+              "en": "The strong winds completely destroyed the wooden fence around the farmer’s land.",
+              "translation": "強風徹底摧毀了農夫土地周圍的木圍欄。",
+              "source": "課本 L9 16"
+            },
+            {
+              "en": "According to this report, air pollution could result in the destruction of many ancient pieces of art someday.",
+              "translation": "根據報導，空氣污染將來可能造成許多古代藝術品遭到破壞。",
+              "source": "課本 L9 16"
+            }
+          ],
+          "note": "constructive 建設性的。destroy 與 destruction 為相關字。本頁已進入單字測驗。",
+          "word": "destructive",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "破壞性的、毀滅性的",
+              "en": "It is hard for most people to imagine the destructive power of modern bombs.",
+              "translation": "大多數人很難想像現代炸彈的毀滅性威力。",
+              "source": "課本 L9 16（裁切處由 AI 補寫）",
+              "target": "destructive",
+              "questions": [
+                {
+                  "en": "The storm was very |destructive|.",
+                  "zh": "這場暴風雨破壞力很強。",
+                  "hint": "very 修飾形容詞，描述暴風雨的破壞力。",
+                  "source": "AI 句中練習"
+                }
+              ]
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "破壞性的、毀滅性的",
+          "sentence": "It is hard for most people to imagine the destructive power of modern bombs.",
+          "sentence_chinese": "大多數人很難想像現代炸彈的毀滅性威力。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f041",
+              "links": [
+                "h2-3-u9-v016"
+              ],
+              "source": "課本 L9 16，練習情境由 AI 編寫",
+              "display": "destructive power",
+              "zh": "毀滅性的力量",
+              "cue": "毀滅性的力量",
+              "en": "We saw the storm’s destructive power.",
+              "translation": "我們見識到了暴風雨的破壞力。",
+              "frame": "We saw the storm’s |.",
+              "tokens": [
+                "destructive",
+                "power"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f042",
+              "links": [
+                "h2-3-u9-v016"
+              ],
+              "source": "課本 L9 16，練習情境由 AI 編寫",
+              "display": "destruction of sth.",
+              "zh": "某事物遭到破壞",
+              "cue": "森林遭到破壞",
+              "en": "We must stop the destruction of forests.",
+              "translation": "我們必須阻止森林被破壞。",
+              "frame": "We must stop the |.",
+              "tokens": [
+                "destruction",
+                "of",
+                "forests"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            },
+            {
+              "id": "h2-3-u9-f054",
+              "links": [
+                "h2-3-u9-v016"
+              ],
+              "source": "AI A31，練習情境由 AI 編寫",
+              "display": "have a destructive effect on …",
+              "zh": "對⋯造成破壞性影響",
+              "cue": "對森林有破壞性影響",
+              "en": "Fires can have a destructive effect on forests.",
+              "translation": "火災會對森林造成破壞性的影響。",
+              "frame": "Fires can |.",
+              "tokens": [
+                "have",
+                "a",
+                "destructive",
+                "effect",
+                "on",
+                "forests"
+              ],
+              "prep": [
+                4
+              ],
+              "bank": [
+                "on",
+                "in",
+                "of",
+                "to",
+                "with",
+                "for"
+              ],
+              "alternatives": [],
+              "example": "The storm had a destructive effect on local farms.",
+              "example_zh": "暴風雨對當地農場造成破壞。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-3-u9-v016",
+              "word": "destructive",
+              "part_of_speech": "形",
+              "marked": "The storm was very |destructive|.",
+              "sentence": "The storm was very destructive.",
+              "sentence_chinese": "這場暴風雨破壞力很強。",
+              "hint": "very 修飾形容詞，描述暴風雨的破壞力。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h2-3-u9-p001",
+          "source": "課本 L9 P1",
+          "files": [
+            "51"
+          ],
+          "examples": [
+            {
+              "en": "The T-shirt you are trying on right now also comes in white, black, and navy blue.",
+              "translation": "你現在試穿的 T 恤還有白色、黑色和海軍藍。",
+              "source": "課本 L9 P1（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "此處指商品有某種款式。",
+          "phrase": "come in",
+          "chinese": "有某種形狀、尺寸或顏色",
+          "sentence": "The T-shirt you are trying on right now also comes in white, black, and navy blue.",
+          "sentence_chinese": "你現在試穿的 T 恤還有白色、黑色和海軍藍。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f043",
+              "links": [
+                "h2-3-u9-p001"
+              ],
+              "source": "課本 L9 P1，練習情境由 AI 編寫",
+              "display": "come in + 顏色、尺寸",
+              "zh": "有某種顏色或尺寸可選",
+              "cue": "有三種顏色可選",
+              "en": "These bags come in three colors.",
+              "translation": "這些包包有三種顏色可選。",
+              "frame": "These bags |.",
+              "tokens": [
+                "come",
+                "in",
+                "three",
+                "colors"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "in",
+                "of",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-p002",
+          "source": "課本 L9 P2",
+          "files": [
+            "51"
+          ],
+          "examples": [
+            {
+              "en": "In the term WHO, W stands for “World,” H stands for “Health,” and O stands for “Organization.”",
+              "translation": "WHO 中的 W 代表世界、H 代表健康、O 代表組織。",
+              "source": "課本 L9 P2（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "phrase": "stand for",
+          "chinese": "代表、為⋯⋯的縮寫",
+          "sentence": "In the term WHO, W stands for “World,” H stands for “Health,” and O stands for “Organization.”",
+          "sentence_chinese": "WHO 中的 W 代表世界、H 代表健康、O 代表組織。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f044",
+              "links": [
+                "h2-3-u9-p002"
+              ],
+              "source": "課本 L9 P2，練習情境由 AI 編寫",
+              "display": "stand for …",
+              "zh": "代表、為⋯⋯的縮寫",
+              "cue": "代表",
+              "en": "What does this sign stand for?",
+              "translation": "這個符號代表什麼？",
+              "frame": "What does this sign |?",
+              "tokens": [
+                "stand",
+                "for"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "of",
+                "to",
+                "with",
+                "on"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-p003",
+          "source": "課本 L9 P3",
+          "files": [
+            "51"
+          ],
+          "examples": [
+            {
+              "en": "Mr. Rogers wants to have nothing but happiness and quality time with his family.",
+              "translation": "Rogers 先生只想要快樂，以及與家人好好相處的寶貴時光。",
+              "source": "課本 L9 P3（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "本課按 only 的整體意思練拼圖，不把 but 單獨分類出題。",
+          "phrase": "nothing but",
+          "chinese": "只不過是、僅僅",
+          "sentence": "Mr. Rogers wants to have nothing but happiness and quality time with his family.",
+          "sentence_chinese": "Rogers 先生只想要快樂，以及與家人好好相處的寶貴時光。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f045",
+              "links": [
+                "h2-3-u9-p003"
+              ],
+              "source": "課本 L9 P3，練習情境由 AI 編寫",
+              "display": "nothing but",
+              "zh": "只不過是、僅僅",
+              "cue": "只有",
+              "en": "We heard nothing but the wind.",
+              "translation": "我們只聽見風聲。",
+              "frame": "We heard | the wind.",
+              "tokens": [
+                "nothing",
+                "but"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-p004",
+          "source": "課本 L9 P4",
+          "files": [
+            "51"
+          ],
+          "examples": [
+            {
+              "en": "Betsy asked her husband to get rid of all the disgusting rotten food in the refrigerator.",
+              "translation": "Betsy 要丈夫丟掉冰箱裡所有令人作嘔的腐爛食物。",
+              "source": "課本 L9 P4（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "",
+          "phrase": "get rid of",
+          "chinese": "去除、擺脫",
+          "sentence": "Betsy asked her husband to get rid of all the disgusting rotten food in the refrigerator.",
+          "sentence_chinese": "Betsy 要丈夫丟掉冰箱裡所有令人作嘔的腐爛食物。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f046",
+              "links": [
+                "h2-3-u9-p004"
+              ],
+              "source": "課本 L9 P4，練習情境由 AI 編寫",
+              "display": "get rid of …",
+              "zh": "擺脫、去除",
+              "cue": "去除",
+              "en": "How can I get rid of this smell?",
+              "translation": "我要怎麼去除這股味道？",
+              "frame": "How can I | this smell?",
+              "tokens": [
+                "get",
+                "rid",
+                "of"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "id": "h2-3-u9-p005",
+          "source": "課本 L9 P5",
+          "files": [
+            "52"
+          ],
+          "examples": [
+            {
+              "en": "When it comes to decorating the Christmas tree, many families like to put the star or angel on top last.",
+              "translation": "說到裝飾聖誕樹，許多家庭喜歡最後才把星星或天使放到樹頂。",
+              "source": "課本 L9 P5（裁切處由 AI 補寫）"
+            }
+          ],
+          "note": "to 為介系詞。下方已進入片語測驗。",
+          "phrase": "when it comes to",
+          "chinese": "當談到⋯⋯時",
+          "sentence": "When it comes to decorating the Christmas tree, many families like to put the star or angel on top last.",
+          "sentence_chinese": "說到裝飾聖誕樹，許多家庭喜歡最後才把星星或天使放到樹頂。",
+          "patterns": [
+            {
+              "id": "h2-3-u9-f047",
+              "links": [
+                "h2-3-u9-p005"
+              ],
+              "source": "課本 L9 P5，練習情境由 AI 編寫",
+              "display": "when it comes to N / V-ing",
+              "zh": "當談到⋯⋯時",
+              "cue": "說到烹飪",
+              "en": "Dad is an expert when it comes to cooking.",
+              "translation": "說到烹飪，爸爸可是專家。",
+              "frame": "Dad is an expert |.",
+              "tokens": [
+                "when",
+                "it",
+                "comes",
+                "to",
+                "cooking"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "to",
+                "in",
+                "of",
+                "with",
+                "on",
+                "for"
+              ],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {
+            "pattern": "detailed description _ the park",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "公園的詳細描述",
+            "en": "She wrote a detailed description of the park.",
+            "tr": "她寫了一份公園的詳細描述。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ detail",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "詳細地",
+            "en": "Please explain it in detail.",
+            "tr": "請詳細說明。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ a mess",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "一片凌亂",
+            "en": "My room is in a mess.",
+            "tr": "我的房間一片凌亂。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "freedom _ expression",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "言論自由",
+            "en": "We value freedom of expression.",
+            "tr": "我們重視言論自由。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "an expression _ love",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "一種愛的表現",
+            "en": "The gift was an expression of love.",
+            "tr": "這份禮物是愛的表現。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ my opinion",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "依我之見",
+            "en": "It’s worth a try, in my opinion.",
+            "tr": "依我之見，這值得一試。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "contrast the past _ the present",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "把過去和現在作對比",
+            "en": "Let’s contrast the past with the present.",
+            "tr": "我們來對比過去和現在。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "contrast _ light and dark",
+            "groups": [
+              [
+                "between"
+              ]
+            ],
+            "zh": "明暗之間的對比",
+            "en": "I love the contrast between light and dark.",
+            "tr": "我喜歡明暗之間的對比。",
+            "bank": [
+              "between",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ contrast _ yesterday",
+            "groups": [
+              [
+                "in",
+                "with"
+              ],
+              [
+                "in",
+                "to"
+              ]
+            ],
+            "zh": "與昨天相比",
+            "en": "Today is warm in contrast with yesterday.",
+            "tr": "跟昨天相比，今天很暖和。",
+            "bank": [
+              "in",
+              "with",
+              "to",
+              "of",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ horror",
+            "groups": [
+              [
+                "in"
+              ],
+              [
+                "with"
+              ]
+            ],
+            "zh": "驚恐地",
+            "en": "She watched in horror as the tree fell.",
+            "tr": "她驚恐地看著那棵樹倒下。",
+            "bank": [
+              "in",
+              "with",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "_ my horror",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令我驚恐的是",
+            "en": "The door opened by itself, to my horror.",
+            "tr": "令我驚恐的是，門自己打開了。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "a look _ innocence",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "一臉無辜的神情",
+            "en": "He gave me a look of innocence.",
+            "tr": "他一臉無辜地看著我。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ all innocence",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "毫無惡意地",
+            "en": "I asked in all innocence.",
+            "tr": "我問這個問題時毫無惡意。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "use _ violence _ children",
+            "groups": [
+              [
+                "of",
+                "against"
+              ]
+            ],
+            "zh": "對兒童使用暴力",
+            "en": "We oppose the use of violence against children.",
+            "tr": "我們反對對兒童使用暴力。",
+            "bank": [
+              "of",
+              "against",
+              "in",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "pollute rivers _ waste",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "用廢棄物污染河川",
+            "en": "Some factories pollute rivers with waste.",
+            "tr": "有些工廠用廢棄物污染河川。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "permission _ the trip",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "旅行所需的許可",
+            "en": "We need permission for the trip.",
+            "tr": "這趟旅行需要取得許可。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "ask your teacher _ permission",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "徵求老師的許可",
+            "en": "Please ask your teacher for permission.",
+            "tr": "請先徵求老師的許可。",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "put effort _ my studies",
+            "groups": [
+              [
+                "into"
+              ]
+            ],
+            "zh": "在學習上付出努力",
+            "en": "I put effort into my studies.",
+            "tr": "我在課業上下功夫。",
+            "bank": [
+              "into",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "associate snow _ winter",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "把雪和冬天聯想在一起",
+            "en": "I associate snow with winter.",
+            "tr": "雪會讓我想到冬天。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "association _ color and mood",
+            "groups": [
+              [
+                "between"
+              ]
+            ],
+            "zh": "顏色和心情之間的關聯",
+            "en": "We studied the association between color and mood.",
+            "tr": "我們研究顏色和心情之間的關聯。",
+            "bank": [
+              "between",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "destruction _ forests",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "森林遭到破壞",
+            "en": "We must stop the destruction of forests.",
+            "tr": "我們必須阻止森林被破壞。",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "come _ three colors",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "有三種顏色可選",
+            "en": "These bags come in three colors.",
+            "tr": "這些包包有三種顏色可選。",
+            "bank": [
+              "in",
+              "of",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "stand _",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "代表",
+            "en": "What does this sign stand for?",
+            "tr": "這個符號代表什麼？",
+            "bank": [
+              "for",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          },
+          {
+            "pattern": "get rid _",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "去除",
+            "en": "How can I get rid of this smell?",
+            "tr": "我要怎麼去除這股味道？",
+            "bank": [
+              "of",
+              "in",
+              "to",
+              "with",
+              "on",
+              "for"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "when it comes _ cooking",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "說到烹飪",
+            "en": "Dad is an expert when it comes to cooking.",
+            "tr": "說到烹飪，爸爸可是專家。",
+            "bank": [
+              "to",
+              "in",
+              "of",
+              "with",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "give your opinion _ the plan",
+            "groups": [
+              [
+                "on"
+              ],
+              [
+                "about"
+              ],
+              [
+                "of"
+              ]
+            ],
+            "zh": "就計畫發表意見",
+            "en": "Please give your opinion on the plan.",
+            "tr": "請就這項計畫發表意見。",
+            "bank": [
+              "on",
+              "about",
+              "of",
+              "in",
+              "to",
+              "with"
+            ]
+          },
+          {
+            "pattern": "_ permission",
+            "groups": [
+              [
+                "without"
+              ]
+            ],
+            "zh": "未經許可",
+            "en": "Don’t enter without permission.",
+            "tr": "未經許可請勿進入。",
+            "bank": [
+              "without",
+              "in",
+              "of",
+              "to",
+              "with",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "be associated _ stress",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "與壓力有關",
+            "en": "Headaches can be associated with stress.",
+            "tr": "頭痛可能和壓力有關。",
+            "bank": [
+              "with",
+              "in",
+              "of",
+              "to",
+              "on",
+              "for"
+            ]
+          },
+          {
+            "pattern": "have a destructive effect _ forests",
+            "groups": [
+              [
+                "on"
+              ]
+            ],
+            "zh": "對森林有破壞性影響",
+            "en": "Fires can have a destructive effect on forests.",
+            "tr": "火災會對森林造成破壞性的影響。",
+            "bank": [
+              "on",
+              "in",
+              "of",
+              "to",
+              "with",
+              "for"
+            ]
+          }
+        ]
+      ],
+      "puzzles": [
+        {
+          "id": "h2-3-u9-f001",
+          "tokens": [
+            "detailed",
+            "description",
+            "of",
+            "the",
+            "park"
+          ],
+          "x": [
+            "detailed description of the park",
+            "對⋯⋯的詳細描述",
+            "She wrote a |.",
+            "她寫了一份公園的詳細描述。"
+          ],
+          "orders": [
+            "detailed description of the park"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f002",
+          "tokens": [
+            "in",
+            "detail"
+          ],
+          "x": [
+            "in detail",
+            "詳細地",
+            "Please explain it |.",
+            "請詳細說明。"
+          ],
+          "orders": [
+            "in detail"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f003",
+          "tokens": [
+            "in",
+            "a",
+            "mess"
+          ],
+          "x": [
+            "in a mess",
+            "一片凌亂",
+            "My room is |.",
+            "我的房間一片凌亂。"
+          ],
+          "orders": [
+            "in a mess"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f004",
+          "tokens": [
+            "a",
+            "real",
+            "mess"
+          ],
+          "x": [
+            "a real mess",
+            "一團糟",
+            "The kitchen was |.",
+            "廚房真是一團糟。"
+          ],
+          "orders": [
+            "a real mess"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f005",
+          "tokens": [
+            "express",
+            "your",
+            "view"
+          ],
+          "x": [
+            "express your view",
+            "表達自己的觀點",
+            "Please | clearly.",
+            "請清楚表達你的觀點。"
+          ],
+          "orders": [
+            "express your view"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f006",
+          "tokens": [
+            "express",
+            "myself"
+          ],
+          "x": [
+            "express myself",
+            "表達自己的感受",
+            "I use art to |.",
+            "我透過藝術表達自己。"
+          ],
+          "orders": [
+            "express myself"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f007",
+          "tokens": [
+            "freedom",
+            "of",
+            "expression"
+          ],
+          "x": [
+            "freedom of expression",
+            "言論表達的自由",
+            "We value |.",
+            "我們重視言論自由。"
+          ],
+          "orders": [
+            "freedom of expression"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f008",
+          "tokens": [
+            "an",
+            "expression",
+            "of",
+            "love"
+          ],
+          "x": [
+            "an expression of love",
+            "某事物的表現",
+            "The gift was |.",
+            "這份禮物是愛的表現。"
+          ],
+          "orders": [
+            "an expression of love"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f009",
+          "tokens": [
+            "in",
+            "my",
+            "opinion"
+          ],
+          "x": [
+            "in my opinion",
+            "依某人之見",
+            "It’s worth a try, |.",
+            "依我之見，這值得一試。"
+          ],
+          "orders": [
+            "in my opinion"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f010",
+          "tokens": [
+            "contrast",
+            "the",
+            "past",
+            "with",
+            "the",
+            "present"
+          ],
+          "x": [
+            "contrast the past with the present",
+            "把 A 和 B 作對比",
+            "Let’s |.",
+            "我們來對比過去和現在。"
+          ],
+          "orders": [
+            "contrast the past with the present"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f011",
+          "tokens": [
+            "contrast",
+            "between",
+            "light",
+            "and",
+            "dark"
+          ],
+          "x": [
+            "contrast between light and dark",
+            "A 與 B 之間的對比",
+            "I love the |.",
+            "我喜歡明暗之間的對比。"
+          ],
+          "orders": [
+            "contrast between light and dark"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f012",
+          "tokens": [
+            "in",
+            "contrast",
+            "with",
+            "yesterday"
+          ],
+          "x": [
+            "in contrast with yesterday",
+            "與⋯⋯相比",
+            "Today is warm |.",
+            "跟昨天相比，今天很暖和。"
+          ],
+          "orders": [
+            "in contrast with yesterday"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f013",
+          "tokens": [
+            "in",
+            "horror"
+          ],
+          "x": [
+            "in horror",
+            "驚恐地",
+            "She watched | as the tree fell.",
+            "她驚恐地看著那棵樹倒下。"
+          ],
+          "orders": [
+            "in horror"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f014",
+          "tokens": [
+            "to",
+            "my",
+            "horror"
+          ],
+          "x": [
+            "to my horror",
+            "令某人驚恐的是",
+            "The door opened by itself, |.",
+            "令我驚恐的是，門自己打開了。"
+          ],
+          "orders": [
+            "to my horror"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f015",
+          "tokens": [
+            "a",
+            "look",
+            "of",
+            "innocence"
+          ],
+          "x": [
+            "a look of innocence",
+            "純真、無辜的神情",
+            "He gave me |.",
+            "他一臉無辜地看著我。"
+          ],
+          "orders": [
+            "a look of innocence"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f016",
+          "tokens": [
+            "in",
+            "all",
+            "innocence"
+          ],
+          "x": [
+            "in all innocence",
+            "毫無惡意地",
+            "I asked |.",
+            "我問這個問題時毫無惡意。"
+          ],
+          "orders": [
+            "in all innocence"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f017",
+          "tokens": [
+            "use",
+            "of",
+            "violence",
+            "against",
+            "children"
+          ],
+          "x": [
+            "use of violence against children",
+            "對某人使用暴力",
+            "We oppose the |.",
+            "我們反對對兒童使用暴力。"
+          ],
+          "orders": [
+            "use of violence against children"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f018",
+          "tokens": [
+            "domestic",
+            "violence"
+          ],
+          "x": [
+            "domestic violence",
+            "家庭暴力",
+            "We must stop |.",
+            "我們必須制止家庭暴力。"
+          ],
+          "orders": [
+            "domestic violence"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f019",
+          "tokens": [
+            "violent",
+            "behavior"
+          ],
+          "x": [
+            "violent behavior",
+            "暴力行為",
+            "The school does not allow |.",
+            "學校不容許暴力行為。"
+          ],
+          "orders": [
+            "violent behavior"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f020",
+          "tokens": [
+            "visual",
+            "arts"
+          ],
+          "x": [
+            "visual arts",
+            "視覺藝術",
+            "She studies |.",
+            "她學習視覺藝術。"
+          ],
+          "orders": [
+            "visual arts"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f021",
+          "tokens": [
+            "visual",
+            "effect"
+          ],
+          "x": [
+            "visual effect",
+            "視覺效果",
+            "The lights create a great |.",
+            "這些燈光營造出很棒的視覺效果。"
+          ],
+          "orders": [
+            "visual effect"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f022",
+          "tokens": [
+            "air",
+            "pollution"
+          ],
+          "x": [
+            "air pollution",
+            "空氣污染",
+            "Cars can cause |.",
+            "汽車會造成空氣污染。"
+          ],
+          "orders": [
+            "air pollution"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f023",
+          "tokens": [
+            "water",
+            "pollution"
+          ],
+          "x": [
+            "water pollution",
+            "水污染",
+            "The factory caused |.",
+            "那座工廠造成了水污染。"
+          ],
+          "orders": [
+            "water pollution"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f024",
+          "tokens": [
+            "noise",
+            "pollution"
+          ],
+          "x": [
+            "noise pollution",
+            "噪音污染",
+            "We want to reduce |.",
+            "我們想降低噪音污染。"
+          ],
+          "orders": [
+            "noise pollution"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f025",
+          "tokens": [
+            "light",
+            "pollution"
+          ],
+          "x": [
+            "light pollution",
+            "光害",
+            "It is hard to see stars because of |.",
+            "因為光害，我們很難看到星星。"
+          ],
+          "orders": [
+            "light pollution"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f026",
+          "tokens": [
+            "pollute",
+            "rivers",
+            "with",
+            "waste"
+          ],
+          "x": [
+            "pollute rivers with waste",
+            "用 B 污染 A",
+            "Some factories |.",
+            "有些工廠用廢棄物污染河川。"
+          ],
+          "orders": [
+            "pollute rivers with waste"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f027",
+          "tokens": [
+            "permission",
+            "for",
+            "the",
+            "trip"
+          ],
+          "x": [
+            "permission for the trip",
+            "某事的許可",
+            "We need |.",
+            "這趟旅行需要取得許可。"
+          ],
+          "orders": [
+            "permission for the trip"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f028",
+          "tokens": [
+            "ask",
+            "your",
+            "teacher",
+            "for",
+            "permission"
+          ],
+          "x": [
+            "ask your teacher for permission",
+            "請求某人許可",
+            "Please |.",
+            "請先徵求老師的許可。"
+          ],
+          "orders": [
+            "ask your teacher for permission"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f029",
+          "tokens": [
+            "be",
+            "permitted",
+            "to",
+            "enter"
+          ],
+          "x": [
+            "be permitted to enter",
+            "被允許做某事",
+            "You will | at noon.",
+            "中午你就可以獲准進入。"
+          ],
+          "orders": [
+            "be permitted to enter"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f030",
+          "tokens": [
+            "put",
+            "effort",
+            "into",
+            "my",
+            "studies"
+          ],
+          "x": [
+            "put effort into my studies",
+            "在某事上下功夫",
+            "I |.",
+            "我在課業上下功夫。"
+          ],
+          "orders": [
+            "put effort into my studies"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f031",
+          "tokens": [
+            "make",
+            "an",
+            "effort",
+            "to",
+            "arrive"
+          ],
+          "x": [
+            "make an effort to arrive",
+            "努力做某事",
+            "Please | on time.",
+            "請盡量準時到達。"
+          ],
+          "orders": [
+            "make an effort to arrive"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f032",
+          "tokens": [
+            "spare",
+            "no",
+            "effort",
+            "to",
+            "help"
+          ],
+          "x": [
+            "spare no effort to help",
+            "不遺餘力做某事",
+            "We will | you.",
+            "我們會不遺餘力地幫助你。"
+          ],
+          "orders": [
+            "spare no effort to help"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f033",
+          "tokens": [
+            "local",
+            "community"
+          ],
+          "x": [
+            "local community",
+            "當地社區",
+            "The project helps the |.",
+            "這項計畫能幫助當地社區。"
+          ],
+          "orders": [
+            "local community"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f034",
+          "tokens": [
+            "community",
+            "service"
+          ],
+          "x": [
+            "community service",
+            "社區服務",
+            "Our class does | every month.",
+            "我們班每個月都做社區服務。"
+          ],
+          "orders": [
+            "community service"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f035",
+          "tokens": [
+            "associate",
+            "snow",
+            "with",
+            "winter"
+          ],
+          "x": [
+            "associate snow with winter",
+            "把 A 和 B 聯想在一起",
+            "I |.",
+            "雪會讓我想到冬天。"
+          ],
+          "orders": [
+            "associate snow with winter"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f036",
+          "tokens": [
+            "association",
+            "between",
+            "color",
+            "and",
+            "mood"
+          ],
+          "x": [
+            "association between color and mood",
+            "A 和 B 之間的關聯",
+            "We studied the |.",
+            "我們研究顏色和心情之間的關聯。"
+          ],
+          "orders": [
+            "association between color and mood"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f037",
+          "tokens": [
+            "criminal",
+            "behavior"
+          ],
+          "x": [
+            "criminal behavior",
+            "犯罪行為",
+            "The report looks at |.",
+            "這份報告探討犯罪行為。"
+          ],
+          "orders": [
+            "criminal behavior"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f038",
+          "tokens": [
+            "criminal",
+            "record"
+          ],
+          "x": [
+            "criminal record",
+            "犯罪紀錄",
+            "He has no |.",
+            "他沒有犯罪紀錄。"
+          ],
+          "orders": [
+            "criminal record"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f039",
+          "tokens": [
+            "violent",
+            "crime"
+          ],
+          "x": [
+            "violent crime",
+            "暴力犯罪",
+            "The city wants to reduce |.",
+            "市政府希望減少暴力犯罪。"
+          ],
+          "orders": [
+            "violent crime"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f040",
+          "tokens": [
+            "commit",
+            "a",
+            "crime"
+          ],
+          "x": [
+            "commit a crime",
+            "犯罪",
+            "Did he |?",
+            "他犯罪了嗎？"
+          ],
+          "orders": [
+            "commit a crime"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f041",
+          "tokens": [
+            "destructive",
+            "power"
+          ],
+          "x": [
+            "destructive power",
+            "毀滅性的力量",
+            "We saw the storm’s |.",
+            "我們見識到了暴風雨的破壞力。"
+          ],
+          "orders": [
+            "destructive power"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f042",
+          "tokens": [
+            "destruction",
+            "of",
+            "forests"
+          ],
+          "x": [
+            "destruction of forests",
+            "某事物遭到破壞",
+            "We must stop the |.",
+            "我們必須阻止森林被破壞。"
+          ],
+          "orders": [
+            "destruction of forests"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f043",
+          "tokens": [
+            "come",
+            "in",
+            "three",
+            "colors"
+          ],
+          "x": [
+            "come in three colors",
+            "有某種顏色或尺寸可選",
+            "These bags |.",
+            "這些包包有三種顏色可選。"
+          ],
+          "orders": [
+            "come in three colors"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f044",
+          "tokens": [
+            "stand",
+            "for"
+          ],
+          "x": [
+            "stand for",
+            "代表、為⋯⋯的縮寫",
+            "What does this sign |?",
+            "這個符號代表什麼？"
+          ],
+          "orders": [
+            "stand for"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f045",
+          "tokens": [
+            "nothing",
+            "but"
+          ],
+          "x": [
+            "nothing but",
+            "只不過是、僅僅",
+            "We heard | the wind.",
+            "我們只聽見風聲。"
+          ],
+          "orders": [
+            "nothing but"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f046",
+          "tokens": [
+            "get",
+            "rid",
+            "of"
+          ],
+          "x": [
+            "get rid of",
+            "擺脫、去除",
+            "How can I | this smell?",
+            "我要怎麼去除這股味道？"
+          ],
+          "orders": [
+            "get rid of"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f047",
+          "tokens": [
+            "when",
+            "it",
+            "comes",
+            "to",
+            "cooking"
+          ],
+          "x": [
+            "when it comes to cooking",
+            "當談到⋯⋯時",
+            "Dad is an expert |.",
+            "說到烹飪，爸爸可是專家。"
+          ],
+          "orders": [
+            "when it comes to cooking"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f048",
+          "tokens": [
+            "mess",
+            "up"
+          ],
+          "x": [
+            "mess up",
+            "搞砸、弄亂",
+            "Don’t | my desk.",
+            "別弄亂我的桌子。"
+          ],
+          "orders": [
+            "mess up"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f049",
+          "tokens": [
+            "express",
+            "train"
+          ],
+          "x": [
+            "express train",
+            "特快車",
+            "We took the |.",
+            "我們搭了特快車。"
+          ],
+          "orders": [
+            "express train"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f050",
+          "tokens": [
+            "give",
+            "your",
+            "opinion",
+            "on",
+            "the",
+            "plan"
+          ],
+          "x": [
+            "give your opinion on the plan",
+            "對某事發表意見",
+            "Please |.",
+            "請就這項計畫發表意見。"
+          ],
+          "orders": [
+            "give your opinion on the plan"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f051",
+          "tokens": [
+            "prove",
+            "his",
+            "innocence"
+          ],
+          "x": [
+            "prove his innocence",
+            "證明自己的清白",
+            "The photo could |.",
+            "這張照片或許能證明他的清白。"
+          ],
+          "orders": [
+            "prove his innocence"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f052",
+          "tokens": [
+            "without",
+            "permission"
+          ],
+          "x": [
+            "without permission",
+            "未經許可",
+            "Don’t enter |.",
+            "未經許可請勿進入。"
+          ],
+          "orders": [
+            "without permission"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f053",
+          "tokens": [
+            "be",
+            "associated",
+            "with",
+            "stress"
+          ],
+          "x": [
+            "be associated with stress",
+            "與⋯有關聯",
+            "Headaches can |.",
+            "頭痛可能和壓力有關。"
+          ],
+          "orders": [
+            "be associated with stress"
+          ]
+        },
+        {
+          "id": "h2-3-u9-f054",
+          "tokens": [
+            "have",
+            "a",
+            "destructive",
+            "effect",
+            "on",
+            "forests"
+          ],
+          "x": [
+            "have a destructive effect on forests",
+            "對⋯造成破壞性影響",
+            "Fires can |.",
+            "火災會對森林造成破壞性的影響。"
+          ],
+          "orders": [
+            "have a destructive effect on forests"
+          ]
+        }
+      ],
+      "grammar": {
+        "quiz": [
+          {
+            "id": "h2-3-u9-q001",
+            "question": "The artist walked down the street, ______ a can of paint.",
+            "options": [
+              "A. carried",
+              "B. carrying",
+              "C. carries",
+              "D. was carrying"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "藝術家自己拿著漆罐，用現在分詞。",
+            "sentence_chinese": "藝術家沿街走著，拿著一罐油漆。"
+          },
+          {
+            "id": "h2-3-u9-q002",
+            "question": "The wall looked bright, ______ with colorful pictures.",
+            "options": [
+              "A. covering",
+              "B. covered",
+              "C. covers",
+              "D. was covered"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "牆面被圖畫覆蓋，用過去分詞。",
+            "sentence_chinese": "牆上滿是彩色圖畫，看起來很明亮。"
+          },
+          {
+            "id": "h2-3-u9-q003",
+            "question": "The kids ran out of the room, ______ together.",
+            "options": [
+              "A. laugh",
+              "B. laughed",
+              "C. laughing",
+              "D. were laughing"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "孩子主動笑，逗號後沒有連接詞，用分詞。",
+            "sentence_chinese": "孩子們一起笑著跑出房間。"
+          },
+          {
+            "id": "h2-3-u9-q004",
+            "question": "Mia stood at the gate, ______ by reporters.",
+            "options": [
+              "A. surrounding",
+              "B. surrounded",
+              "C. was surrounded",
+              "D. surrounds"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "by reporters 顯示主詞被包圍。",
+            "sentence_chinese": "米雅站在門口，被記者包圍。"
+          },
+          {
+            "id": "h2-3-u9-q005",
+            "question": "______ the answer, I stayed quiet.",
+            "options": [
+              "A. Did not know",
+              "B. Not knew",
+              "C. Not knowing",
+              "D. Not know"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "否定分詞構句把 not 放在 knowing 前。",
+            "sentence_chinese": "我不知道答案，所以保持安靜。"
+          },
+          {
+            "id": "h2-3-u9-q006",
+            "question": "After ______ permission, we painted the wall.",
+            "options": [
+              "A. was getting",
+              "B. got",
+              "C. get",
+              "D. getting"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "保留 after 並省略 we，主動動作用現在分詞。",
+            "sentence_chinese": "得到許可後，我們在牆上作畫。"
+          },
+          {
+            "id": "h2-3-u9-q007",
+            "question": "While ______ the room, Eva found a key.",
+            "options": [
+              "A. was cleaning",
+              "B. cleaning",
+              "C. cleaned",
+              "D. cleans"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "while 後省去 Eva 和 was，保留 cleaning。",
+            "sentence_chinese": "伊娃整理房間時找到一把鑰匙。"
+          },
+          {
+            "id": "h2-3-u9-q008",
+            "question": "______ from the hill, the town looks like a painting.",
+            "options": [
+              "A. See",
+              "B. Seeing",
+              "C. Seen",
+              "D. Saw"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "城鎮是被觀看的，see 用過去分詞。",
+            "sentence_chinese": "從山丘上看，這座城鎮像一幅畫。"
+          },
+          {
+            "id": "h2-3-u9-q009",
+            "question": "______ the mess, Dad handed me a broom.",
+            "options": [
+              "A. Seen",
+              "B. Seeing",
+              "C. Sees",
+              "D. Saw"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "爸爸主動看到，後面還有受詞 the mess。",
+            "sentence_chinese": "爸爸看到一片凌亂，就遞給我一把掃帚。"
+          },
+          {
+            "id": "h2-3-u9-q010",
+            "question": "If ______, I will join the community meeting.",
+            "options": [
+              "A. invited",
+              "B. inviting",
+              "C. will invite",
+              "D. invite"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "還原成 if I am invited，省略 I am。",
+            "sentence_chinese": "如果受邀，我會參加社區會議。"
+          },
+          {
+            "id": "h2-3-u9-q011",
+            "question": "Unless ______ permission, visitors must stay outside.",
+            "options": [
+              "A. give",
+              "B. giving",
+              "C. gave",
+              "D. given"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "訪客被給予許可，give 用過去分詞。",
+            "sentence_chinese": "除非獲准，否則訪客必須留在外面。"
+          },
+          {
+            "id": "h2-3-u9-q012",
+            "question": "Though ______ by her coach, Amy kept running.",
+            "options": [
+              "A. warning",
+              "B. was warned",
+              "C. warned",
+              "D. warns"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "Amy 接受警告，though 後省略 she was。",
+            "sentence_chinese": "雖然教練警告過她，艾咪仍繼續跑。"
+          },
+          {
+            "id": "h2-3-u9-q013",
+            "question": "______ after work, May went straight home.",
+            "options": [
+              "A. Was tired",
+              "B. Tires",
+              "C. Tiring",
+              "D. Tired"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "省略 being 後保留描述梅狀態的形容詞。",
+            "sentence_chinese": "梅下班後很累，便直接回家。"
+          },
+          {
+            "id": "h2-3-u9-q014",
+            "question": "He sat on a bench ______ the birds.",
+            "options": [
+              "A. watching",
+              "B. watches",
+              "C. watched",
+              "D. was watching"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "坐著和看鳥同時發生，主動分詞前可省逗號。",
+            "sentence_chinese": "他坐在長椅上看鳥。"
+          },
+          {
+            "id": "h2-3-u9-q015",
+            "question": "The storm hit the village, ______ several homes.",
+            "options": [
+              "A. destroying",
+              "B. destroys",
+              "C. was destroyed",
+              "D. destroyed"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "暴風雨造成破壞，後接受詞 several homes。",
+            "sentence_chinese": "暴風雨襲擊村莊，摧毀了幾棟民宅。"
+          },
+          {
+            "id": "h2-3-u9-q016",
+            "question": "______ in simple English, the note was easy to read.",
+            "options": [
+              "A. Wrote",
+              "B. Writes",
+              "C. Writing",
+              "D. Written"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "便條是被寫的，write 用過去分詞。",
+            "sentence_chinese": "這張便條用簡單英文寫成，很容易讀。"
+          },
+          {
+            "id": "h2-3-u9-q017",
+            "question": "Before ______ the gallery, we signed the book.",
+            "options": [
+              "A. leave",
+              "B. leaves",
+              "C. left",
+              "D. leaving"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "before 後省去共同主詞，leave 改為 leaving。",
+            "sentence_chinese": "離開藝廊前，我們在簿子上簽了名。"
+          },
+          {
+            "id": "h2-3-u9-q018",
+            "question": "______ to start a fight, Leo walked away.",
+            "options": [
+              "A. Not wants",
+              "B. Not wanted",
+              "C. Not wanting",
+              "D. Did not want"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "里歐主動選擇不做，否定用 not 加現在分詞。",
+            "sentence_chinese": "里歐不想引起爭執，於是走開。"
+          },
+          {
+            "id": "h2-3-u9-q019",
+            "question": "The children went home, ______ by a little dog.",
+            "options": [
+              "A. follows",
+              "B. following",
+              "C. followed",
+              "D. were followed"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "孩子被小狗跟著，by 引出動作執行者。",
+            "sentence_chinese": "孩子們回家了，一隻小狗跟在後面。"
+          },
+          {
+            "id": "h2-3-u9-q020",
+            "question": "______ a scream, the guard ran upstairs.",
+            "options": [
+              "A. Hearing",
+              "B. Heard",
+              "C. Hears",
+              "D. Was hearing"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "警衛主動聽到尖叫，用 hearing。",
+            "sentence_chinese": "警衛聽見尖叫聲就跑上樓。"
+          },
+          {
+            "id": "h2-3-u9-q021",
+            "question": "______ with the old design, this one uses less paint.",
+            "options": [
+              "A. Comparing",
+              "B. Compare",
+              "C. Compares",
+              "D. Compared"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "設計被拿來比較，用 compared with。",
+            "sentence_chinese": "和舊設計相比，這個設計用漆較少。"
+          },
+          {
+            "id": "h2-3-u9-q022",
+            "question": "Although ______ in the game, Ben finished the race.",
+            "options": [
+              "A. injures",
+              "B. was injured",
+              "C. injured",
+              "D. injuring"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "although 後省略 he was，留下受傷的狀態。",
+            "sentence_chinese": "班雖在比賽中受傷，仍跑完全程。"
+          },
+          {
+            "id": "h2-3-u9-q023",
+            "question": "The boy hid behind a tree, ______ to escape notice.",
+            "options": [
+              "A. tried",
+              "B. trying",
+              "C. was trying",
+              "D. tries"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "男孩自己嘗試，逗號後以 trying 補充動作。",
+            "sentence_chinese": "男孩躲在樹後，試著不被發現。"
+          },
+          {
+            "id": "h2-3-u9-q024",
+            "question": "When ______ about the painting by a visitor, Jo smiled.",
+            "options": [
+              "A. asked",
+              "B. asking",
+              "C. was asked",
+              "D. asks"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "喬是被問的人，when 後保留過去分詞。",
+            "sentence_chinese": "訪客問起畫作時，喬笑了。"
+          },
+          {
+            "id": "h2-3-u9-q025",
+            "question": "______ hungry, I made a sandwich.",
+            "options": [
+              "A. Felt",
+              "B. Feeling",
+              "C. Was feeling",
+              "D. Feels"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "主詞 I 自己感到餓，用 feeling 加形容詞。",
+            "sentence_chinese": "我覺得餓，便做了三明治。"
+          },
+          {
+            "id": "h2-3-u9-q026",
+            "question": "______ past the school, I noticed a new mural.",
+            "options": [
+              "A. Was walking",
+              "B. Walks",
+              "C. Walked",
+              "D. Walking"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "主要子句的 I 也是走路的人，用 walking。",
+            "sentence_chinese": "經過學校時，我注意到一幅新壁畫。"
+          },
+          {
+            "id": "h2-3-u9-q027",
+            "question": "The crowd stood still, ______ by the news.",
+            "options": [
+              "A. shocking",
+              "B. shocked",
+              "C. shocks",
+              "D. was shocked"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "人群受到消息衝擊，用過去分詞。",
+            "sentence_chinese": "人群被消息震驚，站著不動。"
+          },
+          {
+            "id": "h2-3-u9-q028",
+            "question": "______ new to the area, I often got lost.",
+            "options": [
+              "A. Been",
+              "B. Be",
+              "C. Being",
+              "D. Was"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "原因子句的 was 變成 being，後接形容詞 new。",
+            "sentence_chinese": "我初來此地，常常迷路。"
+          },
+          {
+            "id": "h2-3-u9-q029",
+            "question": "______ about the change, I went to the wrong room.",
+            "options": [
+              "A. Not tell",
+              "B. Not told",
+              "C. Not telling",
+              "D. Did not tell"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "我是未被告知的人，否定被動用 not 加過去分詞。",
+            "sentence_chinese": "沒人告訴我有變動，我走錯了房間。"
+          },
+          {
+            "id": "h2-3-u9-q030",
+            "question": "After ______ her sketch, Ann put away her pencil.",
+            "options": [
+              "A. finished",
+              "B. finishes",
+              "C. finish",
+              "D. finishing"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "保留 after 交代先後，安主動完成作品。",
+            "sentence_chinese": "安完成素描後就收起鉛筆。"
+          },
+          {
+            "id": "h2-3-u9-q031",
+            "question": "Some see graffiti as art, ______ others see it as a mess.",
+            "options": [
+              "A. unlike",
+              "B. whereas",
+              "C. despite",
+              "D. during"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "兩邊是完整子句，觀點對立，需用對比連接詞。",
+            "sentence_chinese": "有人認為塗鴉是藝術，有人卻覺得凌亂。"
+          },
+          {
+            "id": "h2-3-u9-q032",
+            "question": "______ I was painting the fence, the phone rang.",
+            "options": [
+              "A. Despite",
+              "B. While",
+              "C. Unlike",
+              "D. During"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "後面有 I was painting，時間子句用 while。",
+            "sentence_chinese": "我正在漆圍欄時，電話響了。"
+          },
+          {
+            "id": "h2-3-u9-q033",
+            "question": "My sister loves loud music, ______ I prefer silence.",
+            "options": [
+              "A. in contrast to",
+              "B. instead of",
+              "C. while",
+              "D. during"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "空格後有 I prefer，需用能連接兩句的對比詞。",
+            "sentence_chinese": "姊姊喜歡大聲的音樂，我卻喜歡安靜。"
+          },
+          {
+            "id": "h2-3-u9-q034",
+            "question": "______ the old wall was gray, the new one is bright red.",
+            "options": [
+              "A. Whereas",
+              "B. Unlike",
+              "C. In contrast to",
+              "D. Despite"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "舊牆與新牆對照，後接主詞和動詞。",
+            "sentence_chinese": "舊牆是灰的，新牆卻是鮮紅色的。"
+          },
+          {
+            "id": "h2-3-u9-q035",
+            "question": "The lights went out ______ we were watching a film.",
+            "options": [
+              "A. while",
+              "B. throughout",
+              "C. for",
+              "D. during"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "we were watching 是子句，不能直接接在 during 後。",
+            "sentence_chinese": "我們正在看電影時燈熄了。"
+          },
+          {
+            "id": "h2-3-u9-q036",
+            "question": "Dad took photos ______ the opening ceremony.",
+            "options": [
+              "A. when",
+              "B. while",
+              "C. whereas",
+              "D. during"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "後面只有名詞片語，表示期間用介系詞 during。",
+            "sentence_chinese": "爸爸在開幕典禮期間拍了照。"
+          },
+          {
+            "id": "h2-3-u9-q037",
+            "question": "Some artists work alone, whereas others ______ in teams.",
+            "options": [
+              "A. working",
+              "B. to work",
+              "C. works",
+              "D. work"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "whereas 後需要完整子句，others 是複數主詞。",
+            "sentence_chinese": "有些藝術家單獨創作，其他人則團隊合作。"
+          },
+          {
+            "id": "h2-3-u9-q038",
+            "question": "While Tom ______ a map, his pencil broke.",
+            "options": [
+              "A. was drawn",
+              "B. drawing",
+              "C. was drawing",
+              "D. to draw"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "Tom 是主動畫圖的人，子句有主詞就需要限定動詞。",
+            "sentence_chinese": "湯姆正在畫地圖時鉛筆斷了。"
+          },
+          {
+            "id": "h2-3-u9-q039",
+            "question": "This sign stands for peace, ______ that one stands for danger.",
+            "options": [
+              "A. whereas",
+              "B. instead of",
+              "C. despite",
+              "D. unlike"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "兩個標誌的含義形成對比，後面是完整子句。",
+            "sentence_chinese": "這個標誌代表和平，那個則代表危險。"
+          },
+          {
+            "id": "h2-3-u9-q040",
+            "question": "______ waiting for the bus, I read a book.",
+            "options": [
+              "A. Unlike",
+              "B. During",
+              "C. While",
+              "D. Despite"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "表示同時進行，while I was waiting 可省去 I was。",
+            "sentence_chinese": "等公車時我讀了一本書。"
+          },
+          {
+            "id": "h2-3-u9-q041",
+            "question": "I prefer pencils, while my brother ______ pens.",
+            "options": [
+              "A. liking",
+              "B. to like",
+              "C. like",
+              "D. likes"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "while 後的主詞 my brother 是單數，現在式加 s。",
+            "sentence_chinese": "我偏好鉛筆，弟弟則喜歡原子筆。"
+          },
+          {
+            "id": "h2-3-u9-q042",
+            "question": "The alarm rang ______ the students were taking a test.",
+            "options": [
+              "A. during",
+              "B. for",
+              "C. throughout",
+              "D. while"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "空格後是完整的進行式子句，用 while 表時間。",
+            "sentence_chinese": "學生正在考試時警報響了。"
+          },
+          {
+            "id": "h2-3-u9-q043",
+            "question": "______ her brother, Tina enjoys drawing.",
+            "options": [
+              "A. Whereas",
+              "B. Unlike",
+              "C. While",
+              "D. Although"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "空格後只有名詞片語 her brother，用介系詞表示對比。",
+            "sentence_chinese": "和弟弟不同，蒂娜喜歡畫畫。"
+          },
+          {
+            "id": "h2-3-u9-q044",
+            "question": "Most shops close early, ______ this one stays open all night.",
+            "options": [
+              "A. whereas",
+              "B. despite",
+              "C. during",
+              "D. unlike"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "兩種營業時間相反，需連接兩個完整子句。",
+            "sentence_chinese": "多數商店很早關門，這間卻整夜營業。"
+          },
+          {
+            "id": "h2-3-u9-q045",
+            "question": "While we ______ the windows, it began to rain.",
+            "options": [
+              "A. were cleaning",
+              "B. cleaning",
+              "C. were cleaned",
+              "D. to clean"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "we 是執行擦窗動作的複數主詞，用主動進行式。",
+            "sentence_chinese": "我們正在擦窗戶時開始下雨。"
+          },
+          {
+            "id": "h2-3-u9-q046",
+            "question": "The park is quiet ______ the winter months.",
+            "options": [
+              "A. while",
+              "B. although",
+              "C. whereas",
+              "D. during"
+            ],
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "後接 the winter months 這個名詞片語，用 during。",
+            "sentence_chinese": "公園在冬季幾個月很安靜。"
+          },
+          {
+            "id": "h2-3-u9-q047",
+            "question": "While some students want more rules, others ______.",
+            "options": [
+              "A. disagree",
+              "B. to disagree",
+              "C. disagreeing",
+              "D. disagrees"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "while 帶出對比，後半主句需要配合複數 others 的動詞。",
+            "sentence_chinese": "有些學生想增加規定，其他人卻不同意。"
+          },
+          {
+            "id": "h2-3-u9-q048",
+            "question": "The artist uses bright colors, ______ her teacher uses only black and white.",
+            "options": [
+              "A. unlike",
+              "B. while",
+              "C. during",
+              "D. despite"
+            ],
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "兩個完整子句呈現用色差異，用 while 表對比。",
+            "sentence_chinese": "藝術家用鮮豔的顏色，老師卻只用黑白。"
+          },
+          {
+            "id": "h2-3-u9-q049",
+            "question": "______ the band was playing, a string broke.",
+            "options": [
+              "A. While",
+              "B. During",
+              "C. Throughout",
+              "D. For"
+            ],
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "演奏是背景動作，後接完整子句，用 while。",
+            "sentence_chinese": "樂團正在演奏時，一根弦斷了。"
+          },
+          {
+            "id": "h2-3-u9-q050",
+            "question": "Whereas the first picture ______ a village, the second shows a city.",
+            "options": [
+              "A. to show",
+              "B. showing",
+              "C. shows",
+              "D. show"
+            ],
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "whereas 引導的子句裡，單數主詞 picture 搭配 shows。",
+            "sentence_chinese": "第一張圖畫的是村莊，第二張則是城市。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "分詞構句",
+            "rule": "S + V, V-ing / p.p. ...\n(not) V-ing / p.p. ..., S + V ...\n(Being) + 形容詞 ..., S + V ...",
+            "description": "先確認兩個動作共用主詞。簡化 and 連接的連續動作或附帶狀態時，省去 and 和重複主詞，主動用現在分詞，被動用過去分詞，否定在分詞前加 not。同時發生的動作有時可省逗號。時間、條件、讓步和原因子句也能簡化，若語意不清要保留連接詞。",
+            "examples": [
+              "She sat down, opening her book. 她坐下來，打開了書。",
+              "The boy stood there, surrounded by fans. 男孩站在那裡，被粉絲包圍。",
+              "Not knowing the answer, I said nothing. 我不知道答案，所以沒說話。",
+              "After eating, we took a walk. 吃完後我們去散步。",
+              "If asked, I will help. 若有人開口，我就會幫忙。",
+              "Tired and hungry, I went home. 我又累又餓，就回家了。"
+            ]
+          },
+          {
+            "title": "while 與 whereas",
+            "rule": "S + V, while / whereas + S + V.\nWhile + S + was / were + V-ing, S + 過去式動詞 ...",
+            "description": "比較兩種不同情況時，while 和 whereas 都可表示「而、然而」。交代某件事發生的時間背景時，while 表「當……時」，不能換成 whereas。during 後面則接名詞片語。",
+            "examples": [
+              "I like blue, whereas May likes red. 我喜歡藍色，梅則喜歡紅色。",
+              "Some like it, while others hate it. 有些人喜歡它，有些人卻討厭它。",
+              "While I was drawing, Dad called. 我正在畫畫時，爸爸打來電話。"
+            ]
+          }
+        ],
+        "tips": [
+          {
+            "label": "pp. 343–345",
+            "text": "把主句主詞放回分詞前。主動做用 V-ing，承受動作用 p.p.。"
+          },
+          {
+            "label": "p. 345",
+            "text": "能換成「在……的時候」就用 while；表對比才可換成 whereas。"
+          }
+        ]
+      },
+      "grammar_tags": [
+        "分詞構句",
+        "while 與 whereas"
+      ],
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "h2-3-u9-sv001",
+            "vocab_id": "h2-3-u9-v001",
+            "sentence": "The art college students were asked to write a detailed description of their favorite work of art.",
+            "sentence_chinese": "藝術學院學生被要求詳細描述自己最喜歡的藝術作品。"
+          },
+          {
+            "id": "h2-3-u9-sv002",
+            "vocab_id": "h2-3-u9-v002",
+            "sentence": "A week after the typhoon left the country, many areas were in a mess.",
+            "sentence_chinese": "颱風離開這個國家一週後，許多地區仍一片凌亂。"
+          },
+          {
+            "id": "h2-3-u9-sv003",
+            "vocab_id": "h2-3-u9-v003",
+            "sentence": "Lady Gaga uses music to express her view that people are different but equal.",
+            "sentence_chinese": "Lady Gaga 用音樂表達她認為人們生而不同但同樣平等的觀點。"
+          },
+          {
+            "id": "h2-3-u9-sv004",
+            "vocab_id": "h2-3-u9-v004",
+            "sentence": "In Cassandra’s opinion, borrowing books from the library is smarter than buying them because we usually only read them once.",
+            "sentence_chinese": "依 Cassandra 之見，向圖書館借書比買書聰明，因為通常只讀一遍。"
+          },
+          {
+            "id": "h2-3-u9-sv005",
+            "vocab_id": "h2-3-u9-v005",
+            "sentence": "The video contrasts a picture of a heavy smoker’s lungs with one of a non-smoker’s to discourage people from smoking.",
+            "sentence_chinese": "影片把老菸槍與不吸菸者的肺部照片作對比，勸人不要吸菸。"
+          },
+          {
+            "id": "h2-3-u9-sv006",
+            "vocab_id": "h2-3-u9-v006",
+            "sentence": "It’s difficult for most of us to imagine the horror of war because we haven’t experienced it ourselves.",
+            "sentence_chinese": "對多數人而言，戰爭的可怕很難想像，因為我們沒有親身經歷。"
+          },
+          {
+            "id": "h2-3-u9-sv007",
+            "vocab_id": "h2-3-u9-v007",
+            "sentence": "The salesman was good at getting customers to buy his products because he had a look of innocence.",
+            "sentence_chinese": "這位業務員因為外表純真，很擅長讓客戶買他的產品。"
+          },
+          {
+            "id": "h2-3-u9-sv008",
+            "vocab_id": "h2-3-u9-v008",
+            "sentence": "Most people would agree that the use of violence against children is not right in any situation.",
+            "sentence_chinese": "多數人同意，任何情況下對孩子使用暴力都是不對的。"
+          },
+          {
+            "id": "h2-3-u9-sv009",
+            "vocab_id": "h2-3-u9-v009",
+            "sentence": "Debra loves all kinds of visual arts, including pottery, paintings, drawings, and films.",
+            "sentence_chinese": "Debra 喜愛各種視覺藝術，包括陶藝、油畫、圖畫和電影。"
+          },
+          {
+            "id": "h2-3-u9-sv010",
+            "vocab_id": "h2-3-u9-v010",
+            "sentence": "This machine can check the level of air pollution in your apartment and help reduce it.",
+            "sentence_chinese": "這台機器能檢查公寓裡的空氣污染程度，並協助降低污染。"
+          },
+          {
+            "id": "h2-3-u9-sv011",
+            "vocab_id": "h2-3-u9-v011",
+            "sentence": "Excuse me, sir. You need to get special permission for using a camera in the museum.",
+            "sentence_chinese": "不好意思，先生。在博物館內使用攝影機需要特別許可。"
+          },
+          {
+            "id": "h2-3-u9-sv012",
+            "vocab_id": "h2-3-u9-v012",
+            "sentence": "Cassandra put a lot of effort into her science project and her teacher praised it in the end.",
+            "sentence_chinese": "Cassandra 很努力做科學作業，最後老師稱讚了她的作品。"
+          },
+          {
+            "id": "h2-3-u9-sv013",
+            "vocab_id": "h2-3-u9-v013",
+            "sentence": "Leaders of various local communities are meeting today to express their ideas about how to clean up their streets.",
+            "sentence_chinese": "許多當地社區的領導者今天聚在一起，表達清理街道的想法。"
+          },
+          {
+            "id": "h2-3-u9-sv014",
+            "vocab_id": "h2-3-u9-v014",
+            "sentence": "Most people in Taiwan associate Beethoven’s “For Elise” with the coming of the garbage truck.",
+            "sentence_chinese": "臺灣大多數人會把貝多芬的《給愛麗絲》和垃圾車的到來聯想在一起。"
+          },
+          {
+            "id": "h2-3-u9-sv015",
+            "vocab_id": "h2-3-u9-v015",
+            "sentence": "Studies show that better education can lead to a drop in criminal behavior.",
+            "sentence_chinese": "研究顯示，較好的教育能減少犯罪行為。"
+          },
+          {
+            "id": "h2-3-u9-sv016",
+            "vocab_id": "h2-3-u9-v016",
+            "sentence": "It is hard for most people to imagine the destructive power of modern bombs.",
+            "sentence_chinese": "大多數人很難想像現代炸彈的毀滅性威力。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "h2-3-u9-sp001",
+            "phrase_id": "h2-3-u9-p001",
+            "sentence": "The T-shirt you are trying on right now also comes in white, black, and navy blue.",
+            "sentence_chinese": "你現在試穿的 T 恤還有白色、黑色和海軍藍。"
+          },
+          {
+            "id": "h2-3-u9-sp002",
+            "phrase_id": "h2-3-u9-p002",
+            "sentence": "In the term WHO, W stands for “World,” H stands for “Health,” and O stands for “Organization.”",
+            "sentence_chinese": "WHO 中的 W 代表世界、H 代表健康、O 代表組織。"
+          },
+          {
+            "id": "h2-3-u9-sp003",
+            "phrase_id": "h2-3-u9-p003",
+            "sentence": "Mr. Rogers wants to have nothing but happiness and quality time with his family.",
+            "sentence_chinese": "Rogers 先生只想要快樂，以及與家人好好相處的寶貴時光。"
+          },
+          {
+            "id": "h2-3-u9-sp004",
+            "phrase_id": "h2-3-u9-p004",
+            "sentence": "Betsy asked her husband to get rid of all the disgusting rotten food in the refrigerator.",
+            "sentence_chinese": "Betsy 要丈夫丟掉冰箱裡所有令人作嘔的腐爛食物。"
+          },
+          {
+            "id": "h2-3-u9-sp005",
+            "phrase_id": "h2-3-u9-p005",
+            "sentence": "When it comes to decorating the Christmas tree, many families like to put the star or angel on top last.",
+            "sentence_chinese": "說到裝飾聖誕樹，許多家庭喜歡最後才把星星或天使放到樹頂。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "h2-3-u9-sg001",
+            "sentence": "The boy walked home, kicking a stone.",
+            "sentence_chinese": "男孩一邊踢著石頭一邊走回家。"
+          },
+          {
+            "id": "h2-3-u9-sg002",
+            "sentence": "She sat by the river, drawing a bridge.",
+            "sentence_chinese": "她坐在河邊畫橋。"
+          },
+          {
+            "id": "h2-3-u9-sg003",
+            "sentence": "The dog ran ahead, pulling the rope.",
+            "sentence_chinese": "狗拉著繩子往前跑。"
+          },
+          {
+            "id": "h2-3-u9-sg004",
+            "sentence": "We stood outside, waiting for the artist.",
+            "sentence_chinese": "我們站在外面等藝術家。"
+          },
+          {
+            "id": "h2-3-u9-sg005",
+            "sentence": "The girl smiled, holding her new brush.",
+            "sentence_chinese": "女孩拿著新畫筆微笑。"
+          },
+          {
+            "id": "h2-3-u9-sg006",
+            "sentence": "The window broke, waking the baby.",
+            "sentence_chinese": "窗戶破了，吵醒了寶寶。"
+          },
+          {
+            "id": "h2-3-u9-sg007",
+            "sentence": "He left the room, closing the door behind him.",
+            "sentence_chinese": "他走出房間，隨手關上門。"
+          },
+          {
+            "id": "h2-3-u9-sg008",
+            "sentence": "The house stood alone, surrounded by trees.",
+            "sentence_chinese": "那棟房子孤零零地矗立著，四周都是樹。"
+          },
+          {
+            "id": "h2-3-u9-sg009",
+            "sentence": "The children sat quietly, amazed by the show.",
+            "sentence_chinese": "孩子們被表演震撼，安靜地坐著。"
+          },
+          {
+            "id": "h2-3-u9-sg010",
+            "sentence": "Not knowing the way, we asked for help.",
+            "sentence_chinese": "因為不認識路，我們請人幫忙。"
+          },
+          {
+            "id": "h2-3-u9-sg011",
+            "sentence": "Not feeling well, Kevin stayed home.",
+            "sentence_chinese": "凱文因為不舒服而留在家裡。"
+          },
+          {
+            "id": "h2-3-u9-sg012",
+            "sentence": "After washing the brushes, I went home.",
+            "sentence_chinese": "洗完畫筆後，我就回家了。"
+          },
+          {
+            "id": "h2-3-u9-sg013",
+            "sentence": "Before crossing the street, look both ways.",
+            "sentence_chinese": "過馬路前，要左右看看。"
+          },
+          {
+            "id": "h2-3-u9-sg014",
+            "sentence": "If given a chance, I will try again.",
+            "sentence_chinese": "如果能再有一次機會，我會再試。"
+          },
+          {
+            "id": "h2-3-u9-sg015",
+            "sentence": "Seen from above, the lake looks round.",
+            "sentence_chinese": "從上方看，這座湖看起來是圓的。"
+          },
+          {
+            "id": "h2-3-u9-sg016",
+            "sentence": "Though tired, she finished the painting.",
+            "sentence_chinese": "她雖然累了，仍完成了畫作。"
+          },
+          {
+            "id": "h2-3-u9-sg017",
+            "sentence": "Hearing the bell, the students stood up.",
+            "sentence_chinese": "學生們聽見鐘聲就站了起來。"
+          },
+          {
+            "id": "h2-3-u9-sg018",
+            "sentence": "Feeling cold, I put on a coat.",
+            "sentence_chinese": "我覺得冷，便穿上外套。"
+          },
+          {
+            "id": "h2-3-u9-sg019",
+            "sentence": "Some people like graffiti, while others hate it.",
+            "sentence_chinese": "有些人喜歡塗鴉，有些人卻討厭它。"
+          },
+          {
+            "id": "h2-3-u9-sg020",
+            "sentence": "I enjoy painting, whereas Tim prefers music.",
+            "sentence_chinese": "我喜歡畫畫，提姆則偏愛音樂。"
+          },
+          {
+            "id": "h2-3-u9-sg021",
+            "sentence": "My room is small, while yours is large.",
+            "sentence_chinese": "我的房間很小，你的卻很大。"
+          },
+          {
+            "id": "h2-3-u9-sg022",
+            "sentence": "She works at night, whereas I work during the day.",
+            "sentence_chinese": "她晚上工作，我則白天工作。"
+          },
+          {
+            "id": "h2-3-u9-sg023",
+            "sentence": "While I was reading, the lights went out.",
+            "sentence_chinese": "我正在看書時，燈熄了。"
+          },
+          {
+            "id": "h2-3-u9-sg024",
+            "sentence": "The phone rang while we were having lunch.",
+            "sentence_chinese": "我們正在吃午餐時電話響了。"
+          },
+          {
+            "id": "h2-3-u9-sg025",
+            "sentence": "While walking home, I found a wallet.",
+            "sentence_chinese": "走路回家時，我撿到了皮夾。"
+          },
+          {
+            "id": "h2-3-u9-sg026",
+            "sentence": "This bag is cheap, whereas that one costs more.",
+            "sentence_chinese": "這個包很便宜，那個卻比較貴。"
+          },
+          {
+            "id": "h2-3-u9-sg027",
+            "sentence": "While some agreed, others had doubts.",
+            "sentence_chinese": "有些人同意，另一些人卻心存疑慮。"
+          },
+          {
+            "id": "h2-3-u9-sg028",
+            "sentence": "I hurt my hand while moving a chair.",
+            "sentence_chinese": "我搬椅子時弄傷了手。"
+          },
+          {
+            "id": "h2-3-u9-sg029",
+            "sentence": "Ben likes cities, whereas Amy loves farms.",
+            "sentence_chinese": "班喜歡城市，艾咪則熱愛農場。"
+          },
+          {
+            "id": "h2-3-u9-sg030",
+            "sentence": "We heard a scream while we were studying.",
+            "sentence_chinese": "我們正在念書時聽到一聲尖叫。"
+          }
+        ]
+      }
+    }
+  }
+}

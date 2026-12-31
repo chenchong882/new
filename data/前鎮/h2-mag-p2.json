@@ -1,0 +1,6189 @@
+{
+  "units": {
+    "h2-mag-p2": {
+      "title": "環保與夾娃娃機",
+      "level": 2,
+      "lesson": 2,
+      "vocab": [
+        {
+          "source": "雜誌 p.25 第 1 項",
+          "id": "h2-mag-p2-v001",
+          "ref": "25.1",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "Sophia noticed a lot of trash near the river.",
+              "translation": "蘇菲亞注意到河邊有很多垃圾。",
+              "source": "雜誌 p.25 第 1 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-1",
+          "word": "trash",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "垃圾（不可數）",
+              "en": "Sophia noticed a lot of trash near the river.",
+              "translation": "蘇菲亞注意到河邊有很多垃圾。",
+              "source": "雜誌 p.25 第 1 項",
+              "questions": [
+                {
+                  "en": "Put the |trash| in the bin so the garbage truck can take it away.",
+                  "zh": "把垃圾放進桶裡，讓垃圾車載走。",
+                  "hint": "the 後接名詞，作 put 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "trash"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "垃圾（不可數）",
+          "sentence": "Sophia noticed a lot of trash near the river.",
+          "sentence_chinese": "蘇菲亞注意到河邊有很多垃圾。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f001",
+              "links": [
+                "h2-mag-p2-v001"
+              ],
+              "source": "雜誌 p.25 第 1 項",
+              "display": "a lot of trash",
+              "zh": "大量垃圾",
+              "cue": "蘇菲亞注意到河邊有很多垃圾。",
+              "en": "Sophia noticed a lot of trash near the river.",
+              "translation": "蘇菲亞注意到河邊有很多垃圾。",
+              "frame": "Sophia noticed | near the river.",
+              "tokens": [
+                "a",
+                "lot",
+                "of",
+                "trash"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Sophia noticed a lot of trash near the river.",
+              "example_zh": "蘇菲亞注意到河邊有很多垃圾。"
+            },
+            {
+              "id": "h2-mag-p2-f007",
+              "links": [
+                "h2-mag-p2-v001"
+              ],
+              "source": "AI A23",
+              "display": "take out the trash",
+              "zh": "倒垃圾",
+              "cue": "倒垃圾",
+              "en": "Please take out the trash.",
+              "translation": "請去倒垃圾。",
+              "frame": "Please |.",
+              "tokens": [
+                "take",
+                "out",
+                "the",
+                "trash"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Please take out the trash.",
+              "example_zh": "請去倒垃圾。",
+              "orders": [
+                [
+                  "take",
+                  "the",
+                  "trash",
+                  "out"
+                ]
+              ]
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v001",
+              "word": "trash",
+              "part_of_speech": "名",
+              "marked": "Put the |trash| in the bin so the garbage truck can take it away.",
+              "sentence": "Put the trash in the bin so the garbage truck can take it away.",
+              "sentence_chinese": "把垃圾放進桶裡，讓垃圾車載走。",
+              "hint": "the 後接名詞，作 put 的受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 2 項",
+          "id": "h2-mag-p2-v002",
+          "ref": "25.2",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "David started jogging to improve his health.",
+              "translation": "大衛開始慢跑來改善健康。",
+              "source": "雜誌 p.25 第 2 項"
+            }
+          ],
+          "note": "",
+          "word": "jogging",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "慢跑",
+              "en": "David started jogging to improve his health.",
+              "translation": "大衛開始慢跑來改善健康。",
+              "source": "雜誌 p.25 第 2 項",
+              "questions": [
+                {
+                  "en": "My favorite sport is |jogging|, a form of slow running.",
+                  "zh": "我最喜歡的運動是慢跑，也就是緩慢地跑步。",
+                  "hint": "在 is 後表示運動名稱，a form of slow running 進一步解釋它。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "jogging"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "慢跑",
+          "sentence": "David started jogging to improve his health.",
+          "sentence_chinese": "大衛開始慢跑來改善健康。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f008",
+              "links": [
+                "h2-mag-p2-v002"
+              ],
+              "source": "AI A24",
+              "display": "go jogging",
+              "zh": "去慢跑",
+              "cue": "去慢跑",
+              "en": "We go jogging after school.",
+              "translation": "我們放學後去慢跑。",
+              "frame": "We | after school.",
+              "tokens": [
+                "go",
+                "jogging"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We go jogging after school.",
+              "example_zh": "我們放學後去慢跑。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v002",
+              "word": "jogging",
+              "part_of_speech": "名",
+              "marked": "My favorite sport is |jogging|, a form of slow running.",
+              "sentence": "My favorite sport is jogging, a form of slow running.",
+              "sentence_chinese": "我最喜歡的運動是慢跑，也就是緩慢地跑步。",
+              "hint": "在 is 後表示運動名稱，a form of slow running 進一步解釋它。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 4 項",
+          "id": "h2-mag-p2-v003",
+          "ref": "25.4",
+          "sequence": 1,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "James thanked everyone who joined the cleanup event.",
+              "translation": "詹姆士感謝所有參加清理活動的人。",
+              "source": "雜誌 p.25 第 4 項"
+            }
+          ],
+          "note": "clean up 是片語動詞，cleanup 連寫是名詞。up 為小品詞。",
+          "option_group": "mag-2",
+          "word": "cleanup",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "清理",
+              "en": "James thanked everyone who joined the cleanup event.",
+              "translation": "詹姆士感謝所有參加清理活動的人。",
+              "source": "雜誌 p.25 第 4 項",
+              "questions": [
+                {
+                  "en": "After the flood, volunteers held a |cleanup| to remove mud and trash from the streets.",
+                  "zh": "水災後，志工舉辦清理活動，清除街上的爛泥和垃圾。",
+                  "hint": "a 後接活動名稱，作 held 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "cleanup"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "清理",
+          "sentence": "James thanked everyone who joined the cleanup event.",
+          "sentence_chinese": "詹姆士感謝所有參加清理活動的人。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f004",
+              "links": [
+                "h2-mag-p2-v003"
+              ],
+              "source": "雜誌 p.25 第 4 項",
+              "display": "cleanup event",
+              "zh": "清理活動",
+              "cue": "清理活動",
+              "en": "James thanked everyone who joined the cleanup event.",
+              "translation": "詹姆士感謝所有參加清理活動的人。",
+              "frame": "James thanked everyone who joined the |.",
+              "tokens": [
+                "cleanup",
+                "event"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "James thanked everyone who joined the cleanup event.",
+              "example_zh": "詹姆士感謝所有參加清理活動的人。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v003",
+              "word": "cleanup",
+              "part_of_speech": "名",
+              "marked": "After the flood, volunteers held a |cleanup| to remove mud and trash from the streets.",
+              "sentence": "After the flood, volunteers held a cleanup to remove mud and trash from the streets.",
+              "sentence_chinese": "水災後，志工舉辦清理活動，清除街上的爛泥和垃圾。",
+              "hint": "a 後接活動名稱，作 held 的受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 5 項",
+          "id": "h2-mag-p2-v004",
+          "ref": "25.5",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "Jennifer enjoys walking around her community after dinner.",
+              "translation": "珍妮佛喜歡晚餐後在社區裡散步。",
+              "source": "雜誌 p.25 第 5 項"
+            }
+          ],
+          "note": "",
+          "word": "community",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "社區",
+              "en": "Jennifer enjoys walking around her community after dinner.",
+              "translation": "珍妮佛喜歡晚餐後在社區裡散步。",
+              "source": "雜誌 p.25 第 5 項",
+              "questions": [
+                {
+                  "en": "Everyone in our local |community| lives in the same neighborhood and shares a small park.",
+                  "zh": "我們社區的居民都住在同一街區，共用一座小公園。",
+                  "hint": "local 後接名詞，整組作 in 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "community"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "社區",
+          "sentence": "Jennifer enjoys walking around her community after dinner.",
+          "sentence_chinese": "珍妮佛喜歡晚餐後在社區裡散步。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f010",
+              "links": [
+                "h2-mag-p2-v004"
+              ],
+              "source": "AI A26",
+              "display": "community service",
+              "zh": "社區服務",
+              "cue": "社區服務",
+              "en": "Our class does community service.",
+              "translation": "我們班會做社區服務。",
+              "frame": "Our class does |.",
+              "tokens": [
+                "community",
+                "service"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Our class does community service.",
+              "example_zh": "我們班會做社區服務。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v004",
+              "word": "community",
+              "part_of_speech": "名",
+              "marked": "Everyone in our local |community| lives in the same neighborhood and shares a small park.",
+              "sentence": "Everyone in our local community lives in the same neighborhood and shares a small park.",
+              "sentence_chinese": "我們社區的居民都住在同一街區，共用一座小公園。",
+              "hint": "local 後接名詞，整組作 in 的受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 6 項",
+          "id": "h2-mag-p2-v005",
+          "ref": "25.6",
+          "sequence": 0,
+          "page": "25",
+          "star": false,
+          "examples": [
+            {
+              "en": "Frank bought warm clothing for the winter.",
+              "translation": "法蘭克買了保暖衣物過冬。",
+              "source": "雜誌 p.25 第 6 項"
+            }
+          ],
+          "note": "",
+          "word": "clothing",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "衣物（集合名詞，不可數）",
+              "en": "Frank bought warm clothing for the winter.",
+              "translation": "法蘭克買了保暖衣物過冬。",
+              "source": "雜誌 p.25 第 6 項",
+              "questions": [
+                {
+                  "en": "Coats and sweaters are warm |clothing| that you wear in winter.",
+                  "zh": "大衣和毛衣是冬天穿的保暖衣物。",
+                  "hint": "warm 修飾衣物的總稱。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "clothing"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "衣物（集合名詞，不可數）",
+          "sentence": "Frank bought warm clothing for the winter.",
+          "sentence_chinese": "法蘭克買了保暖衣物過冬。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f005",
+              "links": [
+                "h2-mag-p2-v005"
+              ],
+              "source": "雜誌 p.25 第 6 項",
+              "display": "warm clothing",
+              "zh": "保暖衣物",
+              "cue": "保暖衣物",
+              "en": "Frank bought warm clothing for the winter.",
+              "translation": "法蘭克買了保暖衣物過冬。",
+              "frame": "Frank bought | for the winter.",
+              "tokens": [
+                "warm",
+                "clothing"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Frank bought warm clothing for the winter.",
+              "example_zh": "法蘭克買了保暖衣物過冬。"
+            },
+            {
+              "id": "h2-mag-p2-f011",
+              "links": [
+                "h2-mag-p2-v005"
+              ],
+              "source": "AI A27",
+              "display": "an item of clothing",
+              "zh": "一件衣物",
+              "cue": "每個孩子都選了一件衣服。",
+              "en": "Each child chose an item of clothing.",
+              "translation": "每個孩子都選了一件衣服。",
+              "frame": "Each child chose |.",
+              "tokens": [
+                "an",
+                "item",
+                "of",
+                "clothing"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Each child chose an item of clothing.",
+              "example_zh": "每個孩子都選了一件衣服。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v005",
+              "word": "clothing",
+              "part_of_speech": "名",
+              "marked": "Coats and sweaters are warm |clothing| that you wear in winter.",
+              "sentence": "Coats and sweaters are warm clothing that you wear in winter.",
+              "sentence_chinese": "大衣和毛衣是冬天穿的保暖衣物。",
+              "hint": "warm 修飾衣物的總稱。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 7 項",
+          "id": "h2-mag-p2-v006",
+          "ref": "25.7",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "Sarah’s shopping bag tore because it was too heavy.",
+              "translation": "莎拉的購物袋因為太重而裂開了。",
+              "source": "雜誌 p.25 第 7 項"
+            },
+            {
+              "en": "A tear ran down her face.",
+              "translation": "一滴眼淚從她臉上滑落。",
+              "source": "AI A28"
+            }
+          ],
+          "note": "",
+          "word": "tear",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "撕開、撕裂",
+              "en": "Sarah’s shopping bag tore because it was too heavy.",
+              "translation": "莎拉的購物袋因為太重而裂開了。",
+              "source": "雜誌 p.25 第 7 項",
+              "questions": [
+                {
+                  "en": "Pull both ends too hard and the paper will |tear| in half.",
+                  "zh": "兩端拉得太用力，紙就會裂成兩半。",
+                  "hint": "助動詞 will 後的原形動詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "tore"
+            },
+            {
+              "pos": "名",
+              "zh": "眼淚（與「撕裂」讀音不同）",
+              "en": "A tear ran down her face.",
+              "translation": "一滴眼淚從她臉上滑落。",
+              "source": "AI A28",
+              "questions": [
+                {
+                  "en": "A |tear| rolled down his cheek.",
+                  "zh": "一滴眼淚順著他的臉頰滑下來。",
+                  "hint": "A 後接單數名詞，作 rolled 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "tear"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "撕開、撕裂；眼淚（與「撕裂」讀音不同）",
+          "sentence": "Sarah’s shopping bag tore because it was too heavy.",
+          "sentence_chinese": "莎拉的購物袋因為太重而裂開了。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f012",
+              "links": [
+                "h2-mag-p2-v006"
+              ],
+              "source": "AI A29",
+              "display": "in tears",
+              "zh": "淚流滿面",
+              "cue": "他流著淚離開房間。",
+              "en": "He left the room in tears.",
+              "translation": "他流著淚離開房間。",
+              "frame": "He left the room |.",
+              "tokens": [
+                "in",
+                "tears"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "He left the room in tears.",
+              "example_zh": "他流著淚離開房間。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v006",
+              "word": "tear",
+              "part_of_speech": "動",
+              "marked": "Pull both ends too hard and the paper will |tear| in half.",
+              "sentence": "Pull both ends too hard and the paper will tear in half.",
+              "sentence_chinese": "兩端拉得太用力，紙就會裂成兩半。",
+              "hint": "助動詞 will 後的原形動詞。"
+            },
+            {
+              "id": "h2-mag-p2-v006",
+              "word": "tear",
+              "part_of_speech": "名",
+              "marked": "A |tear| rolled down his cheek.",
+              "sentence": "A tear rolled down his cheek.",
+              "sentence_chinese": "一滴眼淚順著他的臉頰滑下來。",
+              "hint": "A 後接單數名詞，作 rolled 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.25 第 8 項",
+          "id": "h2-mag-p2-v007",
+          "ref": "25.8",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "Megan’s watch is made of metal.",
+              "translation": "梅根的手錶是金屬製的。",
+              "source": "雜誌 p.25 第 8 項"
+            }
+          ],
+          "note": "",
+          "word": "metal",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "金屬",
+              "en": "Megan’s watch is made of metal.",
+              "translation": "梅根的手錶是金屬製的。",
+              "source": "雜誌 p.25 第 8 項",
+              "questions": [
+                {
+                  "en": "Iron is a type of |metal| used to make tools.",
+                  "zh": "鐵是用來製造工具的一種金屬。",
+                  "hint": "a type of 後接類別名稱。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "metal"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "金屬",
+          "sentence": "Megan’s watch is made of metal.",
+          "sentence_chinese": "梅根的手錶是金屬製的。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f006",
+              "links": [
+                "h2-mag-p2-v007"
+              ],
+              "source": "雜誌 p.25 第 8 項",
+              "display": "be made of metal",
+              "zh": "由金屬製成",
+              "cue": "梅根的手錶是金屬製的。",
+              "en": "Megan’s watch is made of metal.",
+              "translation": "梅根的手錶是金屬製的。",
+              "frame": "Megan’s watch |.",
+              "tokens": [
+                "is",
+                "made",
+                "of",
+                "metal"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Megan’s watch is made of metal.",
+              "example_zh": "梅根的手錶是金屬製的。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v007",
+              "word": "metal",
+              "part_of_speech": "名",
+              "marked": "Iron is a type of |metal| used to make tools.",
+              "sentence": "Iron is a type of metal used to make tools.",
+              "sentence_chinese": "鐵是用來製造工具的一種金屬。",
+              "hint": "a type of 後接類別名稱。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 1 項",
+          "id": "h2-mag-p2-v008",
+          "ref": "27.1",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "Robert’s favorite sport is basketball.",
+              "translation": "羅伯特最喜歡的體育運動是籃球。",
+              "source": "雜誌 p.27 第 1 項"
+            }
+          ],
+          "note": "",
+          "word": "sport",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "體育運動",
+              "en": "Robert’s favorite sport is basketball.",
+              "translation": "羅伯特最喜歡的體育運動是籃球。",
+              "source": "雜誌 p.27 第 1 項",
+              "questions": [
+                {
+                  "en": "Tennis is a |sport| played with a racket and a ball.",
+                  "zh": "網球是一種使用球拍與球的運動。",
+                  "hint": "a 後說明 tennis 屬於哪一類。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "sport"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "體育運動",
+          "sentence": "Robert’s favorite sport is basketball.",
+          "sentence_chinese": "羅伯特最喜歡的體育運動是籃球。",
+          "patterns": [],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v008",
+              "word": "sport",
+              "part_of_speech": "名",
+              "marked": "Tennis is a |sport| played with a racket and a ball.",
+              "sentence": "Tennis is a sport played with a racket and a ball.",
+              "sentence_chinese": "網球是一種使用球拍與球的運動。",
+              "hint": "a 後說明 tennis 屬於哪一類。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 2 項",
+          "id": "h2-mag-p2-v009",
+          "ref": "27.2",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "Justin works for an international company.",
+              "translation": "賈斯汀在一家國際公司工作。",
+              "source": "雜誌 p.27 第 2 項"
+            }
+          ],
+          "note": "",
+          "word": "international",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "國際的",
+              "en": "Justin works for an international company.",
+              "translation": "賈斯汀在一家國際公司工作。",
+              "source": "雜誌 p.27 第 2 項",
+              "questions": [
+                {
+                  "en": "The contest is open to teams from every country, so it is |international| in scope.",
+                  "zh": "這場比賽向各國隊伍開放，因此屬於國際賽。",
+                  "hint": "在 is 後作補語，說明比賽的範圍。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "international"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "國際的",
+          "sentence": "Justin works for an international company.",
+          "sentence_chinese": "賈斯汀在一家國際公司工作。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f019",
+              "links": [
+                "h2-mag-p2-v009"
+              ],
+              "source": "雜誌 p.27 第 2 項",
+              "display": "international company",
+              "zh": "跨國公司",
+              "cue": "跨國公司",
+              "en": "Justin works for an international company.",
+              "translation": "賈斯汀在一家國際公司工作。",
+              "frame": "Justin works for an |.",
+              "tokens": [
+                "international",
+                "company"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Justin works for an international company.",
+              "example_zh": "賈斯汀在一家國際公司工作。"
+            },
+            {
+              "id": "h2-mag-p2-f026",
+              "links": [
+                "h2-mag-p2-v009"
+              ],
+              "source": "AI A30",
+              "display": "international trade",
+              "zh": "國際貿易",
+              "cue": "國際貿易",
+              "en": "The port is important for international trade.",
+              "translation": "這座港口對國際貿易很重要。",
+              "frame": "The port is important for |.",
+              "tokens": [
+                "international",
+                "trade"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The port is important for international trade.",
+              "example_zh": "這座港口對國際貿易很重要。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v009",
+              "word": "international",
+              "part_of_speech": "形",
+              "marked": "The contest is open to teams from every country, so it is |international| in scope.",
+              "sentence": "The contest is open to teams from every country, so it is international in scope.",
+              "sentence_chinese": "這場比賽向各國隊伍開放，因此屬於國際賽。",
+              "hint": "在 is 後作補語，說明比賽的範圍。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 4 項",
+          "id": "h2-mag-p2-v010",
+          "ref": "27.4",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "Peter sorted the files by date.",
+              "translation": "彼得依照日期把檔案分類。",
+              "source": "雜誌 p.27 第 4 項"
+            },
+            {
+              "en": "What sort of books do you like?",
+              "translation": "你喜歡哪一類書？",
+              "source": "AI A32"
+            }
+          ],
+          "note": "",
+          "word": "sort",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "分類",
+              "en": "Peter sorted the files by date.",
+              "translation": "彼得依照日期把檔案分類。",
+              "source": "雜誌 p.27 第 4 項",
+              "questions": [
+                {
+                  "en": "Please |sort| these socks by color, putting each color in a separate box.",
+                  "zh": "請把襪子按顏色分類，每種顏色各放一箱。",
+                  "hint": "Please 後的祈使句用原形動詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "sorted"
+            },
+            {
+              "pos": "名",
+              "zh": "種類",
+              "en": "What sort of books do you like?",
+              "translation": "你喜歡哪一類書？",
+              "source": "AI A32",
+              "questions": [
+                {
+                  "en": "What |sort| of music do you like?",
+                  "zh": "你喜歡哪一類音樂？",
+                  "hint": "What 後接表示種類的名詞，of music 說明範圍。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "sort"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "分類；種類",
+          "sentence": "Peter sorted the files by date.",
+          "sentence_chinese": "彼得依照日期把檔案分類。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f021",
+              "links": [
+                "h2-mag-p2-v010"
+              ],
+              "source": "雜誌 p.27 第 4 項",
+              "display": "sort sth by date",
+              "zh": "按日期將檔案分類",
+              "cue": "彼得依照日期把檔案分類。",
+              "en": "Peter sorted the files by date.",
+              "translation": "彼得依照日期把檔案分類。",
+              "frame": "Peter |.",
+              "tokens": [
+                "sorted",
+                "the",
+                "files",
+                "by",
+                "date"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "by",
+                "in",
+                "with",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Peter sorted the files by date.",
+              "example_zh": "彼得依照日期把檔案分類。"
+            },
+            {
+              "id": "h2-mag-p2-f028",
+              "links": [
+                "h2-mag-p2-v010"
+              ],
+              "source": "AI A33",
+              "display": "a sort of ...",
+              "zh": "一種⋯⋯",
+              "cue": "這是一種茶。",
+              "en": "It is a sort of tea.",
+              "translation": "這是一種茶。",
+              "frame": "It is |.",
+              "tokens": [
+                "a",
+                "sort",
+                "of",
+                "tea"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "It is a sort of tea.",
+              "example_zh": "這是一種茶。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v010",
+              "word": "sort",
+              "part_of_speech": "動",
+              "marked": "Please |sort| these socks by color, putting each color in a separate box.",
+              "sentence": "Please sort these socks by color, putting each color in a separate box.",
+              "sentence_chinese": "請把襪子按顏色分類，每種顏色各放一箱。",
+              "hint": "Please 後的祈使句用原形動詞。"
+            },
+            {
+              "id": "h2-mag-p2-v010",
+              "word": "sort",
+              "part_of_speech": "名",
+              "marked": "What |sort| of music do you like?",
+              "sentence": "What sort of music do you like?",
+              "sentence_chinese": "你喜歡哪一類音樂？",
+              "hint": "What 後接表示種類的名詞，of music 說明範圍。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 5 項",
+          "id": "h2-mag-p2-v011",
+          "ref": "27.5",
+          "sequence": 0,
+          "page": "27",
+          "star": false,
+          "examples": [
+            {
+              "en": "Brian was awarded a cash prize after winning the race.",
+              "translation": "布萊恩贏得比賽後獲頒獎金。",
+              "source": "雜誌 p.27 第 5 項"
+            },
+            {
+              "en": "Her film won an award.",
+              "translation": "她的電影得了獎。",
+              "source": "AI A34"
+            }
+          ],
+          "note": "",
+          "word": "award",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "給予、頒發（獎勵）",
+              "en": "Brian was awarded a cash prize after winning the race.",
+              "translation": "布萊恩贏得比賽後獲頒獎金。",
+              "source": "雜誌 p.27 第 5 項",
+              "questions": [
+                {
+                  "en": "The judges will |award| a medal to the winner at the ceremony.",
+                  "zh": "評審會在典禮上頒發獎牌給優勝者。",
+                  "hint": "will 後接原形，a medal 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "awarded"
+            },
+            {
+              "pos": "名",
+              "zh": "獎項",
+              "en": "Her film won an award.",
+              "translation": "她的電影得了獎。",
+              "source": "AI A34",
+              "questions": [
+                {
+                  "en": "His first |award| was a gold medal.",
+                  "zh": "他得到的第一個獎是一面金牌。",
+                  "hint": "His first 後接名詞，作 was 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "award"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "給予、頒發（獎勵）；獎項",
+          "sentence": "Brian was awarded a cash prize after winning the race.",
+          "sentence_chinese": "布萊恩贏得比賽後獲頒獎金。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f022",
+              "links": [
+                "h2-mag-p2-v011"
+              ],
+              "source": "雜誌 p.27 第 5 項",
+              "display": "be awarded a prize",
+              "zh": "獲頒獎金",
+              "cue": "獲頒獎金",
+              "en": "Brian was awarded a cash prize after winning the race.",
+              "translation": "布萊恩贏得比賽後獲頒獎金。",
+              "frame": "Brian | after winning the race.",
+              "tokens": [
+                "was",
+                "awarded",
+                "a",
+                "cash",
+                "prize"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Brian was awarded a cash prize after winning the race.",
+              "example_zh": "布萊恩贏得比賽後獲頒獎金。"
+            },
+            {
+              "id": "h2-mag-p2-f029",
+              "links": [
+                "h2-mag-p2-v011"
+              ],
+              "source": "AI A35",
+              "display": "award sth to sb",
+              "zh": "把某物頒給某人",
+              "cue": "他們把獎頒給艾咪。",
+              "en": "They awarded the prize to Amy.",
+              "translation": "他們把獎頒給艾咪。",
+              "frame": "They |.",
+              "tokens": [
+                "awarded",
+                "the",
+                "prize",
+                "to",
+                "Amy"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "They awarded the prize to Amy.",
+              "example_zh": "他們把獎頒給艾咪。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v011",
+              "word": "award",
+              "part_of_speech": "動",
+              "marked": "The judges will |award| a medal to the winner at the ceremony.",
+              "sentence": "The judges will award a medal to the winner at the ceremony.",
+              "sentence_chinese": "評審會在典禮上頒發獎牌給優勝者。",
+              "hint": "will 後接原形，a medal 是受詞。"
+            },
+            {
+              "id": "h2-mag-p2-v011",
+              "word": "award",
+              "part_of_speech": "名",
+              "marked": "His first |award| was a gold medal.",
+              "sentence": "His first award was a gold medal.",
+              "sentence_chinese": "他得到的第一個獎是一面金牌。",
+              "hint": "His first 後接名詞，作 was 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 6 項",
+          "id": "h2-mag-p2-v012",
+          "ref": "27.6",
+          "sequence": 0,
+          "page": "27",
+          "star": false,
+          "examples": [
+            {
+              "en": "Molly helped collect litter after the school picnic.",
+              "translation": "茉莉在學校野餐後幫忙撿拾垃圾。",
+              "source": "雜誌 p.27 第 6 項"
+            },
+            {
+              "en": "Please don’t litter in the park.",
+              "translation": "請不要在公園亂丟垃圾。",
+              "source": "AI A36"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-1",
+          "word": "litter",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "（散落在公共場所的）小塊垃圾",
+              "en": "Molly helped collect litter after the school picnic.",
+              "translation": "茉莉在學校野餐後幫忙撿拾垃圾。",
+              "source": "雜誌 p.27 第 6 項",
+              "questions": [
+                {
+                  "en": "The empty wrappers scattered on the sidewalk are |litter| left by careless visitors.",
+                  "zh": "散落在人行道上的空包裝是粗心遊客留下的垃圾。",
+                  "hint": "在 are 後說明包裝屬於哪類東西。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "litter"
+            },
+            {
+              "pos": "動",
+              "zh": "亂丟垃圾",
+              "en": "Please don’t litter in the park.",
+              "translation": "請不要在公園亂丟垃圾。",
+              "source": "AI A36",
+              "questions": [
+                {
+                  "en": "Never |litter| on the beach.",
+                  "zh": "絕不要在海灘亂丟垃圾。",
+                  "hint": "否定祈使句中，Never 後接原形動詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "litter"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "（散落在公共場所的）小塊垃圾；亂丟垃圾",
+          "sentence": "Molly helped collect litter after the school picnic.",
+          "sentence_chinese": "茉莉在學校野餐後幫忙撿拾垃圾。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f023",
+              "links": [
+                "h2-mag-p2-v012"
+              ],
+              "source": "雜誌 p.27 第 6 項",
+              "display": "collect litter",
+              "zh": "撿拾垃圾",
+              "cue": "撿拾垃圾",
+              "en": "Molly helped collect litter after the school picnic.",
+              "translation": "茉莉在學校野餐後幫忙撿拾垃圾。",
+              "frame": "Molly helped | after the school picnic.",
+              "tokens": [
+                "collect",
+                "litter"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Molly helped collect litter after the school picnic.",
+              "example_zh": "茉莉在學校野餐後幫忙撿拾垃圾。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v012",
+              "word": "litter",
+              "part_of_speech": "名",
+              "marked": "The empty wrappers scattered on the sidewalk are |litter| left by careless visitors.",
+              "sentence": "The empty wrappers scattered on the sidewalk are litter left by careless visitors.",
+              "sentence_chinese": "散落在人行道上的空包裝是粗心遊客留下的垃圾。",
+              "hint": "在 are 後說明包裝屬於哪類東西。"
+            },
+            {
+              "id": "h2-mag-p2-v012",
+              "word": "litter",
+              "part_of_speech": "動",
+              "marked": "Never |litter| on the beach.",
+              "sentence": "Never litter on the beach.",
+              "sentence_chinese": "絕不要在海灘亂丟垃圾。",
+              "hint": "否定祈使句中，Never 後接原形動詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.27 第 7 項",
+          "id": "h2-mag-p2-v013",
+          "ref": "27.7",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "The collection of old clothes will begin next week.",
+              "translation": "舊衣物的收集活動將於下週開始。",
+              "source": "雜誌 p.27 第 7 項"
+            },
+            {
+              "en": "This is my stamp collection.",
+              "translation": "這是我收藏的郵票。",
+              "source": "AI A37"
+            }
+          ],
+          "note": "",
+          "word": "collection",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "收取；收藏品、收藏",
+              "en": "The collection of old clothes will begin next week.",
+              "translation": "舊衣物的收集活動將於下週開始。",
+              "source": "雜誌 p.27 第 7 項",
+              "additional_examples": [
+                {
+                  "zh": "收藏品、收藏",
+                  "en": "This is my stamp collection.",
+                  "translation": "這是我收藏的郵票。",
+                  "source": "AI A37"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "Garbage |collection| starts at six, when trucks come to pick up the bags.",
+                  "zh": "垃圾清運六點開始，屆時卡車會來收垃圾袋。",
+                  "hint": "由 Garbage 修飾，整組是 starts 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "collection"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "收取；收藏品、收藏",
+          "sentence": "The collection of old clothes will begin next week.",
+          "sentence_chinese": "舊衣物的收集活動將於下週開始。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f024",
+              "links": [
+                "h2-mag-p2-v013"
+              ],
+              "source": "雜誌 p.27 第 7 項",
+              "display": "the collection of ...",
+              "zh": "舊衣的收取",
+              "cue": "舊衣物的收集活動將於下週開始。",
+              "en": "The collection of old clothes will begin next week.",
+              "translation": "舊衣物的收集活動將於下週開始。",
+              "frame": "| will begin next week.",
+              "tokens": [
+                "The",
+                "collection",
+                "of",
+                "old",
+                "clothes"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The collection of old clothes will begin next week.",
+              "example_zh": "舊衣物的收集活動將於下週開始。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v013",
+              "word": "collection",
+              "part_of_speech": "名",
+              "marked": "Garbage |collection| starts at six, when trucks come to pick up the bags.",
+              "sentence": "Garbage collection starts at six, when trucks come to pick up the bags.",
+              "sentence_chinese": "垃圾清運六點開始，屆時卡車會來收垃圾袋。",
+              "hint": "由 Garbage 修飾，整組是 starts 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 1 項",
+          "id": "h2-mag-p2-v014",
+          "ref": "33.1",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Jenny can’t resist the smell of fresh bread.",
+              "translation": "珍妮無法抗拒新鮮麵包的香味。",
+              "source": "雜誌 p.33 第 1 項"
+            }
+          ],
+          "note": "",
+          "word": "resist",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "抗拒",
+              "en": "Jenny can’t resist the smell of fresh bread.",
+              "translation": "珍妮無法抗拒新鮮麵包的香味。",
+              "source": "雜誌 p.33 第 1 項",
+              "questions": [
+                {
+                  "en": "I tried to |resist| the urge to laugh by biting my lip.",
+                  "zh": "我咬著嘴唇，努力忍住想笑的衝動。",
+                  "hint": "to 後接原形，the urge 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "resist"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "抗拒",
+          "sentence": "Jenny can’t resist the smell of fresh bread.",
+          "sentence_chinese": "珍妮無法抗拒新鮮麵包的香味。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f037",
+              "links": [
+                "h2-mag-p2-v014"
+              ],
+              "source": "AI A38",
+              "display": "resist V-ing",
+              "zh": "忍住不做某事",
+              "cue": "忍住不做某事",
+              "en": "I couldn’t resist laughing.",
+              "translation": "我忍不住笑了。",
+              "frame": "I couldn’t |.",
+              "tokens": [
+                "resist",
+                "laughing"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "I couldn’t resist laughing.",
+              "example_zh": "我忍不住笑了。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v014",
+              "word": "resist",
+              "part_of_speech": "動",
+              "marked": "I tried to |resist| the urge to laugh by biting my lip.",
+              "sentence": "I tried to resist the urge to laugh by biting my lip.",
+              "sentence_chinese": "我咬著嘴唇，努力忍住想笑的衝動。",
+              "hint": "to 後接原形，the urge 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 3 項",
+          "id": "h2-mag-p2-v015",
+          "ref": "33.3",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Paul grabbed the handle to keep his balance.",
+              "translation": "保羅抓住把手來保持平衡。",
+              "source": "雜誌 p.33 第 3 項"
+            },
+            {
+              "en": "Henry got the toy with a single grab from the claw machine.",
+              "translation": "亨利一次就從夾娃娃機裡夾到了玩具。",
+              "source": "雜誌 p.33 第 3 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-4",
+          "word": "grab",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "抓取",
+              "en": "Paul grabbed the handle to keep his balance.",
+              "translation": "保羅抓住把手來保持平衡。",
+              "source": "雜誌 p.33 第 3 項",
+              "questions": [
+                {
+                  "en": "Quick! |Grab| the rope with both hands before you fall!",
+                  "zh": "快！趁還沒掉下去，雙手抓住繩子！",
+                  "hint": "祈使句以原形動詞開頭。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "grabbed"
+            },
+            {
+              "pos": "名",
+              "zh": "抓取",
+              "en": "Henry got the toy with a single grab from the claw machine.",
+              "translation": "亨利一次就從夾娃娃機裡夾到了玩具。",
+              "source": "雜誌 p.33 第 3 項",
+              "questions": [
+                {
+                  "en": "She made a |grab| for the last cookie.",
+                  "zh": "她伸手去抓最後一塊餅乾。",
+                  "hint": "a 後接名詞，整組作 made 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "grab"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "抓取",
+          "sentence": "Paul grabbed the handle to keep his balance.",
+          "sentence_chinese": "保羅抓住把手來保持平衡。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f031",
+              "links": [
+                "h2-mag-p2-v015"
+              ],
+              "source": "雜誌 p.33 第 3 項",
+              "display": "with a single grab",
+              "zh": "只抓一次就成功",
+              "cue": "亨利一次就從夾娃娃機裡夾到了玩具。",
+              "en": "Henry got the toy with a single grab from the claw machine.",
+              "translation": "亨利一次就從夾娃娃機裡夾到了玩具。",
+              "frame": "Henry got the toy | from the claw machine.",
+              "tokens": [
+                "with",
+                "a",
+                "single",
+                "grab"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "with",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Henry got the toy with a single grab from the claw machine.",
+              "example_zh": "亨利一次就從夾娃娃機裡夾到了玩具。"
+            },
+            {
+              "id": "h2-mag-p2-f038",
+              "links": [
+                "h2-mag-p2-v015"
+              ],
+              "source": "AI A39",
+              "display": "grab one’s attention",
+              "zh": "吸引某人的注意",
+              "cue": "吸引某人的注意",
+              "en": "The bright sign grabbed my attention.",
+              "translation": "鮮豔的招牌吸引了我的注意。",
+              "frame": "The bright sign |.",
+              "tokens": [
+                "grabbed",
+                "my",
+                "attention"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The bright sign grabbed my attention.",
+              "example_zh": "鮮豔的招牌吸引了我的注意。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v015",
+              "word": "grab",
+              "part_of_speech": "動",
+              "marked": "Quick! |Grab| the rope with both hands before you fall!",
+              "sentence": "Quick! Grab the rope with both hands before you fall!",
+              "sentence_chinese": "快！趁還沒掉下去，雙手抓住繩子！",
+              "hint": "祈使句以原形動詞開頭。"
+            },
+            {
+              "id": "h2-mag-p2-v015",
+              "word": "grab",
+              "part_of_speech": "名",
+              "marked": "She made a |grab| for the last cookie.",
+              "sentence": "She made a grab for the last cookie.",
+              "sentence_chinese": "她伸手去抓最後一塊餅乾。",
+              "hint": "a 後接名詞，整組作 made 的受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 4 項",
+          "id": "h2-mag-p2-v016",
+          "ref": "33.4",
+          "sequence": 0,
+          "page": "33",
+          "star": true,
+          "examples": [
+            {
+              "en": "Mike knows how to operate the coffee machine.",
+              "translation": "麥克知道如何操作咖啡機。",
+              "source": "雜誌 p.33 第 4 項"
+            },
+            {
+              "en": "The trains operate all night.",
+              "translation": "火車整晚都有行駛。",
+              "source": "AI A40"
+            }
+          ],
+          "note": "",
+          "word": "operate",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "操作；運作、營運",
+              "en": "Mike knows how to operate the coffee machine.",
+              "translation": "麥克知道如何操作咖啡機。",
+              "source": "雜誌 p.33 第 4 項",
+              "additional_examples": [
+                {
+                  "zh": "運作、營運",
+                  "en": "The trains operate all night.",
+                  "translation": "火車整晚都有行駛。",
+                  "source": "AI A40"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "Read the manual to learn how to |operate| this printer and make copies.",
+                  "zh": "請閱讀手冊，學習怎麼操作這台印表機來複印。",
+                  "hint": "how to 後接原形，this printer 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "operate"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "操作；運作、營運",
+          "sentence": "Mike knows how to operate the coffee machine.",
+          "sentence_chinese": "麥克知道如何操作咖啡機。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f032",
+              "links": [
+                "h2-mag-p2-v016"
+              ],
+              "source": "雜誌 p.33 第 4 項",
+              "display": "operate a machine",
+              "zh": "操作咖啡機",
+              "cue": "操作咖啡機",
+              "en": "Mike knows how to operate the coffee machine.",
+              "translation": "麥克知道如何操作咖啡機。",
+              "frame": "Mike knows how to |.",
+              "tokens": [
+                "operate",
+                "the",
+                "coffee",
+                "machine"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Mike knows how to operate the coffee machine.",
+              "example_zh": "麥克知道如何操作咖啡機。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v016",
+              "word": "operate",
+              "part_of_speech": "動",
+              "marked": "Read the manual to learn how to |operate| this printer and make copies.",
+              "sentence": "Read the manual to learn how to operate this printer and make copies.",
+              "sentence_chinese": "請閱讀手冊，學習怎麼操作這台印表機來複印。",
+              "hint": "how to 後接原形，this printer 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 4 項",
+          "id": "h2-mag-p2-v017",
+          "ref": "33.4",
+          "sequence": 1,
+          "page": "33",
+          "star": true,
+          "examples": [
+            {
+              "en": "The operator repaired the broken machine quickly.",
+              "translation": "業者很快就修好了故障的機器。",
+              "source": "雜誌 p.33 第 4 項"
+            }
+          ],
+          "note": "",
+          "word": "operator",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "業者、經營者",
+              "en": "The operator repaired the broken machine quickly.",
+              "translation": "業者很快就修好了故障的機器。",
+              "source": "雜誌 p.33 第 4 項",
+              "questions": [
+                {
+                  "en": "The |operator| of this arcade runs the business and owns all its machines.",
+                  "zh": "這間遊樂場的經營者負責營運，還擁有所有機台。",
+                  "hint": "The 後接人物名稱，作 runs 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "operator"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "業者、經營者",
+          "sentence": "The operator repaired the broken machine quickly.",
+          "sentence_chinese": "業者很快就修好了故障的機器。",
+          "patterns": [],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v017",
+              "word": "operator",
+              "part_of_speech": "名",
+              "marked": "The |operator| of this arcade runs the business and owns all its machines.",
+              "sentence": "The operator of this arcade runs the business and owns all its machines.",
+              "sentence_chinese": "這間遊樂場的經營者負責營運，還擁有所有機台。",
+              "hint": "The 後接人物名稱，作 runs 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 7 項",
+          "id": "h2-mag-p2-v018",
+          "ref": "33.7",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Jack prefers electronic books to paper books.",
+              "translation": "傑克比較喜歡電子書而不是紙本書。",
+              "source": "雜誌 p.33 第 7 項"
+            }
+          ],
+          "note": "",
+          "word": "electronic",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "電子的",
+              "en": "Jack prefers electronic books to paper books.",
+              "translation": "傑克比較喜歡電子書而不是紙本書。",
+              "source": "雜誌 p.33 第 7 項",
+              "questions": [
+                {
+                  "en": "An |electronic| ticket is stored on your phone, so you need no paper copy.",
+                  "zh": "電子票存在手機裡，不需要紙本。",
+                  "hint": "放在 ticket 前說明票的種類。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "electronic"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "電子的",
+          "sentence": "Jack prefers electronic books to paper books.",
+          "sentence_chinese": "傑克比較喜歡電子書而不是紙本書。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f036",
+              "links": [
+                "h2-mag-p2-v018"
+              ],
+              "source": "雜誌 p.33 第 7 項",
+              "display": "electronic books",
+              "zh": "電子書",
+              "cue": "電子書",
+              "en": "Jack prefers electronic books to paper books.",
+              "translation": "傑克比較喜歡電子書而不是紙本書。",
+              "frame": "Jack prefers | to paper books.",
+              "tokens": [
+                "electronic",
+                "books"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Jack prefers electronic books to paper books.",
+              "example_zh": "傑克比較喜歡電子書而不是紙本書。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v018",
+              "word": "electronic",
+              "part_of_speech": "形",
+              "marked": "An |electronic| ticket is stored on your phone, so you need no paper copy.",
+              "sentence": "An electronic ticket is stored on your phone, so you need no paper copy.",
+              "sentence_chinese": "電子票存在手機裡，不需要紙本。",
+              "hint": "放在 ticket 前說明票的種類。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.33 第 8 項",
+          "id": "h2-mag-p2-v019",
+          "ref": "33.8",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Mandy is interested in Japanese culture.",
+              "translation": "曼蒂對日本文化有興趣。",
+              "source": "雜誌 p.33 第 8 項"
+            }
+          ],
+          "note": "",
+          "word": "culture",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "文化",
+              "en": "Mandy is interested in Japanese culture.",
+              "translation": "曼蒂對日本文化有興趣。",
+              "source": "雜誌 p.33 第 8 項",
+              "questions": [
+                {
+                  "en": "Local food, music and customs are all part of a country’s |culture|.",
+                  "zh": "當地的飲食、音樂與習俗都是國家文化的一部分。",
+                  "hint": "所有格 country’s 後接名詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "culture"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "文化",
+          "sentence": "Mandy is interested in Japanese culture.",
+          "sentence_chinese": "曼蒂對日本文化有興趣。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f039",
+              "links": [
+                "h2-mag-p2-v019"
+              ],
+              "source": "AI A41",
+              "display": "local culture",
+              "zh": "當地文化",
+              "cue": "當地文化",
+              "en": "We learned about local culture.",
+              "translation": "我們認識了當地文化。",
+              "frame": "We learned about |.",
+              "tokens": [
+                "local",
+                "culture"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We learned about local culture.",
+              "example_zh": "我們認識了當地文化。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v019",
+              "word": "culture",
+              "part_of_speech": "名",
+              "marked": "Local food, music and customs are all part of a country’s |culture|.",
+              "sentence": "Local food, music and customs are all part of a country’s culture.",
+              "sentence_chinese": "當地的飲食、音樂與習俗都是國家文化的一部分。",
+              "hint": "所有格 country’s 後接名詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 1 項",
+          "id": "h2-mag-p2-v020",
+          "ref": "35.1",
+          "sequence": 0,
+          "page": "35",
+          "star": true,
+          "examples": [
+            {
+              "en": "Jeff pressed the power button on the computer.",
+              "translation": "傑夫按下電腦的電源按鈕。",
+              "source": "雜誌 p.35 第 1 項"
+            },
+            {
+              "en": "She spoke to the press.",
+              "translation": "她向媒體發言。",
+              "source": "AI A42"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-4",
+          "word": "press",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "按",
+              "en": "Jeff pressed the power button on the computer.",
+              "translation": "傑夫按下電腦的電源按鈕。",
+              "source": "雜誌 p.35 第 1 項",
+              "questions": [
+                {
+                  "en": "To ring the doorbell, |press| the button with your finger.",
+                  "zh": "要按門鈴，請用手指按下按鈕。",
+                  "hint": "祈使句省略主詞，原形動詞後是 the button。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "pressed"
+            },
+            {
+              "pos": "名",
+              "zh": "新聞界、媒體",
+              "en": "She spoke to the press.",
+              "translation": "她向媒體發言。",
+              "source": "AI A42",
+              "questions": [
+                {
+                  "en": "The |press| reported the news first.",
+                  "zh": "新聞媒體率先報導這則消息。",
+                  "hint": "The 後接團體名稱，作 reported 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "press"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "按；新聞界、媒體",
+          "sentence": "Jeff pressed the power button on the computer.",
+          "sentence_chinese": "傑夫按下電腦的電源按鈕。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f040",
+              "links": [
+                "h2-mag-p2-v020"
+              ],
+              "source": "雜誌 p.35 第 1 項",
+              "display": "press the power button",
+              "zh": "按下電源鍵",
+              "cue": "按下電源鍵",
+              "en": "Jeff pressed the power button on the computer.",
+              "translation": "傑夫按下電腦的電源按鈕。",
+              "frame": "Jeff | on the computer.",
+              "tokens": [
+                "pressed",
+                "the",
+                "power",
+                "button"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Jeff pressed the power button on the computer.",
+              "example_zh": "傑夫按下電腦的電源按鈕。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v020",
+              "word": "press",
+              "part_of_speech": "動",
+              "marked": "To ring the doorbell, |press| the button with your finger.",
+              "sentence": "To ring the doorbell, press the button with your finger.",
+              "sentence_chinese": "要按門鈴，請用手指按下按鈕。",
+              "hint": "祈使句省略主詞，原形動詞後是 the button。"
+            },
+            {
+              "id": "h2-mag-p2-v020",
+              "word": "press",
+              "part_of_speech": "名",
+              "marked": "The |press| reported the news first.",
+              "sentence": "The press reported the news first.",
+              "sentence_chinese": "新聞媒體率先報導這則消息。",
+              "hint": "The 後接團體名稱，作 reported 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 2 項",
+          "id": "h2-mag-p2-v021",
+          "ref": "35.2",
+          "sequence": 0,
+          "page": "35",
+          "star": false,
+          "examples": [
+            {
+              "en": "Lucy passed the test on her first attempt.",
+              "translation": "露西第一次嘗試就通過了考試。",
+              "source": "雜誌 p.35 第 2 項"
+            },
+            {
+              "en": "He attempted to cross the river.",
+              "translation": "他試著渡河。",
+              "source": "AI A43"
+            }
+          ],
+          "note": "",
+          "word": "attempt",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "嘗試",
+              "en": "Lucy passed the test on her first attempt.",
+              "translation": "露西第一次嘗試就通過了考試。",
+              "source": "雜誌 p.35 第 2 項",
+              "questions": [
+                {
+                  "en": "I failed twice but passed on my third |attempt|.",
+                  "zh": "我失敗兩次，第三次嘗試就通過了。",
+                  "hint": "序數 third 後接可數名詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "attempt"
+            },
+            {
+              "pos": "動",
+              "zh": "嘗試",
+              "en": "He attempted to cross the river.",
+              "translation": "他試著渡河。",
+              "source": "AI A43",
+              "questions": [
+                {
+                  "en": "They will |attempt| to climb the peak.",
+                  "zh": "他們會試著登上山頂。",
+                  "hint": "will 後接原形，to climb 說明嘗試的事。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "attempted"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "嘗試",
+          "sentence": "Lucy passed the test on her first attempt.",
+          "sentence_chinese": "露西第一次嘗試就通過了考試。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f041",
+              "links": [
+                "h2-mag-p2-v021"
+              ],
+              "source": "雜誌 p.35 第 2 項",
+              "display": "on one’s first attempt",
+              "zh": "第一次嘗試時",
+              "cue": "露西第一次嘗試就通過了考試。",
+              "en": "Lucy passed the test on her first attempt.",
+              "translation": "露西第一次嘗試就通過了考試。",
+              "frame": "Lucy passed the test |.",
+              "tokens": [
+                "on",
+                "her",
+                "first",
+                "attempt"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "on",
+                "at",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of"
+              ],
+              "alternatives": [
+                [
+                  "at"
+                ]
+              ],
+              "grammar": false,
+              "example": "Lucy passed the test on her first attempt.",
+              "example_zh": "露西第一次嘗試就通過了考試。"
+            },
+            {
+              "id": "h2-mag-p2-f045",
+              "links": [
+                "h2-mag-p2-v021"
+              ],
+              "source": "AI A44",
+              "display": "make an attempt to V",
+              "zh": "嘗試做某事",
+              "cue": "嘗試做某事",
+              "en": "She made an attempt to call him.",
+              "translation": "她試著打電話給他。",
+              "frame": "She |.",
+              "tokens": [
+                "made",
+                "an",
+                "attempt",
+                "to",
+                "call",
+                "him"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "She made an attempt to call him.",
+              "example_zh": "她試著打電話給他。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v021",
+              "word": "attempt",
+              "part_of_speech": "名",
+              "marked": "I failed twice but passed on my third |attempt|.",
+              "sentence": "I failed twice but passed on my third attempt.",
+              "sentence_chinese": "我失敗兩次，第三次嘗試就通過了。",
+              "hint": "序數 third 後接可數名詞。"
+            },
+            {
+              "id": "h2-mag-p2-v021",
+              "word": "attempt",
+              "part_of_speech": "動",
+              "marked": "They will |attempt| to climb the peak.",
+              "sentence": "They will attempt to climb the peak.",
+              "sentence_chinese": "他們會試著登上山頂。",
+              "hint": "will 後接原形，to climb 說明嘗試的事。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 3 項",
+          "id": "h2-mag-p2-v022",
+          "ref": "35.3",
+          "sequence": 0,
+          "page": "35",
+          "star": false,
+          "examples": [
+            {
+              "en": "Ken positioned the box near the door.",
+              "translation": "肯把箱子放在門旁邊。",
+              "source": "雜誌 p.35 第 3 項"
+            },
+            {
+              "en": "I applied for a teaching position.",
+              "translation": "我應徵了教職。",
+              "source": "AI A45"
+            }
+          ],
+          "note": "同頁第 8 組例句的 position 指職位，本組也收錄這個名詞用法。",
+          "option_group": "mag-3",
+          "word": "position",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "放置",
+              "en": "Ken positioned the box near the door.",
+              "translation": "肯把箱子放在門旁邊。",
+              "source": "雜誌 p.35 第 3 項",
+              "questions": [
+                {
+                  "en": "Please |position| the lamp directly above the desk so the light falls on my book.",
+                  "zh": "請把燈放在桌子正上方，讓光照在書上。",
+                  "hint": "Please 後接原形動詞，the lamp 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "positioned"
+            },
+            {
+              "pos": "名",
+              "zh": "位置、職位（同頁第 8 例也出現）",
+              "en": "I applied for a teaching position.",
+              "translation": "我應徵了教職。",
+              "source": "AI A45",
+              "questions": [
+                {
+                  "en": "Mia got a |position| at the bank.",
+                  "zh": "米雅在銀行謀得一份職位。",
+                  "hint": "冠詞 a 後的名詞是 got 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "position"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "放置；位置、職位（同頁第 8 例也出現）",
+          "sentence": "Ken positioned the box near the door.",
+          "sentence_chinese": "肯把箱子放在門旁邊。",
+          "patterns": [],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v022",
+              "word": "position",
+              "part_of_speech": "動",
+              "marked": "Please |position| the lamp directly above the desk so the light falls on my book.",
+              "sentence": "Please position the lamp directly above the desk so the light falls on my book.",
+              "sentence_chinese": "請把燈放在桌子正上方，讓光照在書上。",
+              "hint": "Please 後接原形動詞，the lamp 是受詞。"
+            },
+            {
+              "id": "h2-mag-p2-v022",
+              "word": "position",
+              "part_of_speech": "名",
+              "marked": "Mia got a |position| at the bank.",
+              "sentence": "Mia got a position at the bank.",
+              "sentence_chinese": "米雅在銀行謀得一份職位。",
+              "hint": "冠詞 a 後的名詞是 got 的受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 5 項",
+          "id": "h2-mag-p2-v023",
+          "ref": "35.5",
+          "sequence": 0,
+          "page": "35",
+          "star": true,
+          "examples": [
+            {
+              "en": "Danny programmed the robot to move forward.",
+              "translation": "丹尼設定機器人向前移動。",
+              "source": "雜誌 p.35 第 5 項"
+            },
+            {
+              "en": "This program helps me learn English.",
+              "translation": "這個程式幫助我學英文。",
+              "source": "AI A46"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-3",
+          "word": "program",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "設定、設置（機器）",
+              "en": "Danny programmed the robot to move forward.",
+              "translation": "丹尼設定機器人向前移動。",
+              "source": "雜誌 p.35 第 5 項",
+              "questions": [
+                {
+                  "en": "I can |program| the robot by writing code that tells it exactly when to turn.",
+                  "zh": "我能寫程式設定機器人，讓它知道何時轉彎。",
+                  "hint": "can 後用原形，the robot 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "programmed"
+            },
+            {
+              "pos": "名",
+              "zh": "節目、程式、計畫",
+              "en": "This program helps me learn English.",
+              "translation": "這個程式幫助我學英文。",
+              "source": "AI A46",
+              "questions": [
+                {
+                  "en": "This |program| checks my spelling.",
+                  "zh": "這個程式會檢查我的拼字。",
+                  "hint": "This 後接名詞，作 checks 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "program"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "設定、設置（機器）；節目、程式、計畫",
+          "sentence": "Danny programmed the robot to move forward.",
+          "sentence_chinese": "丹尼設定機器人向前移動。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f043",
+              "links": [
+                "h2-mag-p2-v023"
+              ],
+              "source": "雜誌 p.35 第 5 項",
+              "display": "program sth to V",
+              "zh": "設定機器人向前移動",
+              "cue": "設定機器人向前移動",
+              "en": "Danny programmed the robot to move forward.",
+              "translation": "丹尼設定機器人向前移動。",
+              "frame": "Danny |.",
+              "tokens": [
+                "programmed",
+                "the",
+                "robot",
+                "to",
+                "move",
+                "forward"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Danny programmed the robot to move forward.",
+              "example_zh": "丹尼設定機器人向前移動。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v023",
+              "word": "program",
+              "part_of_speech": "動",
+              "marked": "I can |program| the robot by writing code that tells it exactly when to turn.",
+              "sentence": "I can program the robot by writing code that tells it exactly when to turn.",
+              "sentence_chinese": "我能寫程式設定機器人，讓它知道何時轉彎。",
+              "hint": "can 後用原形，the robot 是受詞。"
+            },
+            {
+              "id": "h2-mag-p2-v023",
+              "word": "program",
+              "part_of_speech": "名",
+              "marked": "This |program| checks my spelling.",
+              "sentence": "This program checks my spelling.",
+              "sentence_chinese": "這個程式會檢查我的拼字。",
+              "hint": "This 後接名詞，作 checks 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 6 項",
+          "id": "h2-mag-p2-v024",
+          "ref": "35.6",
+          "sequence": 0,
+          "page": "35",
+          "star": false,
+          "examples": [
+            {
+              "en": "Nick tied his shoes tightly before the race.",
+              "translation": "尼克在比賽前把鞋帶綁緊。",
+              "source": "雜誌 p.35 第 6 項"
+            }
+          ],
+          "note": "",
+          "word": "tightly",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "緊緊地",
+              "en": "Nick tied his shoes tightly before the race.",
+              "translation": "尼克在比賽前把鞋帶綁緊。",
+              "source": "雜誌 p.35 第 6 項",
+              "questions": [
+                {
+                  "en": "Pull the string as hard as you can and tie the bag |tightly| so nothing falls out.",
+                  "zh": "盡量用力拉繩子，把袋子綁緊，東西才不會掉出來。",
+                  "hint": "修飾動作 tie，說明綁的方式。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "tightly"
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "緊緊地",
+          "sentence": "Nick tied his shoes tightly before the race.",
+          "sentence_chinese": "尼克在比賽前把鞋帶綁緊。",
+          "patterns": [],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v024",
+              "word": "tightly",
+              "part_of_speech": "副",
+              "marked": "Pull the string as hard as you can and tie the bag |tightly| so nothing falls out.",
+              "sentence": "Pull the string as hard as you can and tie the bag tightly so nothing falls out.",
+              "sentence_chinese": "盡量用力拉繩子，把袋子綁緊，東西才不會掉出來。",
+              "hint": "修飾動作 tie，說明綁的方式。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 7 項",
+          "id": "h2-mag-p2-v025",
+          "ref": "35.7",
+          "sequence": 0,
+          "page": "35",
+          "star": false,
+          "examples": [
+            {
+              "en": "Reading every day encourages language learning.",
+              "translation": "每天閱讀有助於促進語言學習。",
+              "source": "雜誌 p.35 第 7 項"
+            }
+          ],
+          "note": "",
+          "word": "encourage",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "促進、助長",
+              "en": "Reading every day encourages language learning.",
+              "translation": "每天閱讀有助於促進語言學習。",
+              "source": "雜誌 p.35 第 7 項",
+              "questions": [
+                {
+                  "en": "Daily reading can |encourage| language development by introducing children to new words.",
+                  "zh": "每天閱讀能讓孩子接觸新字，促進語言發展。",
+                  "hint": "can 後接原形，language development 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "encourages"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "促進、助長",
+          "sentence": "Reading every day encourages language learning.",
+          "sentence_chinese": "每天閱讀有助於促進語言學習。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f046",
+              "links": [
+                "h2-mag-p2-v025"
+              ],
+              "source": "AI A47",
+              "display": "encourage sb to V",
+              "zh": "鼓勵某人做某事",
+              "cue": "鼓勵某人做某事",
+              "en": "My friends encouraged me to try.",
+              "translation": "朋友們鼓勵我試試看。",
+              "frame": "My friends |.",
+              "tokens": [
+                "encouraged",
+                "me",
+                "to",
+                "try"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "My friends encouraged me to try.",
+              "example_zh": "朋友們鼓勵我試試看。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v025",
+              "word": "encourage",
+              "part_of_speech": "動",
+              "marked": "Daily reading can |encourage| language development by introducing children to new words.",
+              "sentence": "Daily reading can encourage language development by introducing children to new words.",
+              "sentence_chinese": "每天閱讀能讓孩子接觸新字，促進語言發展。",
+              "hint": "can 後接原形，language development 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.35 第 8 項",
+          "id": "h2-mag-p2-v026",
+          "ref": "35.8",
+          "sequence": 0,
+          "page": "35",
+          "star": false,
+          "examples": [
+            {
+              "en": "Nina applied for a desirable position at the company.",
+              "translation": "妮娜應徵了這間公司一個人人都想得到的職位。",
+              "source": "雜誌 p.35 第 8 項"
+            }
+          ],
+          "note": "",
+          "word": "desirable",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "令人渴望獲得的",
+              "en": "Nina applied for a desirable position at the company.",
+              "translation": "妮娜應徵了這間公司一個人人都想得到的職位。",
+              "source": "雜誌 p.35 第 8 項",
+              "questions": [
+                {
+                  "en": "A job with good pay and short hours is highly |desirable|, so hundreds of people want it.",
+                  "zh": "高薪又工時短的工作很搶手，所以有好幾百人想要。",
+                  "hint": "is 後受 highly 修飾，描述工作。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "desirable"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "令人渴望獲得的",
+          "sentence": "Nina applied for a desirable position at the company.",
+          "sentence_chinese": "妮娜應徵了這間公司一個人人都想得到的職位。",
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f044",
+              "links": [
+                "h2-mag-p2-v026"
+              ],
+              "source": "雜誌 p.35 第 8 項",
+              "display": "a desirable position",
+              "zh": "令人嚮往的職位",
+              "cue": "令人嚮往的職位",
+              "en": "Nina applied for a desirable position at the company.",
+              "translation": "妮娜應徵了這間公司一個人人都想得到的職位。",
+              "frame": "Nina applied for | at the company.",
+              "tokens": [
+                "a",
+                "desirable",
+                "position"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Nina applied for a desirable position at the company.",
+              "example_zh": "妮娜應徵了這間公司一個人人都想得到的職位。"
+            },
+            {
+              "id": "h2-mag-p2-f047",
+              "links": [
+                "h2-mag-p2-v026"
+              ],
+              "source": "AI A48",
+              "display": "a desirable result",
+              "zh": "理想的結果",
+              "cue": "理想的結果",
+              "en": "We got a desirable result.",
+              "translation": "我們得到了理想的結果。",
+              "frame": "We got |.",
+              "tokens": [
+                "a",
+                "desirable",
+                "result"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We got a desirable result.",
+              "example_zh": "我們得到了理想的結果。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p2-v026",
+              "word": "desirable",
+              "part_of_speech": "形",
+              "marked": "A job with good pay and short hours is highly |desirable|, so hundreds of people want it.",
+              "sentence": "A job with good pay and short hours is highly desirable, so hundreds of people want it.",
+              "sentence_chinese": "高薪又工時短的工作很搶手，所以有好幾百人想要。",
+              "hint": "is 後受 highly 修飾，描述工作。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "source": "雜誌 p.25 第 3 項",
+          "id": "h2-mag-p2-p001",
+          "ref": "25.3",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "Michael saw an old friend on his way to school.",
+              "translation": "麥可在前往學校的途中遇見了老朋友。",
+              "source": "雜誌 p.25 第 3 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "on one’s way to + 地方",
+          "chinese": "某人前往某地的途中",
+          "sentence": "Michael saw an old friend on his way to school.",
+          "sentence_chinese": "麥可在前往學校的途中遇見了老朋友。",
+          "forms": [
+            "on my way to school"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f002",
+              "links": [
+                "h2-mag-p2-p001"
+              ],
+              "source": "雜誌 p.25 第 3 項",
+              "display": "on one’s way to + 地方",
+              "zh": "某人前往某地的途中",
+              "cue": "麥可在前往學校的途中遇見了老朋友。",
+              "en": "Michael saw an old friend on his way to school.",
+              "translation": "麥可在前往學校的途中遇見了老朋友。",
+              "frame": "Michael saw an old friend |.",
+              "tokens": [
+                "on",
+                "his",
+                "way",
+                "to",
+                "school"
+              ],
+              "prep": [
+                0,
+                3
+              ],
+              "bank": [
+                "on",
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Michael saw an old friend on his way to school.",
+              "example_zh": "麥可在前往學校的途中遇見了老朋友。"
+            }
+          ],
+          "accepted_forms": [
+            "on my way to school"
+          ],
+          "spoken": "on my way to school"
+        },
+        {
+          "source": "雜誌 p.25 第 4 項",
+          "id": "h2-mag-p2-p002",
+          "ref": "25.4",
+          "sequence": 0,
+          "page": "25",
+          "star": true,
+          "examples": [
+            {
+              "en": "John cleaned up his desk before starting to study.",
+              "translation": "約翰開始讀書前先清理了書桌。",
+              "source": "雜誌 p.25 第 4 項"
+            }
+          ],
+          "note": "clean up 是片語動詞，cleanup 連寫是名詞。up 為小品詞。",
+          "option_group": "mag-2",
+          "phrase": "clean up ... / clean ... up",
+          "chinese": "清理、整理⋯⋯",
+          "sentence": "John cleaned up his desk before starting to study.",
+          "sentence_chinese": "約翰開始讀書前先清理了書桌。",
+          "forms": [
+            "clean up",
+            "clean it up"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f003",
+              "links": [
+                "h2-mag-p2-p002"
+              ],
+              "source": "雜誌 p.25 第 4 項",
+              "display": "clean up ... / clean ... up",
+              "zh": "清理、整理⋯⋯",
+              "cue": "清理、整理⋯⋯",
+              "en": "John cleaned up his desk before starting to study.",
+              "translation": "約翰開始讀書前先清理了書桌。",
+              "frame": "John | before starting to study.",
+              "tokens": [
+                "cleaned",
+                "up",
+                "his",
+                "desk"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "John cleaned up his desk before starting to study.",
+              "example_zh": "約翰開始讀書前先清理了書桌。",
+              "orders": [
+                [
+                  "cleaned",
+                  "his",
+                  "desk",
+                  "up"
+                ]
+              ]
+            },
+            {
+              "id": "h2-mag-p2-f009",
+              "links": [
+                "h2-mag-p2-p002"
+              ],
+              "source": "AI A25",
+              "display": "clean it up",
+              "zh": "把它清理乾淨，代名詞置中",
+              "cue": "把它清理乾淨，代名詞置中",
+              "en": "The floor is dirty. Please clean it up.",
+              "translation": "地板很髒，請把它清乾淨。",
+              "frame": "The floor is dirty. Please |.",
+              "tokens": [
+                "clean",
+                "it",
+                "up"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The floor is dirty. Please clean it up.",
+              "example_zh": "地板很髒，請把它清乾淨。"
+            }
+          ],
+          "accepted_forms": [
+            "clean up",
+            "clean it up"
+          ],
+          "spoken": "clean up"
+        },
+        {
+          "source": "雜誌 p.27 第 3 項",
+          "id": "h2-mag-p2-p003",
+          "ref": "27.3",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "Monica’s money ran out before the end of the trip.",
+              "translation": "莫妮卡的錢在旅程結束前就花光了。",
+              "source": "雜誌 p.27 第 3 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "run out",
+          "chinese": "耗盡、用完",
+          "sentence": "Monica’s money ran out before the end of the trip.",
+          "sentence_chinese": "莫妮卡的錢在旅程結束前就花光了。",
+          "forms": [
+            "run out"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f020",
+              "links": [
+                "h2-mag-p2-p003"
+              ],
+              "source": "雜誌 p.27 第 3 項",
+              "display": "run out",
+              "zh": "耗盡、用完",
+              "cue": "耗盡、用完",
+              "en": "Monica’s money ran out before the end of the trip.",
+              "translation": "莫妮卡的錢在旅程結束前就花光了。",
+              "frame": "Monica’s money | before the end of the trip.",
+              "tokens": [
+                "ran",
+                "out"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Monica’s money ran out before the end of the trip.",
+              "example_zh": "莫妮卡的錢在旅程結束前就花光了。"
+            },
+            {
+              "id": "h2-mag-p2-f027",
+              "links": [
+                "h2-mag-p2-p003"
+              ],
+              "source": "AI A31",
+              "display": "run out of sth",
+              "zh": "某人用完某物",
+              "cue": "我們把水用完了。",
+              "en": "We ran out of water.",
+              "translation": "我們把水用完了。",
+              "frame": "We |.",
+              "tokens": [
+                "ran",
+                "out",
+                "of",
+                "water"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We ran out of water.",
+              "example_zh": "我們把水用完了。"
+            }
+          ],
+          "accepted_forms": [
+            "run out"
+          ],
+          "spoken": "run out"
+        },
+        {
+          "source": "雜誌 p.27 第 8 項",
+          "id": "h2-mag-p2-p004",
+          "ref": "27.8",
+          "sequence": 0,
+          "page": "27",
+          "star": true,
+          "examples": [
+            {
+              "en": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+              "translation": "一夜好眠對你早上的專注力有影響。",
+              "source": "雜誌 p.27 第 8 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "make a difference to ...",
+          "chinese": "對⋯⋯有影響、關係",
+          "sentence": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+          "sentence_chinese": "一夜好眠對你早上的專注力有影響。",
+          "forms": [
+            "make a difference to someone"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f025",
+              "links": [
+                "h2-mag-p2-p004"
+              ],
+              "source": "雜誌 p.27 第 8 項",
+              "display": "make a difference to ...",
+              "zh": "對⋯⋯有影響、關係",
+              "cue": "一夜好眠對你早上的專注力有影響。",
+              "en": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+              "translation": "一夜好眠對你早上的專注力有影響。",
+              "frame": "A good night’s sleep | to focus in the morning.",
+              "tokens": [
+                "makes",
+                "a",
+                "difference",
+                "to",
+                "your",
+                "ability"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+              "example_zh": "一夜好眠對你早上的專注力有影響。"
+            }
+          ],
+          "accepted_forms": [
+            "make a difference to someone"
+          ],
+          "spoken": "make a difference to someone"
+        },
+        {
+          "source": "雜誌 p.33 第 2 項",
+          "id": "h2-mag-p2-p005",
+          "ref": "33.2",
+          "sequence": 0,
+          "page": "33",
+          "star": true,
+          "examples": [
+            {
+              "en": "The game can be traced back to a popular activity from the 1900s.",
+              "translation": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+              "source": "雜誌 p.33 第 2 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "be traced back to ...",
+          "chinese": "追溯至⋯⋯",
+          "sentence": "The game can be traced back to a popular activity from the 1900s.",
+          "sentence_chinese": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+          "forms": [
+            "be traced back to the past"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f030",
+              "links": [
+                "h2-mag-p2-p005"
+              ],
+              "source": "雜誌 p.33 第 2 項",
+              "display": "be traced back to ...",
+              "zh": "追溯至⋯⋯",
+              "cue": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+              "en": "The game can be traced back to a popular activity from the 1900s.",
+              "translation": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+              "frame": "The game can | from the 1900s.",
+              "tokens": [
+                "be",
+                "traced",
+                "back",
+                "to",
+                "a",
+                "popular",
+                "activity"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The game can be traced back to a popular activity from the 1900s.",
+              "example_zh": "這項遊戲可以追溯至二十世紀的一種流行活動。"
+            }
+          ],
+          "accepted_forms": [
+            "be traced back to the past"
+          ],
+          "spoken": "be traced back to the past"
+        },
+        {
+          "source": "雜誌 p.33 第 5 項",
+          "id": "h2-mag-p2-p006",
+          "ref": "33.5",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Leo replaced his backpack with a lighter one.",
+              "translation": "李歐用一個較輕的背包取代原本的後背包。",
+              "source": "雜誌 p.33 第 5 項"
+            }
+          ],
+          "note": "主動用 with，被動例句用 by，原刊並列 by 和 with，都可接受。",
+          "option_group": "mag-5",
+          "phrase": "replace A with B",
+          "chinese": "以 B 取代 A",
+          "sentence": "Leo replaced his backpack with a lighter one.",
+          "sentence_chinese": "李歐用一個較輕的背包取代原本的後背包。",
+          "forms": [
+            "replace the old bag with a new one"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f033",
+              "links": [
+                "h2-mag-p2-p006"
+              ],
+              "source": "雜誌 p.33 第 5 項",
+              "display": "replace A with B",
+              "zh": "以 B 取代 A",
+              "cue": "李歐用一個較輕的背包取代原本的後背包。",
+              "en": "Leo replaced his backpack with a lighter one.",
+              "translation": "李歐用一個較輕的背包取代原本的後背包。",
+              "frame": "Leo |.",
+              "tokens": [
+                "replaced",
+                "his",
+                "backpack",
+                "with",
+                "a",
+                "lighter",
+                "one"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "with",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Leo replaced his backpack with a lighter one.",
+              "example_zh": "李歐用一個較輕的背包取代原本的後背包。"
+            }
+          ],
+          "accepted_forms": [
+            "replace the old bag with a new one"
+          ],
+          "spoken": "replace the old bag with a new one"
+        },
+        {
+          "source": "雜誌 p.33 第 5 項",
+          "id": "h2-mag-p2-p007",
+          "ref": "33.5",
+          "sequence": 1,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "The broken window was replaced by a new one.",
+              "translation": "破掉的窗戶被換成了一扇新的。",
+              "source": "雜誌 p.33 第 5 項"
+            }
+          ],
+          "note": "主動用 with，被動例句用 by，原刊並列 by 和 with，都可接受。",
+          "option_group": "mag-5",
+          "phrase": "be replaced by/with ...",
+          "chinese": "被⋯⋯取代",
+          "sentence": "The broken window was replaced by a new one.",
+          "sentence_chinese": "破掉的窗戶被換成了一扇新的。",
+          "forms": [
+            "be replaced by a new one",
+            "be replaced with a new one"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f034",
+              "links": [
+                "h2-mag-p2-p007"
+              ],
+              "source": "雜誌 p.33 第 5 項",
+              "display": "be replaced by/with ...",
+              "zh": "被⋯⋯取代",
+              "cue": "破掉的窗戶被換成了一扇新的。",
+              "en": "The broken window was replaced by a new one.",
+              "translation": "破掉的窗戶被換成了一扇新的。",
+              "frame": "The broken window |.",
+              "tokens": [
+                "was",
+                "replaced",
+                "by",
+                "a",
+                "new",
+                "one"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "by",
+                "with",
+                "in",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [
+                [
+                  "with"
+                ]
+              ],
+              "grammar": false,
+              "example": "The broken window was replaced by a new one.",
+              "example_zh": "破掉的窗戶被換成了一扇新的。"
+            }
+          ],
+          "accepted_forms": [
+            "be replaced by a new one",
+            "be replaced with a new one"
+          ],
+          "spoken": "be replaced by a new one"
+        },
+        {
+          "source": "雜誌 p.33 第 6 項",
+          "id": "h2-mag-p2-p008",
+          "ref": "33.6",
+          "sequence": 0,
+          "page": "33",
+          "star": false,
+          "examples": [
+            {
+              "en": "Sarah has a shelf full of stuffed animals.",
+              "translation": "莎拉有一整個架子的絨毛玩具。",
+              "source": "雜誌 p.33 第 6 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "a stuffed animal",
+          "chinese": "絨毛玩具",
+          "sentence": "Sarah has a shelf full of stuffed animals.",
+          "sentence_chinese": "莎拉有一整個架子的絨毛玩具。",
+          "forms": [
+            "a stuffed animal"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f035",
+              "links": [
+                "h2-mag-p2-p008"
+              ],
+              "source": "雜誌 p.33 第 6 項",
+              "display": "a stuffed animal",
+              "zh": "絨毛玩具",
+              "cue": "絨毛玩具",
+              "en": "Sarah has a shelf full of stuffed animals.",
+              "translation": "莎拉有一整個架子的絨毛玩具。",
+              "frame": "Sarah has a shelf full of |.",
+              "tokens": [
+                "stuffed",
+                "animals"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Sarah has a shelf full of stuffed animals.",
+              "example_zh": "莎拉有一整個架子的絨毛玩具。"
+            }
+          ],
+          "accepted_forms": [
+            "a stuffed animal"
+          ],
+          "spoken": "a stuffed animal"
+        },
+        {
+          "source": "雜誌 p.35 第 4 項",
+          "id": "h2-mag-p2-p009",
+          "ref": "35.4",
+          "sequence": 0,
+          "page": "35",
+          "star": true,
+          "examples": [
+            {
+              "en": "The final decision is in Fred’s hands.",
+              "translation": "最後的決定掌握在弗瑞德的手中。",
+              "source": "雜誌 p.35 第 4 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "be in one’s hands",
+          "chinese": "在某人的掌控之中",
+          "sentence": "The final decision is in Fred’s hands.",
+          "sentence_chinese": "最後的決定掌握在弗瑞德的手中。",
+          "forms": [
+            "be in my hands"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p2-f042",
+              "links": [
+                "h2-mag-p2-p009"
+              ],
+              "source": "雜誌 p.35 第 4 項",
+              "display": "be in one’s hands",
+              "zh": "在某人的掌控之中",
+              "cue": "最後的決定掌握在弗瑞德的手中。",
+              "en": "The final decision is in Fred’s hands.",
+              "translation": "最後的決定掌握在弗瑞德的手中。",
+              "frame": "The final decision |.",
+              "tokens": [
+                "is",
+                "in",
+                "Fred’s",
+                "hands"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The final decision is in Fred’s hands.",
+              "example_zh": "最後的決定掌握在弗瑞德的手中。"
+            }
+          ],
+          "accepted_forms": [
+            "be in my hands"
+          ],
+          "spoken": "be in my hands"
+        }
+      ],
+      "rounds": [
+        [
+          {
+            "pattern": "a lot _ trash",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "蘇菲亞注意到河邊有很多垃圾。",
+            "en": "Sophia noticed a lot of trash near the river.",
+            "tr": "蘇菲亞注意到河邊有很多垃圾。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ his way _ school",
+            "groups": [
+              [
+                "on",
+                "to"
+              ]
+            ],
+            "zh": "麥可在前往學校的途中遇見了老朋友。",
+            "en": "Michael saw an old friend on his way to school.",
+            "tr": "麥可在前往學校的途中遇見了老朋友。",
+            "bank": [
+              "on",
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          },
+          {
+            "pattern": "is made _ metal",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "梅根的手錶是金屬製的。",
+            "en": "Megan’s watch is made of metal.",
+            "tr": "梅根的手錶是金屬製的。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "an item _ clothing",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "每個孩子都選了一件衣服。",
+            "en": "Each child chose an item of clothing.",
+            "tr": "每個孩子都選了一件衣服。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ tears",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "他流著淚離開房間。",
+            "en": "He left the room in tears.",
+            "tr": "他流著淚離開房間。",
+            "bank": [
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "the amount _ trash",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "我們測量了垃圾量。",
+            "en": "We measured the amount of trash.",
+            "tr": "我們測量了垃圾量。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "a small amount _ sugar",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "請加少量的糖。",
+            "en": "Please add a small amount of sugar.",
+            "tr": "請加少量的糖。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "large amounts _ water",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "這些植物需要大量的水。",
+            "en": "These plants need large amounts of water.",
+            "tr": "這些植物需要大量的水。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "the number _ runners",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "請確認跑者人數。",
+            "en": "Please check the number of runners.",
+            "tr": "請確認跑者人數。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "a large number _ fans",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "我在外頭看到很多粉絲。",
+            "en": "I saw a large number of fans outside.",
+            "tr": "我在外頭看到很多粉絲。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "small numbers _ birds",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "我們在河邊看到少量鳥兒。",
+            "en": "We saw small numbers of birds near the river.",
+            "tr": "我們在河邊看到少量鳥兒。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "sorted the files _ date",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "彼得依照日期把檔案分類。",
+            "en": "Peter sorted the files by date.",
+            "tr": "彼得依照日期把檔案分類。",
+            "bank": [
+              "by",
+              "in",
+              "with",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "The collection _ old clothes",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "舊衣物的收集活動將於下週開始。",
+            "en": "The collection of old clothes will begin next week.",
+            "tr": "舊衣物的收集活動將於下週開始。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "makes a difference _ your ability",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "一夜好眠對你早上的專注力有影響。",
+            "en": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+            "tr": "一夜好眠對你早上的專注力有影響。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "ran out _ water",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "我們把水用完了。",
+            "en": "We ran out of water.",
+            "tr": "我們把水用完了。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "a sort _ tea",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "這是一種茶。",
+            "en": "It is a sort of tea.",
+            "tr": "這是一種茶。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "awarded the prize _ Amy",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "他們把獎頒給艾咪。",
+            "en": "They awarded the prize to Amy.",
+            "tr": "他們把獎頒給艾咪。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "be traced back _ a popular activity",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+            "en": "The game can be traced back to a popular activity from the 1900s.",
+            "tr": "這項遊戲可以追溯至二十世紀的一種流行活動。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ a single grab",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "亨利一次就從夾娃娃機裡夾到了玩具。",
+            "en": "Henry got the toy with a single grab from the claw machine.",
+            "tr": "亨利一次就從夾娃娃機裡夾到了玩具。",
+            "bank": [
+              "with",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "replaced his backpack _ a lighter one",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "李歐用一個較輕的背包取代原本的後背包。",
+            "en": "Leo replaced his backpack with a lighter one.",
+            "tr": "李歐用一個較輕的背包取代原本的後背包。",
+            "bank": [
+              "with",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "was replaced _ a new one",
+            "groups": [
+              [
+                "by"
+              ],
+              [
+                "with"
+              ]
+            ],
+            "zh": "破掉的窗戶被換成了一扇新的。",
+            "en": "The broken window was replaced by a new one.",
+            "tr": "破掉的窗戶被換成了一扇新的。",
+            "bank": [
+              "by",
+              "with",
+              "in",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ her first attempt",
+            "groups": [
+              [
+                "on"
+              ],
+              [
+                "at"
+              ]
+            ],
+            "zh": "露西第一次嘗試就通過了考試。",
+            "en": "Lucy passed the test on her first attempt.",
+            "tr": "露西第一次嘗試就通過了考試。",
+            "bank": [
+              "on",
+              "at",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          },
+          {
+            "pattern": "is _ Fred’s hands",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "最後的決定掌握在弗瑞德的手中。",
+            "en": "The final decision is in Fred’s hands.",
+            "tr": "最後的決定掌握在弗瑞德的手中。",
+            "bank": [
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ]
+      ],
+      "puzzles": [
+        {
+          "id": "h2-mag-p2-f001",
+          "tokens": [
+            "a",
+            "lot",
+            "of",
+            "trash"
+          ],
+          "x": [
+            "a lot of trash",
+            "大量垃圾",
+            "Sophia noticed | near the river.",
+            "蘇菲亞注意到河邊有很多垃圾。"
+          ],
+          "orders": [
+            "a lot of trash"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f002",
+          "tokens": [
+            "on",
+            "his",
+            "way",
+            "to",
+            "school"
+          ],
+          "x": [
+            "on his way to school",
+            "某人前往某地的途中",
+            "Michael saw an old friend |.",
+            "麥可在前往學校的途中遇見了老朋友。"
+          ],
+          "orders": [
+            "on his way to school"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f003",
+          "tokens": [
+            "cleaned",
+            "up",
+            "his",
+            "desk"
+          ],
+          "x": [
+            "cleaned up his desk",
+            "清理、整理⋯⋯",
+            "John | before starting to study.",
+            "約翰開始讀書前先清理了書桌。"
+          ],
+          "orders": [
+            "cleaned up his desk",
+            "cleaned his desk up"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f004",
+          "tokens": [
+            "cleanup",
+            "event"
+          ],
+          "x": [
+            "cleanup event",
+            "清理活動",
+            "James thanked everyone who joined the |.",
+            "詹姆士感謝所有參加清理活動的人。"
+          ],
+          "orders": [
+            "cleanup event"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f005",
+          "tokens": [
+            "warm",
+            "clothing"
+          ],
+          "x": [
+            "warm clothing",
+            "保暖衣物",
+            "Frank bought | for the winter.",
+            "法蘭克買了保暖衣物過冬。"
+          ],
+          "orders": [
+            "warm clothing"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f006",
+          "tokens": [
+            "is",
+            "made",
+            "of",
+            "metal"
+          ],
+          "x": [
+            "is made of metal",
+            "由金屬製成",
+            "Megan’s watch |.",
+            "梅根的手錶是金屬製的。"
+          ],
+          "orders": [
+            "is made of metal"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f007",
+          "tokens": [
+            "take",
+            "out",
+            "the",
+            "trash"
+          ],
+          "x": [
+            "take out the trash",
+            "倒垃圾",
+            "Please |.",
+            "請去倒垃圾。"
+          ],
+          "orders": [
+            "take out the trash",
+            "take the trash out"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f008",
+          "tokens": [
+            "go",
+            "jogging"
+          ],
+          "x": [
+            "go jogging",
+            "去慢跑",
+            "We | after school.",
+            "我們放學後去慢跑。"
+          ],
+          "orders": [
+            "go jogging"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f009",
+          "tokens": [
+            "clean",
+            "it",
+            "up"
+          ],
+          "x": [
+            "clean it up",
+            "把它清理乾淨，代名詞置中",
+            "The floor is dirty. Please |.",
+            "地板很髒，請把它清乾淨。"
+          ],
+          "orders": [
+            "clean it up"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f010",
+          "tokens": [
+            "community",
+            "service"
+          ],
+          "x": [
+            "community service",
+            "社區服務",
+            "Our class does |.",
+            "我們班會做社區服務。"
+          ],
+          "orders": [
+            "community service"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f011",
+          "tokens": [
+            "an",
+            "item",
+            "of",
+            "clothing"
+          ],
+          "x": [
+            "an item of clothing",
+            "一件衣物",
+            "Each child chose |.",
+            "每個孩子都選了一件衣服。"
+          ],
+          "orders": [
+            "an item of clothing"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f012",
+          "tokens": [
+            "in",
+            "tears"
+          ],
+          "x": [
+            "in tears",
+            "淚流滿面",
+            "He left the room |.",
+            "他流著淚離開房間。"
+          ],
+          "orders": [
+            "in tears"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f013",
+          "tokens": [
+            "the",
+            "amount",
+            "of",
+            "trash"
+          ],
+          "x": [
+            "the amount of trash",
+            "我們測量了垃圾量。",
+            "We measured |.",
+            "我們測量了垃圾量。"
+          ],
+          "orders": [
+            "the amount of trash"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f014",
+          "tokens": [
+            "a",
+            "small",
+            "amount",
+            "of",
+            "sugar"
+          ],
+          "x": [
+            "a small amount of sugar",
+            "請加少量的糖。",
+            "Please add |.",
+            "請加少量的糖。"
+          ],
+          "orders": [
+            "a small amount of sugar"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f015",
+          "tokens": [
+            "large",
+            "amounts",
+            "of",
+            "water"
+          ],
+          "x": [
+            "large amounts of water",
+            "這些植物需要大量的水。",
+            "These plants need |.",
+            "這些植物需要大量的水。"
+          ],
+          "orders": [
+            "large amounts of water"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f016",
+          "tokens": [
+            "the",
+            "number",
+            "of",
+            "runners"
+          ],
+          "x": [
+            "the number of runners",
+            "請確認跑者人數。",
+            "Please check |.",
+            "請確認跑者人數。"
+          ],
+          "orders": [
+            "the number of runners"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f017",
+          "tokens": [
+            "a",
+            "large",
+            "number",
+            "of",
+            "fans"
+          ],
+          "x": [
+            "a large number of fans",
+            "我在外頭看到很多粉絲。",
+            "I saw | outside.",
+            "我在外頭看到很多粉絲。"
+          ],
+          "orders": [
+            "a large number of fans"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f018",
+          "tokens": [
+            "small",
+            "numbers",
+            "of",
+            "birds"
+          ],
+          "x": [
+            "small numbers of birds",
+            "我們在河邊看到少量鳥兒。",
+            "We saw | near the river.",
+            "我們在河邊看到少量鳥兒。"
+          ],
+          "orders": [
+            "small numbers of birds"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f019",
+          "tokens": [
+            "international",
+            "company"
+          ],
+          "x": [
+            "international company",
+            "跨國公司",
+            "Justin works for an |.",
+            "賈斯汀在一家國際公司工作。"
+          ],
+          "orders": [
+            "international company"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f020",
+          "tokens": [
+            "ran",
+            "out"
+          ],
+          "x": [
+            "ran out",
+            "耗盡、用完",
+            "Monica’s money | before the end of the trip.",
+            "莫妮卡的錢在旅程結束前就花光了。"
+          ],
+          "orders": [
+            "ran out"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f021",
+          "tokens": [
+            "sorted",
+            "the",
+            "files",
+            "by",
+            "date"
+          ],
+          "x": [
+            "sorted the files by date",
+            "按日期將檔案分類",
+            "Peter |.",
+            "彼得依照日期把檔案分類。"
+          ],
+          "orders": [
+            "sorted the files by date"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f022",
+          "tokens": [
+            "was",
+            "awarded",
+            "a",
+            "cash",
+            "prize"
+          ],
+          "x": [
+            "was awarded a cash prize",
+            "獲頒獎金",
+            "Brian | after winning the race.",
+            "布萊恩贏得比賽後獲頒獎金。"
+          ],
+          "orders": [
+            "was awarded a cash prize"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f023",
+          "tokens": [
+            "collect",
+            "litter"
+          ],
+          "x": [
+            "collect litter",
+            "撿拾垃圾",
+            "Molly helped | after the school picnic.",
+            "茉莉在學校野餐後幫忙撿拾垃圾。"
+          ],
+          "orders": [
+            "collect litter"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f024",
+          "tokens": [
+            "The",
+            "collection",
+            "of",
+            "old",
+            "clothes"
+          ],
+          "x": [
+            "The collection of old clothes",
+            "舊衣的收取",
+            "| will begin next week.",
+            "舊衣物的收集活動將於下週開始。"
+          ],
+          "orders": [
+            "The collection of old clothes"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f025",
+          "tokens": [
+            "makes",
+            "a",
+            "difference",
+            "to",
+            "your",
+            "ability"
+          ],
+          "x": [
+            "makes a difference to your ability",
+            "對⋯⋯有影響、關係",
+            "A good night’s sleep | to focus in the morning.",
+            "一夜好眠對你早上的專注力有影響。"
+          ],
+          "orders": [
+            "makes a difference to your ability"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f026",
+          "tokens": [
+            "international",
+            "trade"
+          ],
+          "x": [
+            "international trade",
+            "國際貿易",
+            "The port is important for |.",
+            "這座港口對國際貿易很重要。"
+          ],
+          "orders": [
+            "international trade"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f027",
+          "tokens": [
+            "ran",
+            "out",
+            "of",
+            "water"
+          ],
+          "x": [
+            "ran out of water",
+            "某人用完某物",
+            "We |.",
+            "我們把水用完了。"
+          ],
+          "orders": [
+            "ran out of water"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f028",
+          "tokens": [
+            "a",
+            "sort",
+            "of",
+            "tea"
+          ],
+          "x": [
+            "a sort of tea",
+            "一種⋯⋯",
+            "It is |.",
+            "這是一種茶。"
+          ],
+          "orders": [
+            "a sort of tea"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f029",
+          "tokens": [
+            "awarded",
+            "the",
+            "prize",
+            "to",
+            "Amy"
+          ],
+          "x": [
+            "awarded the prize to Amy",
+            "把某物頒給某人",
+            "They |.",
+            "他們把獎頒給艾咪。"
+          ],
+          "orders": [
+            "awarded the prize to Amy"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f030",
+          "tokens": [
+            "be",
+            "traced",
+            "back",
+            "to",
+            "a",
+            "popular",
+            "activity"
+          ],
+          "x": [
+            "be traced back to a popular activity",
+            "追溯至⋯⋯",
+            "The game can | from the 1900s.",
+            "這項遊戲可以追溯至二十世紀的一種流行活動。"
+          ],
+          "orders": [
+            "be traced back to a popular activity"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f031",
+          "tokens": [
+            "with",
+            "a",
+            "single",
+            "grab"
+          ],
+          "x": [
+            "with a single grab",
+            "只抓一次就成功",
+            "Henry got the toy | from the claw machine.",
+            "亨利一次就從夾娃娃機裡夾到了玩具。"
+          ],
+          "orders": [
+            "with a single grab"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f032",
+          "tokens": [
+            "operate",
+            "the",
+            "coffee",
+            "machine"
+          ],
+          "x": [
+            "operate the coffee machine",
+            "操作咖啡機",
+            "Mike knows how to |.",
+            "麥克知道如何操作咖啡機。"
+          ],
+          "orders": [
+            "operate the coffee machine"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f033",
+          "tokens": [
+            "replaced",
+            "his",
+            "backpack",
+            "with",
+            "a",
+            "lighter",
+            "one"
+          ],
+          "x": [
+            "replaced his backpack with a lighter one",
+            "以 B 取代 A",
+            "Leo |.",
+            "李歐用一個較輕的背包取代原本的後背包。"
+          ],
+          "orders": [
+            "replaced his backpack with a lighter one"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f034",
+          "tokens": [
+            "was",
+            "replaced",
+            "by",
+            "a",
+            "new",
+            "one"
+          ],
+          "x": [
+            "was replaced by a new one",
+            "被⋯⋯取代",
+            "The broken window |.",
+            "破掉的窗戶被換成了一扇新的。"
+          ],
+          "orders": [
+            "was replaced by a new one"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f035",
+          "tokens": [
+            "stuffed",
+            "animals"
+          ],
+          "x": [
+            "stuffed animals",
+            "絨毛玩具",
+            "Sarah has a shelf full of |.",
+            "莎拉有一整個架子的絨毛玩具。"
+          ],
+          "orders": [
+            "stuffed animals"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f036",
+          "tokens": [
+            "electronic",
+            "books"
+          ],
+          "x": [
+            "electronic books",
+            "電子書",
+            "Jack prefers | to paper books.",
+            "傑克比較喜歡電子書而不是紙本書。"
+          ],
+          "orders": [
+            "electronic books"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f037",
+          "tokens": [
+            "resist",
+            "laughing"
+          ],
+          "x": [
+            "resist laughing",
+            "忍住不做某事",
+            "I couldn’t |.",
+            "我忍不住笑了。"
+          ],
+          "orders": [
+            "resist laughing"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f038",
+          "tokens": [
+            "grabbed",
+            "my",
+            "attention"
+          ],
+          "x": [
+            "grabbed my attention",
+            "吸引某人的注意",
+            "The bright sign |.",
+            "鮮豔的招牌吸引了我的注意。"
+          ],
+          "orders": [
+            "grabbed my attention"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f039",
+          "tokens": [
+            "local",
+            "culture"
+          ],
+          "x": [
+            "local culture",
+            "當地文化",
+            "We learned about |.",
+            "我們認識了當地文化。"
+          ],
+          "orders": [
+            "local culture"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f040",
+          "tokens": [
+            "pressed",
+            "the",
+            "power",
+            "button"
+          ],
+          "x": [
+            "pressed the power button",
+            "按下電源鍵",
+            "Jeff | on the computer.",
+            "傑夫按下電腦的電源按鈕。"
+          ],
+          "orders": [
+            "pressed the power button"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f041",
+          "tokens": [
+            "on",
+            "her",
+            "first",
+            "attempt"
+          ],
+          "x": [
+            "on her first attempt",
+            "第一次嘗試時",
+            "Lucy passed the test |.",
+            "露西第一次嘗試就通過了考試。"
+          ],
+          "orders": [
+            "on her first attempt"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f042",
+          "tokens": [
+            "is",
+            "in",
+            "Fred’s",
+            "hands"
+          ],
+          "x": [
+            "is in Fred’s hands",
+            "在某人的掌控之中",
+            "The final decision |.",
+            "最後的決定掌握在弗瑞德的手中。"
+          ],
+          "orders": [
+            "is in Fred’s hands"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f043",
+          "tokens": [
+            "programmed",
+            "the",
+            "robot",
+            "to",
+            "move",
+            "forward"
+          ],
+          "x": [
+            "programmed the robot to move forward",
+            "設定機器人向前移動",
+            "Danny |.",
+            "丹尼設定機器人向前移動。"
+          ],
+          "orders": [
+            "programmed the robot to move forward"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f044",
+          "tokens": [
+            "a",
+            "desirable",
+            "position"
+          ],
+          "x": [
+            "a desirable position",
+            "令人嚮往的職位",
+            "Nina applied for | at the company.",
+            "妮娜應徵了這間公司一個人人都想得到的職位。"
+          ],
+          "orders": [
+            "a desirable position"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f045",
+          "tokens": [
+            "made",
+            "an",
+            "attempt",
+            "to",
+            "call",
+            "him"
+          ],
+          "x": [
+            "made an attempt to call him",
+            "嘗試做某事",
+            "She |.",
+            "她試著打電話給他。"
+          ],
+          "orders": [
+            "made an attempt to call him"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f046",
+          "tokens": [
+            "encouraged",
+            "me",
+            "to",
+            "try"
+          ],
+          "x": [
+            "encouraged me to try",
+            "鼓勵某人做某事",
+            "My friends |.",
+            "朋友們鼓勵我試試看。"
+          ],
+          "orders": [
+            "encouraged me to try"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f047",
+          "tokens": [
+            "a",
+            "desirable",
+            "result"
+          ],
+          "x": [
+            "a desirable result",
+            "理想的結果",
+            "We got |.",
+            "我們得到了理想的結果。"
+          ],
+          "orders": [
+            "a desirable result"
+          ]
+        },
+        {
+          "id": "h2-mag-p2-f048",
+          "tokens": [
+            "where",
+            "to",
+            "position",
+            "the",
+            "claw"
+          ],
+          "x": [
+            "where to position the claw",
+            "他知道要把爪子放在哪裡。",
+            "He knows |.",
+            "他知道要把爪子放在哪裡。"
+          ],
+          "orders": [
+            "where to position the claw"
+          ]
+        }
+      ],
+      "grammar": {
+        "quiz": [
+          {
+            "question": "The ______ of trash on this beach has doubled.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "trash 是不可數名詞，說明垃圾量用 amount。",
+            "options": [
+              "A. number",
+              "B. amount",
+              "C. many",
+              "D. few"
+            ],
+            "id": "h2-mag-p2-q001",
+            "sentence_chinese": "這個海灘的垃圾量已加倍。"
+          },
+          {
+            "question": "The ______ of runners rose to sixty.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "runners 是複數可數名詞，計算人數用 number。",
+            "options": [
+              "A. amount",
+              "B. little",
+              "C. number",
+              "D. much"
+            ],
+            "id": "h2-mag-p2-q002",
+            "sentence_chinese": "跑者人數增加到六十人。"
+          },
+          {
+            "question": "Add a small ______ of water to the cup.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "water 不可數，a small 後用單數 amount。",
+            "options": [
+              "A. amount",
+              "B. amounts",
+              "C. number",
+              "D. numbers"
+            ],
+            "id": "h2-mag-p2-q003",
+            "sentence_chinese": "在杯裡加少量的水。"
+          },
+          {
+            "question": "We picked up a large ______ of bottles.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "bottles 可逐個計算，a large 後用單數 number。",
+            "options": [
+              "A. amount",
+              "B. number",
+              "C. numbers",
+              "D. amounts"
+            ],
+            "id": "h2-mag-p2-q004",
+            "sentence_chinese": "我們撿了很多瓶子。"
+          },
+          {
+            "question": "The charity received large ______ of clothing.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "clothing 是不可數的衣物總稱，large 前沒有冠詞要用複數 amounts。",
+            "options": [
+              "A. amount",
+              "B. numbers",
+              "C. amounts",
+              "D. number"
+            ],
+            "id": "h2-mag-p2-q005",
+            "sentence_chinese": "慈善機構收到大量衣物。"
+          },
+          {
+            "question": "Large ______ of volunteers joined the cleanup.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "volunteers 是可數複數，large 前沒有冠詞，用 numbers。",
+            "options": [
+              "A. amounts",
+              "B. amount",
+              "C. number",
+              "D. numbers"
+            ],
+            "id": "h2-mag-p2-q006",
+            "sentence_chinese": "大批志工參加了清理活動。"
+          },
+          {
+            "question": "The number of participants ______ higher this year than last year.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "主詞是 the number，指一個數目，現在式用 is。",
+            "options": [
+              "A. are",
+              "B. have",
+              "C. be",
+              "D. is"
+            ],
+            "id": "h2-mag-p2-q007",
+            "sentence_chinese": "今年的參加者人數高於去年。"
+          },
+          {
+            "question": "A number of students ______ waiting outside now.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "a number of 指若干名學生，主詞視為複數。",
+            "options": [
+              "A. has",
+              "B. is",
+              "C. are",
+              "D. be"
+            ],
+            "id": "h2-mag-p2-q008",
+            "sentence_chinese": "現在有幾名學生在外面等。"
+          },
+          {
+            "question": "The amount of litter in the park ______ fallen this year.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "the amount 是單數，後面接過去分詞 fallen 構成現在完成式。",
+            "options": [
+              "A. has",
+              "B. have",
+              "C. are",
+              "D. is"
+            ],
+            "id": "h2-mag-p2-q009",
+            "sentence_chinese": "今年公園裡的垃圾量減少了。"
+          },
+          {
+            "question": "A large number of runners ______ already finished the race.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a large number of 後接複數 runners，完成式用 have。",
+            "options": [
+              "A. is",
+              "B. have",
+              "C. has",
+              "D. was"
+            ],
+            "id": "h2-mag-p2-q010",
+            "sentence_chinese": "許多跑者已跑完比賽。"
+          },
+          {
+            "question": "The number of toys in the machine ______ exactly ten yesterday.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "昨天的數目是單數主詞 the number，所以用 was。",
+            "options": [
+              "A. was",
+              "B. be",
+              "C. have",
+              "D. were"
+            ],
+            "id": "h2-mag-p2-q011",
+            "sentence_chinese": "昨天機台裡的玩具數量正好是十個。"
+          },
+          {
+            "question": "A small number of players ______ late last night.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "a small number of players 表示幾位玩家，last night 用複數過去式。",
+            "options": [
+              "A. was",
+              "B. be",
+              "C. were",
+              "D. is"
+            ],
+            "id": "h2-mag-p2-q012",
+            "sentence_chinese": "昨晚少數玩家遲到。"
+          },
+          {
+            "question": "The number of electronic devices ______ every year.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "the number 作單數主詞，every year 表示規律變化。",
+            "options": [
+              "A. increases",
+              "B. increasing",
+              "C. increase",
+              "D. to increase"
+            ],
+            "id": "h2-mag-p2-q013",
+            "sentence_chinese": "電子設備數量逐年增加。"
+          },
+          {
+            "question": "A number of operators ______ here every night.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "a number of 後的 operators 是複數，every night 用現在簡單式。",
+            "options": [
+              "A. works",
+              "B. work",
+              "C. to work",
+              "D. working"
+            ],
+            "id": "h2-mag-p2-q014",
+            "sentence_chinese": "有幾位業者每晚在這裡工作。"
+          },
+          {
+            "question": "I saved a small amount of ______ for the trip.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "amount 後要用不可數名詞，money 表錢的總量。",
+            "options": [
+              "A. bills",
+              "B. coins",
+              "C. money",
+              "D. tickets"
+            ],
+            "id": "h2-mag-p2-q015",
+            "sentence_chinese": "我為旅行存了一小筆錢。"
+          },
+          {
+            "question": "The factory bought a large number of ______.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "number of 後接可數複數，equipment 是集合名詞。",
+            "options": [
+              "A. equipment",
+              "B. metal",
+              "C. electricity",
+              "D. machines"
+            ],
+            "id": "h2-mag-p2-q016",
+            "sentence_chinese": "工廠買了很多機器。"
+          },
+          {
+            "question": "The office uses large amounts of ______ for printing.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "amounts of 後接不可數名詞，paper 在此指紙張材料。",
+            "options": [
+              "A. paper",
+              "B. notebooks",
+              "C. envelopes",
+              "D. cards"
+            ],
+            "id": "h2-mag-p2-q017",
+            "sentence_chinese": "辦公室使用大量紙張來印刷。"
+          },
+          {
+            "question": "Large numbers of ______ came to watch the game.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "numbers of 後要有複數可數名詞，people 表多人。",
+            "options": [
+              "A. people",
+              "B. clothing",
+              "C. water",
+              "D. trash"
+            ],
+            "id": "h2-mag-p2-q018",
+            "sentence_chinese": "許多人來看比賽。"
+          },
+          {
+            "question": "We measured the amount of ______ in each drink.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "amount of 後接不可數名詞，糖本身不可數。",
+            "options": [
+              "A. cups",
+              "B. cubes",
+              "C. spoons",
+              "D. sugar"
+            ],
+            "id": "h2-mag-p2-q019",
+            "sentence_chinese": "我們測量每杯飲料的糖分。"
+          },
+          {
+            "question": "The machine records the number of ______ each player makes.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "number of 要接複數名詞，attempts 可逐次計算。",
+            "options": [
+              "A. practice",
+              "B. time",
+              "C. effort",
+              "D. attempts"
+            ],
+            "id": "h2-mag-p2-q020",
+            "sentence_chinese": "機台記錄每位玩家嘗試的次數。"
+          },
+          {
+            "question": "Learning to operate the crane takes ______ time.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "time 指時間總量，是不可數名詞。",
+            "options": [
+              "A. many",
+              "B. a large amount of",
+              "C. a few",
+              "D. a large number of"
+            ],
+            "id": "h2-mag-p2-q021",
+            "sentence_chinese": "學會操作起重機需要大量時間。"
+          },
+          {
+            "question": "Only ______ books were electronic.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "books 是複數可數名詞，要用表示數量的 number。",
+            "options": [
+              "A. a little",
+              "B. much",
+              "C. a small amount of",
+              "D. a small number of"
+            ],
+            "id": "h2-mag-p2-q022",
+            "sentence_chinese": "只有少數書是電子書。"
+          },
+          {
+            "question": "______ contestants is twenty.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "is 顯示主詞為單數，twenty 表示確切數目。",
+            "options": [
+              "A. Large numbers of",
+              "B. A number of",
+              "C. A large number of",
+              "D. The number of"
+            ],
+            "id": "h2-mag-p2-q023",
+            "sentence_chinese": "參賽者的人數是二十人。"
+          },
+          {
+            "question": "______ students are sorting the cans now.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "are 對應複數主詞，指參與的若干名學生。",
+            "options": [
+              "A. The number of",
+              "B. A number of",
+              "C. The amount of",
+              "D. A little"
+            ],
+            "id": "h2-mag-p2-q024",
+            "sentence_chinese": "有幾名學生正在分類罐子。"
+          },
+          {
+            "question": "Large amounts of trash ______ collected every day.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "主詞是複數 amounts，現在簡單式被動用 are collected。",
+            "options": [
+              "A. is",
+              "B. be",
+              "C. are",
+              "D. has"
+            ],
+            "id": "h2-mag-p2-q025",
+            "sentence_chinese": "每天都有人收集大量垃圾。"
+          },
+          {
+            "question": "Can you show me how ______ this machine?",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "how 引導不定詞片語，to 後接原形 operate。",
+            "options": [
+              "A. to operate",
+              "B. operated",
+              "C. operate",
+              "D. operating"
+            ],
+            "id": "h2-mag-p2-q026",
+            "sentence_chinese": "你能示範如何操作這台機器嗎？"
+          },
+          {
+            "question": "I cannot decide where ______ the claw.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "where 表示放置地點，後面用 to 加原形。",
+            "options": [
+              "A. positioned",
+              "B. position",
+              "C. positioning",
+              "D. to position"
+            ],
+            "id": "h2-mag-p2-q027",
+            "sentence_chinese": "我無法決定要將爪子放在哪裡。"
+          },
+          {
+            "question": "The sign tells you which button ______.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "which button 已經是 press 的受詞，後接不定詞。",
+            "options": [
+              "A. pressing",
+              "B. press",
+              "C. to press",
+              "D. pressed"
+            ],
+            "id": "h2-mag-p2-q028",
+            "sentence_chinese": "告示告訴你要按哪個按鈕。"
+          },
+          {
+            "question": "Do you know what ______ to the cleanup?",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "what 作 bring 的受詞，後面需要 to 加原形。",
+            "options": [
+              "A. to bring",
+              "B. brought",
+              "C. bring",
+              "D. bringing"
+            ],
+            "id": "h2-mag-p2-q029",
+            "sentence_chinese": "你知道要帶什麼去清理活動嗎？"
+          },
+          {
+            "question": "A good player knows when ______.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "when 後用不定詞表該停止的時間。",
+            "options": [
+              "A. stop",
+              "B. to stop",
+              "C. stopped",
+              "D. stopping"
+            ],
+            "id": "h2-mag-p2-q030",
+            "sentence_chinese": "好的玩家知道何時該停。"
+          },
+          {
+            "question": "I wonder whom ______ for help.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "whom 表詢問的對象，後接 to ask。",
+            "options": [
+              "A. asking",
+              "B. to ask",
+              "C. asked",
+              "D. ask"
+            ],
+            "id": "h2-mag-p2-q031",
+            "sentence_chinese": "我想知道該向誰求助。"
+          },
+          {
+            "question": "We talked about where ______ after school.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "介系詞 about 後可放 where 加不定詞組成的名詞片語。",
+            "options": [
+              "A. played",
+              "B. play",
+              "C. playing",
+              "D. to play"
+            ],
+            "id": "h2-mag-p2-q032",
+            "sentence_chinese": "我們討論放學後要去哪裡玩。"
+          },
+          {
+            "question": "The question is what ______ next.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "what 後接不定詞，整組作 is 的補語。",
+            "options": [
+              "A. doing",
+              "B. did",
+              "C. done",
+              "D. to do"
+            ],
+            "id": "h2-mag-p2-q033",
+            "sentence_chinese": "問題是下一步該做什麼。"
+          },
+          {
+            "question": "How to collect the bottles ______ our main concern.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "整組 How to collect the bottles 是一件事，主詞視為單數。",
+            "options": [
+              "A. have",
+              "B. are",
+              "C. is",
+              "D. be"
+            ],
+            "id": "h2-mag-p2-q034",
+            "sentence_chinese": "怎麼收集瓶子是我們最關心的事。"
+          },
+          {
+            "question": "Where to put the bins ______ a problem.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "Where to put the bins 整組是單數主詞，動詞加 s。",
+            "options": [
+              "A. to remain",
+              "B. remaining",
+              "C. remains",
+              "D. remain"
+            ],
+            "id": "h2-mag-p2-q035",
+            "sentence_chinese": "要把垃圾桶放哪裡仍是個問題。"
+          },
+          {
+            "question": "Which prize to choose ______ a difficult question yesterday.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "Which prize to choose 作單數主詞，yesterday 用 was。",
+            "options": [
+              "A. have",
+              "B. was",
+              "C. be",
+              "D. were"
+            ],
+            "id": "h2-mag-p2-q036",
+            "sentence_chinese": "昨天要選哪個獎品是個難題。"
+          },
+          {
+            "question": "When to start ______ on the weather.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "When to start 表一件事，作主詞時動詞用單數。",
+            "options": [
+              "A. to depend",
+              "B. depends",
+              "C. depend",
+              "D. depending"
+            ],
+            "id": "h2-mag-p2-q037",
+            "sentence_chinese": "何時出發取決於天氣。"
+          },
+          {
+            "question": "She taught me how to ______ the controls.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "how to 中的 to 引導不定詞，後面用原形。",
+            "options": [
+              "A. uses",
+              "B. using",
+              "C. use",
+              "D. used"
+            ],
+            "id": "h2-mag-p2-q038",
+            "sentence_chinese": "她教我怎麼用操控裝置。"
+          },
+          {
+            "question": "The player must decide when to ______ the claw.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "when to 後直接接原形動詞。",
+            "options": [
+              "A. drops",
+              "B. drop",
+              "C. dropped",
+              "D. dropping"
+            ],
+            "id": "h2-mag-p2-q039",
+            "sentence_chinese": "玩家必須決定何時放下爪子。"
+          },
+          {
+            "question": "The map shows us where to ______ the trash bags.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "where to 後的動詞用原形，不能再加一個 to。",
+            "options": [
+              "A. putting",
+              "B. puts",
+              "C. put",
+              "D. to put"
+            ],
+            "id": "h2-mag-p2-q040",
+            "sentence_chinese": "地圖標示出垃圾袋該放哪裡。"
+          },
+          {
+            "question": "Both toys are nice. I cannot decide which to ______.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "which 後已有 to，接原形 choose。",
+            "options": [
+              "A. choosing",
+              "B. choose",
+              "C. chose",
+              "D. chooses"
+            ],
+            "id": "h2-mag-p2-q041",
+            "sentence_chinese": "兩個玩具都好，我無法決定要選哪個。"
+          },
+          {
+            "question": "The coach explained ______ the metal cans.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "how 加 to 加原形 sort，表示分類的方法。",
+            "options": [
+              "A. how sort to",
+              "B. how to sorting",
+              "C. how sorting",
+              "D. how to sort"
+            ],
+            "id": "h2-mag-p2-q042",
+            "sentence_chinese": "教練說明怎麼分類金屬罐。"
+          },
+          {
+            "question": "I am thinking about ______ for the race.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "what 作 wear 的受詞，用 what to wear。",
+            "options": [
+              "A. what to wearing",
+              "B. what wear to",
+              "C. what to wear",
+              "D. what wearing"
+            ],
+            "id": "h2-mag-p2-q043",
+            "sentence_chinese": "我正在想比賽該穿什麼。"
+          },
+          {
+            "question": "Our next decision is ______ after the game.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "主詞補語表示碰面地點，用 where to meet。",
+            "options": [
+              "A. where to meet",
+              "B. where to meeting",
+              "C. where meet to",
+              "D. where meeting"
+            ],
+            "id": "h2-mag-p2-q044",
+            "sentence_chinese": "我們接著要決定賽後在哪裡見面。"
+          },
+          {
+            "question": "Tell me ______ for the litter we collect.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "which 修飾 bag，整組放在 to take 前面。",
+            "options": [
+              "A. which bag to take",
+              "B. which to bag take",
+              "C. which bag taking",
+              "D. which bag to taking"
+            ],
+            "id": "h2-mag-p2-q045",
+            "sentence_chinese": "告訴我該拿哪個袋子裝撿來的垃圾。"
+          },
+          {
+            "question": "The screen shows ______ for each try.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "how much 問金額，後接 to pay。",
+            "options": [
+              "A. how to much pay",
+              "B. how much to paying",
+              "C. how much to pay",
+              "D. how much paying"
+            ],
+            "id": "h2-mag-p2-q046",
+            "sentence_chinese": "螢幕顯示每次要付多少錢。"
+          },
+          {
+            "question": "Have you decided ______ for the park?",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "when 加不定詞形成名詞片語，作 decided 的受詞。",
+            "options": [
+              "A. when leave to",
+              "B. when to leaving",
+              "C. when leaving to",
+              "D. when to leave"
+            ],
+            "id": "h2-mag-p2-q047",
+            "sentence_chinese": "你決定何時出發去公園了嗎？"
+          },
+          {
+            "question": "There are two prizes. Think about ______.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "which 表選擇，後接 to keep，整組作 about 的受詞。",
+            "options": [
+              "A. which to keep",
+              "B. which keeping",
+              "C. which keep to",
+              "D. which to keeping"
+            ],
+            "id": "h2-mag-p2-q048",
+            "sentence_chinese": "有兩個獎品，想想該留下哪個。"
+          },
+          {
+            "question": "We still need to decide ______ to the award ceremony.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "whom 是 invite 的受詞，整組用不定詞。",
+            "options": [
+              "A. whom to invite",
+              "B. whom invite to",
+              "C. whom inviting",
+              "D. whom to inviting"
+            ],
+            "id": "h2-mag-p2-q049",
+            "sentence_chinese": "我們還要決定邀請誰參加頒獎典禮。"
+          },
+          {
+            "question": "The operator knows ______ the robot.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "how 接 to 加原形 program，表示設定的方法。",
+            "options": [
+              "A. how to program",
+              "B. how to programmed",
+              "C. how programming",
+              "D. how program to"
+            ],
+            "id": "h2-mag-p2-q050",
+            "sentence_chinese": "操作員知道怎麼設定機器人。"
+          }
+        ],
+        "tips": [
+          {
+            "label": "p. 25",
+            "text": "先看 of 後的名詞能不能數，再看主詞。The number of cars 後用單數動詞，a number of students 後用複數動詞。"
+          },
+          {
+            "label": "p. 35",
+            "text": "四句依序示範主詞、動詞受詞、介系詞受詞及主詞補語。這裡的 to 引導不定詞。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "amount 和 number 的可數性",
+            "rule": "the amount of ＋ 不可數名詞\na small / large amount of ＋ 不可數名詞\nsmall / large amounts of ＋ 不可數名詞\nthe number of ＋ 複數名詞\na small / large number of ＋ 複數名詞\nsmall / large numbers of ＋ 複數名詞",
+            "description": "amount 搭配不可數名詞。number 搭配複數可數名詞。the number of 指數目，a number of 指若干。",
+            "examples": [
+              "The amount of sugar in this drink is too high. 這杯飲料中的糖分含量太高了。",
+              "Emily spent large amounts of money on clothes. 艾蜜莉花了大量的錢買衣服。",
+              "The number of cars in this city increases every year. 這座城市的汽車數量逐年增加。",
+              "A small number of students arrived late because of the rain. 少數學生因為下雨而遲到。"
+            ]
+          },
+          {
+            "title": "wh- 疑問詞 ＋ to ＋ 原形動詞",
+            "rule": "wh- 疑問詞 + to V",
+            "description": "what、which、whom、when、where、how 加上不定詞，可以形成名詞片語，作主詞、動詞或介系詞的受詞、主詞補語。整組作主詞時視為單數。",
+            "examples": [
+              "Where to park the car is the biggest question. 要把車停在哪裡是最大的問題。",
+              "Chris learned how to swim last summer. 克里斯去年夏天學會了如何游泳。",
+              "Anna is thinking about where to eat. 安娜正在想要去哪裡吃飯。",
+              "The most important thing is how to stay safe. 最重要的事是如何保持安全。"
+            ]
+          }
+        ]
+      },
+      "grammar_tags": [
+        "amount 和 number 的可數性",
+        "wh- 疑問詞 ＋ to ＋ 原形動詞"
+      ],
+      "cloze_quiz": [
+        {
+          "question": "Put the ___ in the bin so the garbage truck can take it away.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "垃圾車要載走的是垃圾，所以選 trash。",
+          "options": [
+            "traffic",
+            "sunlight",
+            "trash",
+            "weather"
+          ],
+          "id": "h2-mag-p2-cq001",
+          "sentence_chinese": "把垃圾放進桶裡，讓垃圾車載走。",
+          "vocab_id": "h2-mag-p2-v001"
+        },
+        {
+          "question": "My favorite sport is ___, a form of slow running.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "slow running 就是慢跑，所以選 jogging。",
+          "options": [
+            "skating",
+            "cycling",
+            "swimming",
+            "jogging"
+          ],
+          "id": "h2-mag-p2-cq002",
+          "sentence_chinese": "我最喜歡的運動是慢跑，也就是緩慢地跑步。",
+          "vocab_id": "h2-mag-p2-v002"
+        },
+        {
+          "question": "After the flood, volunteers held a ___ to remove mud and trash from the streets.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "活動目的是清掉爛泥和垃圾，所以選 cleanup。",
+          "options": [
+            "harvest",
+            "cleanup",
+            "concert",
+            "debate"
+          ],
+          "id": "h2-mag-p2-cq003",
+          "sentence_chinese": "水災後，志工舉辦清理活動，清除街上的爛泥和垃圾。",
+          "vocab_id": "h2-mag-p2-v003"
+        },
+        {
+          "question": "Everyone in our local ___ lives in the same neighborhood and shares a small park.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "住在同一街區的居民組成社區，所以選 community。",
+          "options": [
+            "newspaper",
+            "machine",
+            "airport",
+            "community"
+          ],
+          "id": "h2-mag-p2-cq004",
+          "sentence_chinese": "我們社區的居民都住在同一街區，共用一座小公園。",
+          "vocab_id": "h2-mag-p2-v004"
+        },
+        {
+          "question": "Coats and sweaters are warm ___ that you wear in winter.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "大衣和毛衣都是穿在身上的衣物，所以選 clothing。",
+          "options": [
+            "litter",
+            "fuel",
+            "clothing",
+            "metal"
+          ],
+          "id": "h2-mag-p2-cq005",
+          "sentence_chinese": "大衣和毛衣是冬天穿的保暖衣物。",
+          "vocab_id": "h2-mag-p2-v005"
+        },
+        {
+          "question": "Pull both ends too hard and the paper will ___ in half.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "用力拉紙會讓紙裂開，所以選 tear。",
+          "options": [
+            "float",
+            "shine",
+            "tear",
+            "grow"
+          ],
+          "id": "h2-mag-p2-cq006",
+          "sentence_chinese": "兩端拉得太用力，紙就會裂成兩半。",
+          "vocab_id": "h2-mag-p2-v006"
+        },
+        {
+          "question": "Iron is a type of ___ used to make tools.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "鐵屬於金屬，所以選 metal。",
+          "options": [
+            "wood",
+            "paper",
+            "metal",
+            "plastic"
+          ],
+          "id": "h2-mag-p2-cq007",
+          "sentence_chinese": "鐵是用來製造工具的一種金屬。",
+          "vocab_id": "h2-mag-p2-v007"
+        },
+        {
+          "question": "Tennis is a ___ played with a racket and a ball.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "網球、球拍和球都指向體育活動，所以選 sport。",
+          "options": [
+            "language",
+            "machine",
+            "culture",
+            "sport"
+          ],
+          "id": "h2-mag-p2-cq008",
+          "sentence_chinese": "網球是一種使用球拍與球的運動。",
+          "vocab_id": "h2-mag-p2-v008"
+        },
+        {
+          "question": "The contest is open to teams from every country, so it is ___ in scope.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "向所有國家開放，範圍跨越國界，所以選 international。",
+          "options": [
+            "domestic",
+            "regional",
+            "local",
+            "international"
+          ],
+          "id": "h2-mag-p2-cq009",
+          "sentence_chinese": "這場比賽向各國隊伍開放，因此屬於國際賽。",
+          "vocab_id": "h2-mag-p2-v009"
+        },
+        {
+          "question": "Please ___ these socks by color, putting each color in a separate box.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "每種顏色分箱就是分類，所以選 sort。",
+          "options": [
+            "wear",
+            "sew",
+            "sort",
+            "borrow"
+          ],
+          "id": "h2-mag-p2-cq010",
+          "sentence_chinese": "請把襪子按顏色分類，每種顏色各放一箱。",
+          "vocab_id": "h2-mag-p2-v010"
+        },
+        {
+          "question": "The judges will ___ a medal to the winner at the ceremony.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "評審在典禮上把獎牌頒給優勝者，所以選 award。",
+          "options": [
+            "refuse",
+            "borrow",
+            "award",
+            "owe"
+          ],
+          "id": "h2-mag-p2-cq011",
+          "sentence_chinese": "評審會在典禮上頒發獎牌給優勝者。",
+          "vocab_id": "h2-mag-p2-v011"
+        },
+        {
+          "question": "The empty wrappers scattered on the sidewalk are ___ left by careless visitors.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "公共場所散落的包裝就是垃圾，所以選 litter。",
+          "options": [
+            "litter",
+            "furniture",
+            "equipment",
+            "clothing"
+          ],
+          "id": "h2-mag-p2-cq012",
+          "sentence_chinese": "散落在人行道上的空包裝是粗心遊客留下的垃圾。",
+          "vocab_id": "h2-mag-p2-v012"
+        },
+        {
+          "question": "Garbage ___ starts at six, when trucks come to pick up the bags.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "卡車來收袋子就是收取垃圾，所以選 collection。",
+          "options": [
+            "culture",
+            "position",
+            "reward",
+            "collection"
+          ],
+          "id": "h2-mag-p2-cq013",
+          "sentence_chinese": "垃圾清運六點開始，屆時卡車會來收垃圾袋。",
+          "vocab_id": "h2-mag-p2-v013"
+        },
+        {
+          "question": "I tried to ___ the urge to laugh by biting my lip.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "咬唇是為了忍住笑意，所以選 resist。",
+          "options": [
+            "express",
+            "resist",
+            "share",
+            "create"
+          ],
+          "id": "h2-mag-p2-cq014",
+          "sentence_chinese": "我咬著嘴唇，努力忍住想笑的衝動。",
+          "vocab_id": "h2-mag-p2-v014"
+        },
+        {
+          "question": "Quick! ___ the rope with both hands before you fall!",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "快掉下去時要雙手抓住繩子，所以選 Grab。",
+          "options": [
+            "Hide",
+            "Grab",
+            "Count",
+            "Paint"
+          ],
+          "id": "h2-mag-p2-cq015",
+          "sentence_chinese": "快！趁還沒掉下去，雙手抓住繩子！",
+          "vocab_id": "h2-mag-p2-v015"
+        },
+        {
+          "question": "Read the manual to learn how to ___ this printer and make copies.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "手冊教你用機器複印，重點是操作，所以選 operate。",
+          "options": [
+            "operate",
+            "collect",
+            "sell",
+            "weigh"
+          ],
+          "id": "h2-mag-p2-cq016",
+          "sentence_chinese": "請閱讀手冊，學習怎麼操作這台印表機來複印。",
+          "vocab_id": "h2-mag-p2-v016"
+        },
+        {
+          "question": "The ___ of this arcade runs the business and owns all its machines.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "負責營運且擁有機台的人是經營者，所以選 operator。",
+          "options": [
+            "customer",
+            "operator",
+            "visitor",
+            "passenger"
+          ],
+          "id": "h2-mag-p2-cq017",
+          "sentence_chinese": "這間遊樂場的經營者負責營運，還擁有所有機台。",
+          "vocab_id": "h2-mag-p2-v017"
+        },
+        {
+          "question": "An ___ ticket is stored on your phone, so you need no paper copy.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "存在手機裡且無須紙本，表示電子形式，所以選 electronic。",
+          "options": [
+            "empty",
+            "oral",
+            "electronic",
+            "outdoor"
+          ],
+          "id": "h2-mag-p2-cq018",
+          "sentence_chinese": "電子票存在手機裡，不需要紙本。",
+          "vocab_id": "h2-mag-p2-v018"
+        },
+        {
+          "question": "Local food, music and customs are all part of a country’s ___.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "飲食、音樂和習俗共同構成文化，所以選 culture。",
+          "options": [
+            "culture",
+            "metal",
+            "weather",
+            "border"
+          ],
+          "id": "h2-mag-p2-cq019",
+          "sentence_chinese": "當地的飲食、音樂與習俗都是國家文化的一部分。",
+          "vocab_id": "h2-mag-p2-v019"
+        },
+        {
+          "question": "To ring the doorbell, ___ the button with your finger.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "手指和門鈴按鈕提示按下的動作，所以選 press。",
+          "options": [
+            "press",
+            "paint",
+            "collect",
+            "unplug"
+          ],
+          "id": "h2-mag-p2-cq020",
+          "sentence_chinese": "要按門鈴，請用手指按下按鈕。",
+          "vocab_id": "h2-mag-p2-v020"
+        },
+        {
+          "question": "I failed twice but passed on my third ___.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "前兩次失敗，第三次再試，所以選 attempt。",
+          "options": [
+            "attempt",
+            "customer",
+            "position",
+            "award"
+          ],
+          "id": "h2-mag-p2-cq021",
+          "sentence_chinese": "我失敗兩次，第三次嘗試就通過了。",
+          "vocab_id": "h2-mag-p2-v021"
+        },
+        {
+          "question": "Please ___ the lamp directly above the desk so the light falls on my book.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "directly above the desk 指定放置的位置，所以選 position。",
+          "options": [
+            "position",
+            "unplug",
+            "sell",
+            "cover"
+          ],
+          "id": "h2-mag-p2-cq022",
+          "sentence_chinese": "請把燈放在桌子正上方，讓光照在書上。",
+          "vocab_id": "h2-mag-p2-v022"
+        },
+        {
+          "question": "I can ___ the robot by writing code that tells it exactly when to turn.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "writing code 指撰寫程式來控制機器人，所以選 program。",
+          "options": [
+            "carry",
+            "wash",
+            "weigh",
+            "program"
+          ],
+          "id": "h2-mag-p2-cq023",
+          "sentence_chinese": "我能寫程式設定機器人，讓它知道何時轉彎。",
+          "vocab_id": "h2-mag-p2-v023"
+        },
+        {
+          "question": "Pull the string as hard as you can and tie the bag ___ so nothing falls out.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "用力拉繩子以免物品掉出來，表示要綁緊，所以選 tightly。",
+          "options": [
+            "loosely",
+            "tightly",
+            "carelessly",
+            "badly"
+          ],
+          "id": "h2-mag-p2-cq024",
+          "sentence_chinese": "盡量用力拉繩子，把袋子綁緊，東西才不會掉出來。",
+          "vocab_id": "h2-mag-p2-v024"
+        },
+        {
+          "question": "Daily reading can ___ language development by introducing children to new words.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "認識新字有助於語言發展，所以選 encourage。",
+          "options": [
+            "stop",
+            "prevent",
+            "encourage",
+            "delay"
+          ],
+          "id": "h2-mag-p2-cq025",
+          "sentence_chinese": "每天閱讀能讓孩子接觸新字，促進語言發展。",
+          "vocab_id": "h2-mag-p2-v025"
+        },
+        {
+          "question": "A job with good pay and short hours is highly ___, so hundreds of people want it.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "好幾百人想要表示令人嚮往，所以選 desirable。",
+          "options": [
+            "frightening",
+            "desirable",
+            "unpopular",
+            "unpleasant"
+          ],
+          "id": "h2-mag-p2-cq026",
+          "sentence_chinese": "高薪又工時短的工作很搶手，所以有好幾百人想要。",
+          "vocab_id": "h2-mag-p2-v026"
+        }
+      ],
+      "pages": [
+        "25",
+        "27",
+        "33",
+        "35"
+      ],
+      "advanced": [
+        {
+          "word": "sturdy",
+          "pos": "形",
+          "zh": "堅固的、耐用的",
+          "page": "25"
+        },
+        {
+          "word": "competitive",
+          "pos": "形",
+          "zh": "競爭的、競賽的",
+          "page": "27"
+        },
+        {
+          "word": "competition",
+          "pos": "名",
+          "zh": "競賽",
+          "page": "27"
+        },
+        {
+          "word": "combination",
+          "pos": "名",
+          "zh": "結合",
+          "page": "27"
+        },
+        {
+          "word": "participant",
+          "pos": "名",
+          "zh": "參與者",
+          "page": "27"
+        },
+        {
+          "word": "grip",
+          "pos": "名動",
+          "zh": "緊抓、控制／緊抓",
+          "page": "33"
+        },
+        {
+          "word": "mechanical",
+          "pos": "形",
+          "zh": "機械的",
+          "page": "33"
+        },
+        {
+          "word": "amusement",
+          "pos": "名",
+          "zh": "娛樂",
+          "page": "33"
+        },
+        {
+          "word": "an amusement park",
+          "pos": "片",
+          "zh": "遊樂園",
+          "page": "33"
+        },
+        {
+          "word": "inspire",
+          "pos": "動",
+          "zh": "激發靈感",
+          "page": "33"
+        },
+        {
+          "word": "carnival",
+          "pos": "名",
+          "zh": "露天遊樂會",
+          "page": "33"
+        },
+        {
+          "word": "psychological",
+          "pos": "形",
+          "zh": "心理（學）的",
+          "page": "35"
+        },
+        {
+          "word": "reward",
+          "pos": "名",
+          "zh": "獎勵",
+          "page": "35"
+        }
+      ],
+      "supplements": [
+        {
+          "page": "25",
+          "title": "撿垃圾慢跑",
+          "note": "三態 tear → tore → torn。count 有價值、有重要性 · Stockholm 斯德哥爾摩 · be centered around 以⋯⋯為中心（文中省略 which were）· trash picker 垃圾夾"
+        },
+        {
+          "page": "27",
+          "title": "撿垃圾比賽與環保行動",
+          "note": "延伸閱讀介紹紐約志工團體 Pick Up Pigeons。"
+        },
+        {
+          "page": "33",
+          "title": "夾娃娃機的由來與操作",
+          "note": "claw 爪子 · claw machine 夾娃娃機 · arcade game 街機遊戲 · arcade 電玩遊樂場 · steam shovel 蒸汽挖掘機 · Panama Canal 巴拿馬運河 · hand crank 手搖曲柄 · digger 挖掘機 · draw sb in 吸引某人 · gameplay 遊戲玩法"
+        },
+        {
+          "page": "35",
+          "title": "夾娃娃機的心理與技巧",
+          "note": "intermittent 間歇的 · reinforcement 增強 · intermittent reinforcement 間歇性強化 · unpredictable 不可預測的 · near miss 差點就夾到娃娃 · chute 輸送槽 · prize chute 取物口"
+        }
+      ],
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "h2-mag-p2-sv001",
+            "vocab_id": "h2-mag-p2-v001",
+            "sentence": "Sophia noticed a lot of trash near the river.",
+            "sentence_chinese": "蘇菲亞注意到河邊有很多垃圾。"
+          },
+          {
+            "id": "h2-mag-p2-sv002",
+            "vocab_id": "h2-mag-p2-v002",
+            "sentence": "David started jogging to improve his health.",
+            "sentence_chinese": "大衛開始慢跑來改善健康。"
+          },
+          {
+            "id": "h2-mag-p2-sv003",
+            "vocab_id": "h2-mag-p2-v003",
+            "sentence": "James thanked everyone who joined the cleanup event.",
+            "sentence_chinese": "詹姆士感謝所有參加清理活動的人。"
+          },
+          {
+            "id": "h2-mag-p2-sv004",
+            "vocab_id": "h2-mag-p2-v004",
+            "sentence": "Jennifer enjoys walking around her community after dinner.",
+            "sentence_chinese": "珍妮佛喜歡晚餐後在社區裡散步。"
+          },
+          {
+            "id": "h2-mag-p2-sv005",
+            "vocab_id": "h2-mag-p2-v005",
+            "sentence": "Frank bought warm clothing for the winter.",
+            "sentence_chinese": "法蘭克買了保暖衣物過冬。"
+          },
+          {
+            "id": "h2-mag-p2-sv006",
+            "vocab_id": "h2-mag-p2-v006",
+            "sentence": "Sarah’s shopping bag tore because it was too heavy.",
+            "sentence_chinese": "莎拉的購物袋因為太重而裂開了。"
+          },
+          {
+            "id": "h2-mag-p2-sv007",
+            "vocab_id": "h2-mag-p2-v007",
+            "sentence": "Megan’s watch is made of metal.",
+            "sentence_chinese": "梅根的手錶是金屬製的。"
+          },
+          {
+            "id": "h2-mag-p2-sv008",
+            "vocab_id": "h2-mag-p2-v008",
+            "sentence": "Robert’s favorite sport is basketball.",
+            "sentence_chinese": "羅伯特最喜歡的體育運動是籃球。"
+          },
+          {
+            "id": "h2-mag-p2-sv009",
+            "vocab_id": "h2-mag-p2-v009",
+            "sentence": "Justin works for an international company.",
+            "sentence_chinese": "賈斯汀在一家國際公司工作。"
+          },
+          {
+            "id": "h2-mag-p2-sv010",
+            "vocab_id": "h2-mag-p2-v010",
+            "sentence": "Peter sorted the files by date.",
+            "sentence_chinese": "彼得依照日期把檔案分類。"
+          },
+          {
+            "id": "h2-mag-p2-sv011",
+            "vocab_id": "h2-mag-p2-v011",
+            "sentence": "Brian was awarded a cash prize after winning the race.",
+            "sentence_chinese": "布萊恩贏得比賽後獲頒獎金。"
+          },
+          {
+            "id": "h2-mag-p2-sv012",
+            "vocab_id": "h2-mag-p2-v012",
+            "sentence": "Molly helped collect litter after the school picnic.",
+            "sentence_chinese": "茉莉在學校野餐後幫忙撿拾垃圾。"
+          },
+          {
+            "id": "h2-mag-p2-sv013",
+            "vocab_id": "h2-mag-p2-v013",
+            "sentence": "The collection of old clothes will begin next week.",
+            "sentence_chinese": "舊衣物的收集活動將於下週開始。"
+          },
+          {
+            "id": "h2-mag-p2-sv014",
+            "vocab_id": "h2-mag-p2-v014",
+            "sentence": "Jenny can’t resist the smell of fresh bread.",
+            "sentence_chinese": "珍妮無法抗拒新鮮麵包的香味。"
+          },
+          {
+            "id": "h2-mag-p2-sv015",
+            "vocab_id": "h2-mag-p2-v015",
+            "sentence": "Paul grabbed the handle to keep his balance.",
+            "sentence_chinese": "保羅抓住把手來保持平衡。"
+          },
+          {
+            "id": "h2-mag-p2-sv016",
+            "vocab_id": "h2-mag-p2-v016",
+            "sentence": "Mike knows how to operate the coffee machine.",
+            "sentence_chinese": "麥克知道如何操作咖啡機。"
+          },
+          {
+            "id": "h2-mag-p2-sv017",
+            "vocab_id": "h2-mag-p2-v017",
+            "sentence": "The operator repaired the broken machine quickly.",
+            "sentence_chinese": "業者很快就修好了故障的機器。"
+          },
+          {
+            "id": "h2-mag-p2-sv018",
+            "vocab_id": "h2-mag-p2-v018",
+            "sentence": "Jack prefers electronic books to paper books.",
+            "sentence_chinese": "傑克比較喜歡電子書而不是紙本書。"
+          },
+          {
+            "id": "h2-mag-p2-sv019",
+            "vocab_id": "h2-mag-p2-v019",
+            "sentence": "Mandy is interested in Japanese culture.",
+            "sentence_chinese": "曼蒂對日本文化有興趣。"
+          },
+          {
+            "id": "h2-mag-p2-sv020",
+            "vocab_id": "h2-mag-p2-v020",
+            "sentence": "Jeff pressed the power button on the computer.",
+            "sentence_chinese": "傑夫按下電腦的電源按鈕。"
+          },
+          {
+            "id": "h2-mag-p2-sv021",
+            "vocab_id": "h2-mag-p2-v021",
+            "sentence": "Lucy passed the test on her first attempt.",
+            "sentence_chinese": "露西第一次嘗試就通過了考試。"
+          },
+          {
+            "id": "h2-mag-p2-sv022",
+            "vocab_id": "h2-mag-p2-v022",
+            "sentence": "Ken positioned the box near the door.",
+            "sentence_chinese": "肯把箱子放在門旁邊。"
+          },
+          {
+            "id": "h2-mag-p2-sv023",
+            "vocab_id": "h2-mag-p2-v023",
+            "sentence": "Danny programmed the robot to move forward.",
+            "sentence_chinese": "丹尼設定機器人向前移動。"
+          },
+          {
+            "id": "h2-mag-p2-sv024",
+            "vocab_id": "h2-mag-p2-v024",
+            "sentence": "Nick tied his shoes tightly before the race.",
+            "sentence_chinese": "尼克在比賽前把鞋帶綁緊。"
+          },
+          {
+            "id": "h2-mag-p2-sv025",
+            "vocab_id": "h2-mag-p2-v025",
+            "sentence": "Reading every day encourages language learning.",
+            "sentence_chinese": "每天閱讀有助於促進語言學習。"
+          },
+          {
+            "id": "h2-mag-p2-sv026",
+            "vocab_id": "h2-mag-p2-v026",
+            "sentence": "Nina applied for a desirable position at the company.",
+            "sentence_chinese": "妮娜應徵了這間公司一個人人都想得到的職位。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "h2-mag-p2-sp001",
+            "phrase_id": "h2-mag-p2-p001",
+            "sentence": "Michael saw an old friend on his way to school.",
+            "sentence_chinese": "麥可在前往學校的途中遇見了老朋友。"
+          },
+          {
+            "id": "h2-mag-p2-sp002",
+            "phrase_id": "h2-mag-p2-p002",
+            "sentence": "John cleaned up his desk before starting to study.",
+            "sentence_chinese": "約翰開始讀書前先清理了書桌。"
+          },
+          {
+            "id": "h2-mag-p2-sp003",
+            "phrase_id": "h2-mag-p2-p003",
+            "sentence": "Monica’s money ran out before the end of the trip.",
+            "sentence_chinese": "莫妮卡的錢在旅程結束前就花光了。"
+          },
+          {
+            "id": "h2-mag-p2-sp004",
+            "phrase_id": "h2-mag-p2-p004",
+            "sentence": "A good night’s sleep makes a difference to your ability to focus in the morning.",
+            "sentence_chinese": "一夜好眠對你早上的專注力有影響。"
+          },
+          {
+            "id": "h2-mag-p2-sp005",
+            "phrase_id": "h2-mag-p2-p005",
+            "sentence": "The game can be traced back to a popular activity from the 1900s.",
+            "sentence_chinese": "這項遊戲可以追溯至二十世紀的一種流行活動。"
+          },
+          {
+            "id": "h2-mag-p2-sp006",
+            "phrase_id": "h2-mag-p2-p006",
+            "sentence": "Leo replaced his backpack with a lighter one.",
+            "sentence_chinese": "李歐用一個較輕的背包取代原本的後背包。"
+          },
+          {
+            "id": "h2-mag-p2-sp007",
+            "phrase_id": "h2-mag-p2-p007",
+            "sentence": "The broken window was replaced by a new one.",
+            "sentence_chinese": "破掉的窗戶被換成了一扇新的。"
+          },
+          {
+            "id": "h2-mag-p2-sp008",
+            "phrase_id": "h2-mag-p2-p008",
+            "sentence": "Sarah has a shelf full of stuffed animals.",
+            "sentence_chinese": "莎拉有一整個架子的絨毛玩具。"
+          },
+          {
+            "id": "h2-mag-p2-sp009",
+            "phrase_id": "h2-mag-p2-p009",
+            "sentence": "The final decision is in Fred’s hands.",
+            "sentence_chinese": "最後的決定掌握在弗瑞德的手中。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "h2-mag-p2-sg001",
+            "sentence": "The amount of trash fell sharply.",
+            "sentence_chinese": "垃圾量大幅下降。"
+          },
+          {
+            "id": "h2-mag-p2-sg002",
+            "sentence": "A large amount of water disappeared.",
+            "sentence_chinese": "大量的水消失了。"
+          },
+          {
+            "id": "h2-mag-p2-sg003",
+            "sentence": "We found a small amount of metal.",
+            "sentence_chinese": "我們發現少量金屬。"
+          },
+          {
+            "id": "h2-mag-p2-sg004",
+            "sentence": "This machine uses large amounts of electricity.",
+            "sentence_chinese": "這部機器消耗大量電力。"
+          },
+          {
+            "id": "h2-mag-p2-sg005",
+            "sentence": "The number of visitors has increased.",
+            "sentence_chinese": "訪客人數增加了。"
+          },
+          {
+            "id": "h2-mag-p2-sg006",
+            "sentence": "A number of players are waiting.",
+            "sentence_chinese": "有幾位玩家正在等候。"
+          },
+          {
+            "id": "h2-mag-p2-sg007",
+            "sentence": "Large numbers of birds flew south.",
+            "sentence_chinese": "大批鳥兒往南飛。"
+          },
+          {
+            "id": "h2-mag-p2-sg008",
+            "sentence": "A small number of runners finished early.",
+            "sentence_chinese": "少數跑者提早跑完。"
+          },
+          {
+            "id": "h2-mag-p2-sg009",
+            "sentence": "The number of volunteers is growing.",
+            "sentence_chinese": "志工人數正在增加。"
+          },
+          {
+            "id": "h2-mag-p2-sg010",
+            "sentence": "We collected a large amount of litter.",
+            "sentence_chinese": "我們收集了大量散落的垃圾。"
+          },
+          {
+            "id": "h2-mag-p2-sg011",
+            "sentence": "The amount of sugar matters.",
+            "sentence_chinese": "糖的用量很重要。"
+          },
+          {
+            "id": "h2-mag-p2-sg012",
+            "sentence": "A number of machines need repairs.",
+            "sentence_chinese": "有幾部機器需要維修。"
+          },
+          {
+            "id": "h2-mag-p2-sg013",
+            "sentence": "She donated large amounts of clothing.",
+            "sentence_chinese": "她捐了大量衣物。"
+          },
+          {
+            "id": "h2-mag-p2-sg014",
+            "sentence": "The number of prizes remains unchanged.",
+            "sentence_chinese": "獎品數量維持不變。"
+          },
+          {
+            "id": "h2-mag-p2-sg015",
+            "sentence": "A large number of fans came early.",
+            "sentence_chinese": "大批粉絲提早到場。"
+          },
+          {
+            "id": "h2-mag-p2-sg016",
+            "sentence": "I know how to operate the machine.",
+            "sentence_chinese": "我知道如何操作機器。"
+          },
+          {
+            "id": "h2-mag-p2-sg017",
+            "sentence": "She showed us where to stand.",
+            "sentence_chinese": "她指給我們看要站在哪裡。"
+          },
+          {
+            "id": "h2-mag-p2-sg018",
+            "sentence": "Tell me which button to press.",
+            "sentence_chinese": "告訴我要按哪個按鈕。"
+          },
+          {
+            "id": "h2-mag-p2-sg019",
+            "sentence": "We discussed what to bring.",
+            "sentence_chinese": "我們討論了該帶什麼。"
+          },
+          {
+            "id": "h2-mag-p2-sg020",
+            "sentence": "He learned when to release the claw.",
+            "sentence_chinese": "他學會了何時鬆開爪子。"
+          },
+          {
+            "id": "h2-mag-p2-sg021",
+            "sentence": "I wonder whom to invite.",
+            "sentence_chinese": "我在想要邀請誰。"
+          },
+          {
+            "id": "h2-mag-p2-sg022",
+            "sentence": "Where to start is the biggest question.",
+            "sentence_chinese": "最大的問題是要從哪裡開始。"
+          },
+          {
+            "id": "h2-mag-p2-sg023",
+            "sentence": "How to win remains a mystery.",
+            "sentence_chinese": "如何獲勝仍然是個謎。"
+          },
+          {
+            "id": "h2-mag-p2-sg024",
+            "sentence": "The issue is when to leave.",
+            "sentence_chinese": "問題是何時離開。"
+          },
+          {
+            "id": "h2-mag-p2-sg025",
+            "sentence": "She is thinking about what to say.",
+            "sentence_chinese": "她正在想要說什麼。"
+          },
+          {
+            "id": "h2-mag-p2-sg026",
+            "sentence": "Please explain how to sort these bottles.",
+            "sentence_chinese": "請說明如何分類這些瓶子。"
+          },
+          {
+            "id": "h2-mag-p2-sg027",
+            "sentence": "Do you know where to meet?",
+            "sentence_chinese": "你知道要在哪裡見面嗎？"
+          },
+          {
+            "id": "h2-mag-p2-sg028",
+            "sentence": "The coach explained how to stay safe.",
+            "sentence_chinese": "教練解釋如何保持安全。"
+          },
+          {
+            "id": "h2-mag-p2-sg029",
+            "sentence": "We cannot decide which toy to buy.",
+            "sentence_chinese": "我們無法決定要買哪個玩具。"
+          },
+          {
+            "id": "h2-mag-p2-sg030",
+            "sentence": "He asked how much to pay.",
+            "sentence_chinese": "他問要付多少錢。"
+          }
+        ]
+      }
+    }
+  }
+}

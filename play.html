@@ -2127,6 +2127,22 @@
         const root = ReactDOM.createRoot(document.getElementById('root'));
         root.render(<App />);
     </script>
+    <script>
+        // Only the fixed 前鎮 link uses the self-contained senior edition.
+        // Keep temporary demonstrations and other students on the standard page.
+        (() => {
+            const params = new URLSearchParams(location.search);
+            if (params.get('id') !== '前鎮' || params.has('src') || params.has('units')) return;
+            document.querySelector('script[type="text/babel"]').remove();
+            document.title = '前鎮英文練習';
+            const page = document.createElement('iframe');
+            page.title = document.title;
+            page.src = 'data/前鎮/practice.html' + location.hash;
+            page.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;background:white';
+            document.body.classList.add('loaded');
+            document.getElementById('root').replaceChildren(page);
+        })();
+    </script>
 </body>
 
 </html>

@@ -1,0 +1,5910 @@
+{
+  "units": {
+    "h2-mag-p1": {
+      "title": "傳說與巴西莓",
+      "level": 1,
+      "lesson": 1,
+      "vocab": [
+        {
+          "source": "雜誌 p.11 第 1 項",
+          "id": "h2-mag-p1-v001",
+          "ref": "11.1",
+          "sequence": 0,
+          "page": "11",
+          "star": false,
+          "examples": [
+            {
+              "en": "In the novel, the girl can see and talk to spirits.",
+              "translation": "在這本小說中，那名女孩可以看見亡靈並與其交談。",
+              "source": "雜誌 p.11 第 1 項"
+            },
+            {
+              "en": "Our team showed great spirit.",
+              "translation": "我們隊展現了高昂的士氣。",
+              "source": "AI A01"
+            }
+          ],
+          "note": "",
+          "word": "spirit",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "靈魂、鬼魂；精神、士氣",
+              "en": "In the novel, the girl can see and talk to spirits.",
+              "translation": "在這本小說中，那名女孩可以看見亡靈並與其交談。",
+              "source": "雜誌 p.11 第 1 項",
+              "additional_examples": [
+                {
+                  "zh": "精神、士氣",
+                  "en": "Our team showed great spirit.",
+                  "translation": "我們隊展現了高昂的士氣。",
+                  "source": "AI A01"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "A ghost is the |spirit| of a dead person.",
+                  "zh": "鬼魂是死者的靈魂。",
+                  "hint": "the 後接名詞，of 說明是誰的靈魂。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "spirits"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "靈魂、鬼魂；精神、士氣",
+          "sentence": "In the novel, the girl can see and talk to spirits.",
+          "sentence_chinese": "在這本小說中，那名女孩可以看見亡靈並與其交談。",
+          "patterns": [],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v001",
+              "word": "spirit",
+              "part_of_speech": "名",
+              "marked": "A ghost is the |spirit| of a dead person.",
+              "sentence": "A ghost is the spirit of a dead person.",
+              "sentence_chinese": "鬼魂是死者的靈魂。",
+              "hint": "the 後接名詞，of 說明是誰的靈魂。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.11 第 2 項",
+          "id": "h2-mag-p1-v002",
+          "ref": "11.2",
+          "sequence": 0,
+          "page": "11",
+          "star": false,
+          "examples": [
+            {
+              "en": "The baby was constantly crying during the night.",
+              "translation": "那個寶寶整晚不斷地哭泣。",
+              "source": "雜誌 p.11 第 2 項"
+            }
+          ],
+          "note": "",
+          "word": "constantly",
+          "senses": [
+            {
+              "pos": "副",
+              "zh": "不斷地",
+              "en": "The baby was constantly crying during the night.",
+              "translation": "那個寶寶整晚不斷地哭泣。",
+              "source": "雜誌 p.11 第 2 項",
+              "questions": [
+                {
+                  "en": "The tap drips |constantly|, day and night without a break.",
+                  "zh": "水龍頭日夜不停地滴水。",
+                  "hint": "修飾 drips 的頻率。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "constantly"
+            }
+          ],
+          "part_of_speech": "副",
+          "chinese": "不斷地",
+          "sentence": "The baby was constantly crying during the night.",
+          "sentence_chinese": "那個寶寶整晚不斷地哭泣。",
+          "patterns": [],
+          "answers": [
+            "副"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v002",
+              "word": "constantly",
+              "part_of_speech": "副",
+              "marked": "The tap drips |constantly|, day and night without a break.",
+              "sentence": "The tap drips constantly, day and night without a break.",
+              "sentence_chinese": "水龍頭日夜不停地滴水。",
+              "hint": "修飾 drips 的頻率。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.11 第 7 項",
+          "id": "h2-mag-p1-v003",
+          "ref": "11.7",
+          "sequence": 0,
+          "page": "11",
+          "star": true,
+          "examples": [
+            {
+              "en": "The loud noise outside was frightening.",
+              "translation": "外面的巨大聲響令人害怕。",
+              "source": "雜誌 p.11 第 7 項"
+            }
+          ],
+          "note": "",
+          "word": "frightening",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "令人害怕的",
+              "en": "The loud noise outside was frightening.",
+              "translation": "外面的巨大聲響令人害怕。",
+              "source": "雜誌 p.11 第 7 項",
+              "questions": [
+                {
+                  "en": "That movie was so |frightening| that I slept with the lights on.",
+                  "zh": "那部電影嚇得我開著燈睡覺。",
+                  "hint": "在 was 後描述電影帶給人的感受。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "frightening"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "令人害怕的",
+          "sentence": "The loud noise outside was frightening.",
+          "sentence_chinese": "外面的巨大聲響令人害怕。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f006",
+              "links": [
+                "h2-mag-p1-v003"
+              ],
+              "source": "AI A03",
+              "display": "a frightening experience",
+              "zh": "令人害怕的經歷",
+              "cue": "令人害怕的經歷",
+              "en": "It was a frightening experience.",
+              "translation": "那是一次令人害怕的經歷。",
+              "frame": "It was |.",
+              "tokens": [
+                "a",
+                "frightening",
+                "experience"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "It was a frightening experience.",
+              "example_zh": "那是一次令人害怕的經歷。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v003",
+              "word": "frightening",
+              "part_of_speech": "形",
+              "marked": "That movie was so |frightening| that I slept with the lights on.",
+              "sentence": "That movie was so frightening that I slept with the lights on.",
+              "sentence_chinese": "那部電影嚇得我開著燈睡覺。",
+              "hint": "在 was 後描述電影帶給人的感受。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.11 第 8 項",
+          "id": "h2-mag-p1-v004",
+          "ref": "11.8",
+          "sequence": 0,
+          "page": "11",
+          "star": false,
+          "examples": [
+            {
+              "en": "The study explores the effects of stress on our health.",
+              "translation": "這項研究探討壓力對健康的影響。",
+              "source": "雜誌 p.11 第 8 項"
+            }
+          ],
+          "note": "",
+          "word": "explore",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "探討",
+              "en": "The study explores the effects of stress on our health.",
+              "translation": "這項研究探討壓力對健康的影響。",
+              "source": "雜誌 p.11 第 8 項",
+              "questions": [
+                {
+                  "en": "In our report, we |explore| why students lose sleep by examining three possible causes.",
+                  "zh": "報告中我們檢視三種可能原因，探討學生睡眠不足的理由。",
+                  "hint": "主詞 we 後接動作，why 子句是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "explores"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "探討",
+          "sentence": "The study explores the effects of stress on our health.",
+          "sentence_chinese": "這項研究探討壓力對健康的影響。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f007",
+              "links": [
+                "h2-mag-p1-v004"
+              ],
+              "source": "AI A04",
+              "display": "explore the possibility of V-ing",
+              "zh": "探討做某事的可能性",
+              "cue": "我們探討了搬到國外的可能性。",
+              "en": "We explored the possibility of moving abroad.",
+              "translation": "我們探討了搬到國外的可能性。",
+              "frame": "We |.",
+              "tokens": [
+                "explored",
+                "the",
+                "possibility",
+                "of",
+                "moving",
+                "abroad"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We explored the possibility of moving abroad.",
+              "example_zh": "我們探討了搬到國外的可能性。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v004",
+              "word": "explore",
+              "part_of_speech": "動",
+              "marked": "In our report, we |explore| why students lose sleep by examining three possible causes.",
+              "sentence": "In our report, we explore why students lose sleep by examining three possible causes.",
+              "sentence_chinese": "報告中我們檢視三種可能原因，探討學生睡眠不足的理由。",
+              "hint": "主詞 we 後接動作，why 子句是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 2 項",
+          "id": "h2-mag-p1-v005",
+          "ref": "13.2",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "These stories were first passed down in oral form.",
+              "translation": "這些故事最初是以口述形式流傳下來的。",
+              "source": "雜誌 p.13 第 2 項"
+            }
+          ],
+          "note": "",
+          "word": "oral",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "口述的",
+              "en": "These stories were first passed down in oral form.",
+              "translation": "這些故事最初是以口述形式流傳下來的。",
+              "source": "雜誌 p.13 第 2 項",
+              "questions": [
+                {
+                  "en": "The exam is |oral|. You answer every question by speaking, without writing a word.",
+                  "zh": "這是口試。每題都要開口回答，一個字也不用寫。",
+                  "hint": "is 後補充說明 exam 的形式。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "oral"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "口述的",
+          "sentence": "These stories were first passed down in oral form.",
+          "sentence_chinese": "這些故事最初是以口述形式流傳下來的。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f015",
+              "links": [
+                "h2-mag-p1-v005"
+              ],
+              "source": "雜誌 p.13 第 2 項",
+              "display": "in oral form",
+              "zh": "以口述形式",
+              "cue": "這些故事最初是以口述形式流傳下來的。",
+              "en": "These stories were first passed down in oral form.",
+              "translation": "這些故事最初是以口述形式流傳下來的。",
+              "frame": "These stories were first passed down |.",
+              "tokens": [
+                "in",
+                "oral",
+                "form"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "These stories were first passed down in oral form.",
+              "example_zh": "這些故事最初是以口述形式流傳下來的。"
+            },
+            {
+              "id": "h2-mag-p1-f019",
+              "links": [
+                "h2-mag-p1-v005"
+              ],
+              "source": "AI A05",
+              "display": "an oral report",
+              "zh": "口頭報告",
+              "cue": "口頭報告",
+              "en": "I gave an oral report today.",
+              "translation": "我今天做了口頭報告。",
+              "frame": "I gave | today.",
+              "tokens": [
+                "an",
+                "oral",
+                "report"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "I gave an oral report today.",
+              "example_zh": "我今天做了口頭報告。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v005",
+              "word": "oral",
+              "part_of_speech": "形",
+              "marked": "The exam is |oral|. You answer every question by speaking, without writing a word.",
+              "sentence": "The exam is oral. You answer every question by speaking, without writing a word.",
+              "sentence_chinese": "這是口試。每題都要開口回答，一個字也不用寫。",
+              "hint": "is 後補充說明 exam 的形式。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 3 項",
+          "id": "h2-mag-p1-v006",
+          "ref": "13.3",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "The thief threatened the driver and then took his car.",
+              "translation": "那名小偷威脅司機後搶走他的車。",
+              "source": "雜誌 p.13 第 3 項"
+            }
+          ],
+          "note": "",
+          "word": "threaten",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "威脅",
+              "en": "The thief threatened the driver and then took his car.",
+              "translation": "那名小偷威脅司機後搶走他的車。",
+              "source": "雜誌 p.13 第 3 項",
+              "questions": [
+                {
+                  "en": "The robber used a knife to |threaten| the clerk into opening the safe.",
+                  "zh": "搶匪拿刀威脅店員打開保險箱。",
+                  "hint": "to 後接原形動詞並帶受詞 the clerk。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "threatened"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "威脅",
+          "sentence": "The thief threatened the driver and then took his car.",
+          "sentence_chinese": "那名小偷威脅司機後搶走他的車。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f020",
+              "links": [
+                "h2-mag-p1-v006"
+              ],
+              "source": "AI A06",
+              "display": "threaten to V",
+              "zh": "威脅要做某事",
+              "cue": "威脅要做某事",
+              "en": "He threatened to leave.",
+              "translation": "他威脅要離開。",
+              "frame": "He |.",
+              "tokens": [
+                "threatened",
+                "to",
+                "leave"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "He threatened to leave.",
+              "example_zh": "他威脅要離開。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v006",
+              "word": "threaten",
+              "part_of_speech": "動",
+              "marked": "The robber used a knife to |threaten| the clerk into opening the safe.",
+              "sentence": "The robber used a knife to threaten the clerk into opening the safe.",
+              "sentence_chinese": "搶匪拿刀威脅店員打開保險箱。",
+              "hint": "to 後接原形動詞並帶受詞 the clerk。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 4 項",
+          "id": "h2-mag-p1-v007",
+          "ref": "13.4",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "The students completed the project with their teacher’s guidance.",
+              "translation": "學生們在老師的指引下完成了這項專題。",
+              "source": "雜誌 p.13 第 4 項"
+            }
+          ],
+          "note": "",
+          "word": "guidance",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "指引",
+              "en": "The students completed the project with their teacher’s guidance.",
+              "translation": "學生們在老師的指引下完成了這項專題。",
+              "source": "雜誌 p.13 第 4 項",
+              "questions": [
+                {
+                  "en": "I needed my coach’s |guidance|, so I asked her to show me how to hold the bat.",
+                  "zh": "我需要教練指導，所以請她示範怎麼握球棒。",
+                  "hint": "所有格 coach’s 後面接事物名稱。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "guidance"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "指引",
+          "sentence": "The students completed the project with their teacher’s guidance.",
+          "sentence_chinese": "學生們在老師的指引下完成了這項專題。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f016",
+              "links": [
+                "h2-mag-p1-v007"
+              ],
+              "source": "雜誌 p.13 第 4 項",
+              "display": "with one’s guidance",
+              "zh": "在老師的指導下",
+              "cue": "學生們在老師的指引下完成了這項專題。",
+              "en": "The students completed the project with their teacher’s guidance.",
+              "translation": "學生們在老師的指引下完成了這項專題。",
+              "frame": "The students completed the project |.",
+              "tokens": [
+                "with",
+                "their",
+                "teacher’s",
+                "guidance"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "with",
+                "under",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to"
+              ],
+              "alternatives": [
+                [
+                  "under"
+                ]
+              ],
+              "grammar": false,
+              "example": "The students completed the project with their teacher’s guidance.",
+              "example_zh": "學生們在老師的指引下完成了這項專題。"
+            },
+            {
+              "id": "h2-mag-p1-f021",
+              "links": [
+                "h2-mag-p1-v007"
+              ],
+              "source": "AI A07",
+              "display": "under one’s guidance",
+              "zh": "在某人的指導下",
+              "cue": "我在她的指導下學畫畫。",
+              "en": "I learned to draw under her guidance.",
+              "translation": "我在她的指導下學畫畫。",
+              "frame": "I learned to draw |.",
+              "tokens": [
+                "under",
+                "her",
+                "guidance"
+              ],
+              "prep": [
+                0
+              ],
+              "bank": [
+                "under",
+                "with",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to"
+              ],
+              "alternatives": [
+                [
+                  "with"
+                ]
+              ],
+              "grammar": false,
+              "example": "I learned to draw under her guidance.",
+              "example_zh": "我在她的指導下學畫畫。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v007",
+              "word": "guidance",
+              "part_of_speech": "名",
+              "marked": "I needed my coach’s |guidance|, so I asked her to show me how to hold the bat.",
+              "sentence": "I needed my coach’s guidance, so I asked her to show me how to hold the bat.",
+              "sentence_chinese": "我需要教練指導，所以請她示範怎麼握球棒。",
+              "hint": "所有格 coach’s 後面接事物名稱。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 5 項",
+          "id": "h2-mag-p1-v008",
+          "ref": "13.5",
+          "sequence": 0,
+          "page": "13",
+          "star": true,
+          "examples": [
+            {
+              "en": "The greedy man wanted to keep all the money for himself.",
+              "translation": "那名貪婪的男子想要將所有的錢都留給自己。",
+              "source": "雜誌 p.13 第 5 項"
+            }
+          ],
+          "note": "",
+          "word": "greedy",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "貪婪的、貪心的",
+              "en": "The greedy man wanted to keep all the money for himself.",
+              "translation": "那名貪婪的男子想要將所有的錢都留給自己。",
+              "source": "雜誌 p.13 第 5 項",
+              "questions": [
+                {
+                  "en": "The |greedy| king wanted every coin for himself and left his people nothing.",
+                  "zh": "貪心的國王想獨吞所有金幣，什麼都沒留給人民。",
+                  "hint": "放在 king 前描述國王的特質。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "greedy"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "貪婪的、貪心的",
+          "sentence": "The greedy man wanted to keep all the money for himself.",
+          "sentence_chinese": "那名貪婪的男子想要將所有的錢都留給自己。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f022",
+              "links": [
+                "h2-mag-p1-v008"
+              ],
+              "source": "AI A08",
+              "display": "be greedy for sth",
+              "zh": "貪求某事物",
+              "cue": "國王貪求權力。",
+              "en": "The king was greedy for power.",
+              "translation": "國王貪求權力。",
+              "frame": "The king |.",
+              "tokens": [
+                "was",
+                "greedy",
+                "for",
+                "power"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "for",
+                "in",
+                "by",
+                "with",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The king was greedy for power.",
+              "example_zh": "國王貪求權力。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v008",
+              "word": "greedy",
+              "part_of_speech": "形",
+              "marked": "The |greedy| king wanted every coin for himself and left his people nothing.",
+              "sentence": "The greedy king wanted every coin for himself and left his people nothing.",
+              "sentence_chinese": "貪心的國王想獨吞所有金幣，什麼都沒留給人民。",
+              "hint": "放在 king 前描述國王的特質。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 6 項",
+          "id": "h2-mag-p1-v009",
+          "ref": "13.6",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "The player is better known by his nickname than his real name.",
+              "translation": "這名球員的綽號比本名更廣為人知。",
+              "source": "雜誌 p.13 第 6 項"
+            },
+            {
+              "en": "They nicknamed him Speedy.",
+              "translation": "他們幫他取了「飛毛腿」這個綽號。",
+              "source": "AI A09"
+            }
+          ],
+          "note": "",
+          "word": "nickname",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "綽號",
+              "en": "The player is better known by his nickname than his real name.",
+              "translation": "這名球員的綽號比本名更廣為人知。",
+              "source": "雜誌 p.13 第 6 項",
+              "questions": [
+                {
+                  "en": "My real name is Elizabeth, but my friends call me by my |nickname|, Liz.",
+                  "zh": "我的本名是伊莉莎白，但朋友叫我的暱稱莉茲。",
+                  "hint": "my 後接名詞，Liz 補充說明它的內容。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "nickname"
+            },
+            {
+              "pos": "動",
+              "zh": "替⋯⋯取綽號",
+              "en": "They nicknamed him Speedy.",
+              "translation": "他們幫他取了「飛毛腿」這個綽號。",
+              "source": "AI A09",
+              "questions": [
+                {
+                  "en": "We |nicknamed| our cat Snow.",
+                  "zh": "我們替貓取綽號叫小雪。",
+                  "hint": "主詞 We 後接過去式，our cat 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "nicknamed"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "綽號；替⋯⋯取綽號",
+          "sentence": "The player is better known by his nickname than his real name.",
+          "sentence_chinese": "這名球員的綽號比本名更廣為人知。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f017",
+              "links": [
+                "h2-mag-p1-v009"
+              ],
+              "source": "雜誌 p.13 第 6 項",
+              "display": "be known by one’s nickname",
+              "zh": "以綽號較為人熟知",
+              "cue": "這名球員的綽號比本名更廣為人知。",
+              "en": "The player is better known by his nickname than his real name.",
+              "translation": "這名球員的綽號比本名更廣為人知。",
+              "frame": "The player | than his real name.",
+              "tokens": [
+                "is",
+                "better",
+                "known",
+                "by",
+                "his",
+                "nickname"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "by",
+                "in",
+                "with",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The player is better known by his nickname than his real name.",
+              "example_zh": "這名球員的綽號比本名更廣為人知。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v009",
+              "word": "nickname",
+              "part_of_speech": "名",
+              "marked": "My real name is Elizabeth, but my friends call me by my |nickname|, Liz.",
+              "sentence": "My real name is Elizabeth, but my friends call me by my nickname, Liz.",
+              "sentence_chinese": "我的本名是伊莉莎白，但朋友叫我的暱稱莉茲。",
+              "hint": "my 後接名詞，Liz 補充說明它的內容。"
+            },
+            {
+              "id": "h2-mag-p1-v009",
+              "word": "nickname",
+              "part_of_speech": "動",
+              "marked": "We |nicknamed| our cat Snow.",
+              "sentence": "We nicknamed our cat Snow.",
+              "sentence_chinese": "我們替貓取綽號叫小雪。",
+              "hint": "主詞 We 後接過去式，our cat 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.13 第 8 項",
+          "id": "h2-mag-p1-v010",
+          "ref": "13.8",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "The book has an appealing cover.",
+              "translation": "這本書有一個吸引人的封面。",
+              "source": "雜誌 p.13 第 8 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-15",
+          "word": "appealing",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "吸引人的",
+              "en": "The book has an appealing cover.",
+              "translation": "這本書有一個吸引人的封面。",
+              "source": "雜誌 p.13 第 8 項",
+              "questions": [
+                {
+                  "en": "The job looked |appealing| because it offered high pay and short hours.",
+                  "zh": "這份工作薪水高、工時短，看來很吸引人。",
+                  "hint": "感官動詞 looked 後描述工作的性質。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "appealing"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "吸引人的",
+          "sentence": "The book has an appealing cover.",
+          "sentence_chinese": "這本書有一個吸引人的封面。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f023",
+              "links": [
+                "h2-mag-p1-v010"
+              ],
+              "source": "AI A10",
+              "display": "be appealing to sb",
+              "zh": "對某人有吸引力",
+              "cue": "這個遊戲對孩子很有吸引力。",
+              "en": "The game is appealing to kids.",
+              "translation": "這個遊戲對孩子很有吸引力。",
+              "frame": "The game |.",
+              "tokens": [
+                "is",
+                "appealing",
+                "to",
+                "kids"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "for",
+                "in",
+                "by",
+                "with",
+                "of",
+                "on"
+              ],
+              "alternatives": [
+                [
+                  "for"
+                ]
+              ],
+              "grammar": false,
+              "example": "The game is appealing to kids.",
+              "example_zh": "這個遊戲對孩子很有吸引力。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v010",
+              "word": "appealing",
+              "part_of_speech": "形",
+              "marked": "The job looked |appealing| because it offered high pay and short hours.",
+              "sentence": "The job looked appealing because it offered high pay and short hours.",
+              "sentence_chinese": "這份工作薪水高、工時短，看來很吸引人。",
+              "hint": "感官動詞 looked 後描述工作的性質。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 1 項",
+          "id": "h2-mag-p1-v011",
+          "ref": "21.1",
+          "sequence": 1,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "This bird is native to Australia.",
+              "translation": "這隻鳥原產於澳洲。",
+              "source": "雜誌 p.21 第 1 項"
+            },
+            {
+              "en": "She is a native of Tainan.",
+              "translation": "她是臺南人。",
+              "source": "AI A11"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-0",
+          "word": "native",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "本土的、原產的",
+              "en": "This bird is native to Australia.",
+              "translation": "這隻鳥原產於澳洲。",
+              "source": "雜誌 p.21 第 1 項",
+              "questions": [
+                {
+                  "en": "This frog is |native| to Taiwan and lives nowhere else in the wild.",
+                  "zh": "這種蛙原產於臺灣，野外其他地方都沒有。",
+                  "hint": "is 後說明青蛙與產地的關係。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "native"
+            },
+            {
+              "pos": "名",
+              "zh": "當地人、出生於某地的人",
+              "en": "She is a native of Tainan.",
+              "translation": "她是臺南人。",
+              "source": "AI A11",
+              "questions": [
+                {
+                  "en": "My uncle is a |native| of Kaohsiung.",
+                  "zh": "我叔叔是高雄人。",
+                  "hint": "a 後表示某地出生的人。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "native"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "本土的、原產的；當地人、出生於某地的人",
+          "sentence": "This bird is native to Australia.",
+          "sentence_chinese": "這隻鳥原產於澳洲。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f029",
+              "links": [
+                "h2-mag-p1-v011"
+              ],
+              "source": "AI A12",
+              "display": "a native of + 地方",
+              "zh": "某地出生的人",
+              "cue": "他是臺北人。",
+              "en": "He is a native of Taipei.",
+              "translation": "他是臺北人。",
+              "frame": "He is |.",
+              "tokens": [
+                "a",
+                "native",
+                "of",
+                "Taipei"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "He is a native of Taipei.",
+              "example_zh": "他是臺北人。"
+            }
+          ],
+          "answers": [
+            "形",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v011",
+              "word": "native",
+              "part_of_speech": "形",
+              "marked": "This frog is |native| to Taiwan and lives nowhere else in the wild.",
+              "sentence": "This frog is native to Taiwan and lives nowhere else in the wild.",
+              "sentence_chinese": "這種蛙原產於臺灣，野外其他地方都沒有。",
+              "hint": "is 後說明青蛙與產地的關係。"
+            },
+            {
+              "id": "h2-mag-p1-v011",
+              "word": "native",
+              "part_of_speech": "名",
+              "marked": "My uncle is a |native| of Kaohsiung.",
+              "sentence": "My uncle is a native of Kaohsiung.",
+              "sentence_chinese": "我叔叔是高雄人。",
+              "hint": "a 後表示某地出生的人。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 2 項",
+          "id": "h2-mag-p1-v012",
+          "ref": "21.2",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "We tried several kinds of tropical fruit on the island.",
+              "translation": "我們在島上品嚐了好幾種熱帶水果。",
+              "source": "雜誌 p.21 第 2 項"
+            }
+          ],
+          "note": "",
+          "word": "tropical",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "熱帶的",
+              "en": "We tried several kinds of tropical fruit on the island.",
+              "translation": "我們在島上品嚐了好幾種熱帶水果。",
+              "source": "雜誌 p.21 第 2 項",
+              "questions": [
+                {
+                  "en": "The island has a |tropical| climate, with heat and heavy rain all year near the equator.",
+                  "zh": "島嶼靠近赤道，全年炎熱多雨，屬於熱帶氣候。",
+                  "hint": "修飾後方的 climate。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "tropical"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "熱帶的",
+          "sentence": "We tried several kinds of tropical fruit on the island.",
+          "sentence_chinese": "我們在島上品嚐了好幾種熱帶水果。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f025",
+              "links": [
+                "h2-mag-p1-v012"
+              ],
+              "source": "雜誌 p.21 第 2 項",
+              "display": "tropical fruit",
+              "zh": "熱帶水果",
+              "cue": "熱帶水果",
+              "en": "We tried several kinds of tropical fruit on the island.",
+              "translation": "我們在島上品嚐了好幾種熱帶水果。",
+              "frame": "We tried several kinds of | on the island.",
+              "tokens": [
+                "tropical",
+                "fruit"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "We tried several kinds of tropical fruit on the island.",
+              "example_zh": "我們在島上品嚐了好幾種熱帶水果。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v012",
+              "word": "tropical",
+              "part_of_speech": "形",
+              "marked": "The island has a |tropical| climate, with heat and heavy rain all year near the equator.",
+              "sentence": "The island has a tropical climate, with heat and heavy rain all year near the equator.",
+              "sentence_chinese": "島嶼靠近赤道，全年炎熱多雨，屬於熱帶氣候。",
+              "hint": "修飾後方的 climate。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 3 項",
+          "id": "h2-mag-p1-v013",
+          "ref": "21.3",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "Many farmers harvest rice twice a year.",
+              "translation": "許多農夫每年採收兩次稻子。",
+              "source": "雜誌 p.21 第 3 項"
+            },
+            {
+              "en": "We had a good harvest this year.",
+              "translation": "我們今年有好收成。",
+              "source": "AI A13"
+            }
+          ],
+          "note": "",
+          "word": "harvest",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "採收、採集",
+              "en": "Many farmers harvest rice twice a year.",
+              "translation": "許多農夫每年採收兩次稻子。",
+              "source": "雜誌 p.21 第 3 項",
+              "questions": [
+                {
+                  "en": "When the rice is ripe, farmers |harvest| it with a machine that cuts the stalks.",
+                  "zh": "稻米成熟時，農人用割稻機收割。",
+                  "hint": "主詞 farmers 後的動作，it 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "harvest"
+            },
+            {
+              "pos": "名",
+              "zh": "收成、收穫",
+              "en": "We had a good harvest this year.",
+              "translation": "我們今年有好收成。",
+              "source": "AI A13",
+              "questions": [
+                {
+                  "en": "The apple |harvest| was good this year.",
+                  "zh": "今年蘋果收成很好。",
+                  "hint": "在 was 前作主詞，apple 說明是哪種作物。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "harvest"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "採收、採集；收成、收穫",
+          "sentence": "Many farmers harvest rice twice a year.",
+          "sentence_chinese": "許多農夫每年採收兩次稻子。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f026",
+              "links": [
+                "h2-mag-p1-v013"
+              ],
+              "source": "雜誌 p.21 第 3 項",
+              "display": "harvest rice",
+              "zh": "收割稻米",
+              "cue": "收割稻米",
+              "en": "Many farmers harvest rice twice a year.",
+              "translation": "許多農夫每年採收兩次稻子。",
+              "frame": "Many farmers | twice a year.",
+              "tokens": [
+                "harvest",
+                "rice"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Many farmers harvest rice twice a year.",
+              "example_zh": "許多農夫每年採收兩次稻子。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v013",
+              "word": "harvest",
+              "part_of_speech": "動",
+              "marked": "When the rice is ripe, farmers |harvest| it with a machine that cuts the stalks.",
+              "sentence": "When the rice is ripe, farmers harvest it with a machine that cuts the stalks.",
+              "sentence_chinese": "稻米成熟時，農人用割稻機收割。",
+              "hint": "主詞 farmers 後的動作，it 是受詞。"
+            },
+            {
+              "id": "h2-mag-p1-v013",
+              "word": "harvest",
+              "part_of_speech": "名",
+              "marked": "The apple |harvest| was good this year.",
+              "sentence": "The apple harvest was good this year.",
+              "sentence_chinese": "今年蘋果收成很好。",
+              "hint": "在 was 前作主詞，apple 說明是哪種作物。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 4 項",
+          "id": "h2-mag-p1-v014",
+          "ref": "21.4",
+          "sequence": 0,
+          "page": "21",
+          "star": true,
+          "examples": [
+            {
+              "en": "The plant’s leaves are slender and have smooth edges.",
+              "translation": "這株植物的葉子細長且邊緣平滑。",
+              "source": "雜誌 p.21 第 4 項"
+            }
+          ],
+          "note": "",
+          "word": "slender",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "細長的",
+              "en": "The plant’s leaves are slender and have smooth edges.",
+              "translation": "這株植物的葉子細長且邊緣平滑。",
+              "source": "雜誌 p.21 第 4 項",
+              "questions": [
+                {
+                  "en": "The tree has a |slender| trunk, so narrow that I can wrap one hand around it.",
+                  "zh": "這棵樹的樹幹很細，一隻手就能握住。",
+                  "hint": "放在 trunk 前描述粗細。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "slender"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "細長的",
+          "sentence": "The plant’s leaves are slender and have smooth edges.",
+          "sentence_chinese": "這株植物的葉子細長且邊緣平滑。",
+          "patterns": [],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v014",
+              "word": "slender",
+              "part_of_speech": "形",
+              "marked": "The tree has a |slender| trunk, so narrow that I can wrap one hand around it.",
+              "sentence": "The tree has a slender trunk, so narrow that I can wrap one hand around it.",
+              "sentence_chinese": "這棵樹的樹幹很細，一隻手就能握住。",
+              "hint": "放在 trunk 前描述粗細。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 5 項",
+          "id": "h2-mag-p1-v015",
+          "ref": "21.5",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "Food spoils easily in summer.",
+              "translation": "食物在夏天容易壞掉。",
+              "source": "雜誌 p.21 第 5 項"
+            },
+            {
+              "en": "Don’t spoil the surprise.",
+              "translation": "別破壞這個驚喜。",
+              "source": "AI A14"
+            }
+          ],
+          "note": "",
+          "word": "spoil",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "（食物）變壞、腐敗；寵壞、破壞興致",
+              "en": "Food spoils easily in summer.",
+              "translation": "食物在夏天容易壞掉。",
+              "source": "雜誌 p.21 第 5 項",
+              "additional_examples": [
+                {
+                  "zh": "寵壞、破壞興致",
+                  "en": "Don’t spoil the surprise.",
+                  "translation": "別破壞這個驚喜。",
+                  "source": "AI A14"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "Keep the fish cold or it will |spoil| and smell bad.",
+                  "zh": "魚要冷藏，否則會腐敗發臭。",
+                  "hint": "will 後使用原形動詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "spoils"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "（食物）變壞、腐敗；寵壞、破壞興致",
+          "sentence": "Food spoils easily in summer.",
+          "sentence_chinese": "食物在夏天容易壞掉。",
+          "patterns": [],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v015",
+              "word": "spoil",
+              "part_of_speech": "動",
+              "marked": "Keep the fish cold or it will |spoil| and smell bad.",
+              "sentence": "Keep the fish cold or it will spoil and smell bad.",
+              "sentence_chinese": "魚要冷藏，否則會腐敗發臭。",
+              "hint": "will 後使用原形動詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 6 項",
+          "id": "h2-mag-p1-v016",
+          "ref": "21.6",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "The cold weather froze the lake.",
+              "translation": "寒冷的天氣使湖水結冰了。",
+              "source": "雜誌 p.21 第 6 項"
+            },
+            {
+              "en": "I froze when I heard the noise.",
+              "translation": "我聽到聲響時嚇得僵住了。",
+              "source": "AI A15"
+            }
+          ],
+          "note": "",
+          "word": "freeze",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "使結冰；結冰、嚇得僵住",
+              "en": "The cold weather froze the lake.",
+              "translation": "寒冷的天氣使湖水結冰了。",
+              "source": "雜誌 p.21 第 6 項",
+              "additional_examples": [
+                {
+                  "zh": "結冰、嚇得僵住",
+                  "en": "I froze when I heard the noise.",
+                  "translation": "我聽到聲響時嚇得僵住了。",
+                  "source": "AI A15"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "The extreme cold can |freeze| water, turning it into solid ice.",
+                  "zh": "嚴寒能讓水結成固態的冰。",
+                  "hint": "can 後接原形，water 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "froze"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "使結冰；結冰、嚇得僵住",
+          "sentence": "The cold weather froze the lake.",
+          "sentence_chinese": "寒冷的天氣使湖水結冰了。",
+          "patterns": [],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v016",
+              "word": "freeze",
+              "part_of_speech": "動",
+              "marked": "The extreme cold can |freeze| water, turning it into solid ice.",
+              "sentence": "The extreme cold can freeze water, turning it into solid ice.",
+              "sentence_chinese": "嚴寒能讓水結成固態的冰。",
+              "hint": "can 後接原形，water 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.21 第 7 項",
+          "id": "h2-mag-p1-v017",
+          "ref": "21.7",
+          "sequence": 0,
+          "page": "21",
+          "star": true,
+          "examples": [
+            {
+              "en": "Healthy food helps repair damaged cells inside the body.",
+              "translation": "健康的食物有助於修復體內受損的細胞。",
+              "source": "雜誌 p.21 第 7 項"
+            },
+            {
+              "en": "The prisoner was alone in his cell.",
+              "translation": "這名囚犯獨自在牢房裡。",
+              "source": "AI A16"
+            }
+          ],
+          "note": "",
+          "word": "cell",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "細胞；牢房",
+              "en": "Healthy food helps repair damaged cells inside the body.",
+              "translation": "健康的食物有助於修復體內受損的細胞。",
+              "source": "雜誌 p.21 第 7 項",
+              "additional_examples": [
+                {
+                  "zh": "牢房",
+                  "en": "The prisoner was alone in his cell.",
+                  "translation": "這名囚犯獨自在牢房裡。",
+                  "source": "AI A16"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "Under a microscope, we saw a single |cell| divide into two identical living units.",
+                  "zh": "我們在顯微鏡下看到一個細胞分裂成兩個相同的生命單位。",
+                  "hint": "a single 後接單數名詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "cells"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "細胞；牢房",
+          "sentence": "Healthy food helps repair damaged cells inside the body.",
+          "sentence_chinese": "健康的食物有助於修復體內受損的細胞。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f027",
+              "links": [
+                "h2-mag-p1-v017"
+              ],
+              "source": "雜誌 p.21 第 7 項",
+              "display": "damaged cells",
+              "zh": "受損的細胞",
+              "cue": "受損的細胞",
+              "en": "Healthy food helps repair damaged cells inside the body.",
+              "translation": "健康的食物有助於修復體內受損的細胞。",
+              "frame": "Healthy food helps repair | inside the body.",
+              "tokens": [
+                "damaged",
+                "cells"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Healthy food helps repair damaged cells inside the body.",
+              "example_zh": "健康的食物有助於修復體內受損的細胞。"
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v017",
+              "word": "cell",
+              "part_of_speech": "名",
+              "marked": "Under a microscope, we saw a single |cell| divide into two identical living units.",
+              "sentence": "Under a microscope, we saw a single cell divide into two identical living units.",
+              "sentence_chinese": "我們在顯微鏡下看到一個細胞分裂成兩個相同的生命單位。",
+              "hint": "a single 後接單數名詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 1 項",
+          "id": "h2-mag-p1-v018",
+          "ref": "23.1",
+          "sequence": 0,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "Tom likes to wear colorful clothes.",
+              "translation": "湯姆喜歡穿色彩繽紛的衣服。",
+              "source": "雜誌 p.23 第 1 項"
+            }
+          ],
+          "note": "",
+          "word": "colorful",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "色彩繽紛的、顏色鮮豔的",
+              "en": "Tom likes to wear colorful clothes.",
+              "translation": "湯姆喜歡穿色彩繽紛的衣服。",
+              "source": "雜誌 p.23 第 1 項",
+              "questions": [
+                {
+                  "en": "The flags were |colorful|, with bright red, yellow, green and blue stripes.",
+                  "zh": "旗子有鮮紅、黃、綠、藍的條紋，色彩繽紛。",
+                  "hint": "were 後補充旗子的外觀。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "colorful"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "色彩繽紛的、顏色鮮豔的",
+          "sentence": "Tom likes to wear colorful clothes.",
+          "sentence_chinese": "湯姆喜歡穿色彩繽紛的衣服。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f030",
+              "links": [
+                "h2-mag-p1-v018"
+              ],
+              "source": "雜誌 p.23 第 1 項",
+              "display": "colorful clothes",
+              "zh": "色彩繽紛的衣服",
+              "cue": "色彩繽紛的衣服",
+              "en": "Tom likes to wear colorful clothes.",
+              "translation": "湯姆喜歡穿色彩繽紛的衣服。",
+              "frame": "Tom likes to wear |.",
+              "tokens": [
+                "colorful",
+                "clothes"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Tom likes to wear colorful clothes.",
+              "example_zh": "湯姆喜歡穿色彩繽紛的衣服。"
+            }
+          ],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v018",
+              "word": "colorful",
+              "part_of_speech": "形",
+              "marked": "The flags were |colorful|, with bright red, yellow, green and blue stripes.",
+              "sentence": "The flags were colorful, with bright red, yellow, green and blue stripes.",
+              "sentence_chinese": "旗子有鮮紅、黃、綠、藍的條紋，色彩繽紛。",
+              "hint": "were 後補充旗子的外觀。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 2 項",
+          "id": "h2-mag-p1-v019",
+          "ref": "23.2",
+          "sequence": 0,
+          "page": "23",
+          "star": false,
+          "examples": [
+            {
+              "en": "Lily snapped lots of pictures with her friends during the trip.",
+              "translation": "莉莉在旅行的時候和朋友們拍很多照片。",
+              "source": "雜誌 p.23 第 2 項"
+            },
+            {
+              "en": "I heard a loud snap.",
+              "translation": "我聽到很響的喀嚓聲。",
+              "source": "AI A17"
+            }
+          ],
+          "note": "",
+          "word": "snap",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "拍攝（照片）",
+              "en": "Lily snapped lots of pictures with her friends during the trip.",
+              "translation": "莉莉在旅行的時候和朋友們拍很多照片。",
+              "source": "雜誌 p.23 第 2 項",
+              "questions": [
+                {
+                  "en": "May I use your camera to |snap| a photo of the waterfall?",
+                  "zh": "我可以用你的相機拍張瀑布照嗎？",
+                  "hint": "to 後接原形，a photo 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "snapped"
+            },
+            {
+              "pos": "名",
+              "zh": "喀嚓聲、啪的一聲",
+              "en": "I heard a loud snap.",
+              "translation": "我聽到很響的喀嚓聲。",
+              "source": "AI A17",
+              "questions": [
+                {
+                  "en": "The branch broke with a loud |snap|.",
+                  "zh": "樹枝啪的一聲斷了。",
+                  "hint": "a loud 後接聲音的名稱。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "snap"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "拍攝（照片）；喀嚓聲、啪的一聲",
+          "sentence": "Lily snapped lots of pictures with her friends during the trip.",
+          "sentence_chinese": "莉莉在旅行的時候和朋友們拍很多照片。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f031",
+              "links": [
+                "h2-mag-p1-v019"
+              ],
+              "source": "雜誌 p.23 第 2 項",
+              "display": "snap a picture",
+              "zh": "拍了很多照片",
+              "cue": "拍了很多照片",
+              "en": "Lily snapped lots of pictures with her friends during the trip.",
+              "translation": "莉莉在旅行的時候和朋友們拍很多照片。",
+              "frame": "Lily | with her friends during the trip.",
+              "tokens": [
+                "snapped",
+                "lots",
+                "of",
+                "pictures"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Lily snapped lots of pictures with her friends during the trip.",
+              "example_zh": "莉莉在旅行的時候和朋友們拍很多照片。"
+            }
+          ],
+          "answers": [
+            "動",
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v019",
+              "word": "snap",
+              "part_of_speech": "動",
+              "marked": "May I use your camera to |snap| a photo of the waterfall?",
+              "sentence": "May I use your camera to snap a photo of the waterfall?",
+              "sentence_chinese": "我可以用你的相機拍張瀑布照嗎？",
+              "hint": "to 後接原形，a photo 是受詞。"
+            },
+            {
+              "id": "h2-mag-p1-v019",
+              "word": "snap",
+              "part_of_speech": "名",
+              "marked": "The branch broke with a loud |snap|.",
+              "sentence": "The branch broke with a loud snap.",
+              "sentence_chinese": "樹枝啪的一聲斷了。",
+              "hint": "a loud 後接聲音的名稱。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 3 項",
+          "id": "h2-mag-p1-v020",
+          "ref": "23.3",
+          "sequence": 0,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "Ella wore a fancy dress to the party.",
+              "translation": "艾拉穿著一件華麗的洋裝參加派對。",
+              "source": "雜誌 p.23 第 3 項"
+            },
+            {
+              "en": "Do you fancy a walk?",
+              "translation": "你想散步嗎？",
+              "source": "AI A18"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-15",
+          "word": "fancy",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "華麗的、花俏的",
+              "en": "Ella wore a fancy dress to the party.",
+              "translation": "艾拉穿著一件華麗的洋裝參加派對。",
+              "source": "雜誌 p.23 第 3 項",
+              "questions": [
+                {
+                  "en": "She wore a |fancy| gown covered in gold and diamonds to the royal ball.",
+                  "zh": "她穿著鑲滿黃金和鑽石的華麗禮服參加宮廷舞會。",
+                  "hint": "放在 gown 前修飾禮服。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "fancy"
+            },
+            {
+              "pos": "動",
+              "zh": "想要、想做（常見於英式英文）",
+              "en": "Do you fancy a walk?",
+              "translation": "你想散步嗎？",
+              "source": "AI A18",
+              "questions": [
+                {
+                  "en": "Do you |fancy| some tea?",
+                  "zh": "你想喝點茶嗎？",
+                  "hint": "疑問句中 Do 搭配原形，some tea 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "fancy"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "華麗的、花俏的；想要、想做（常見於英式英文）",
+          "sentence": "Ella wore a fancy dress to the party.",
+          "sentence_chinese": "艾拉穿著一件華麗的洋裝參加派對。",
+          "patterns": [],
+          "answers": [
+            "形",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v020",
+              "word": "fancy",
+              "part_of_speech": "形",
+              "marked": "She wore a |fancy| gown covered in gold and diamonds to the royal ball.",
+              "sentence": "She wore a fancy gown covered in gold and diamonds to the royal ball.",
+              "sentence_chinese": "她穿著鑲滿黃金和鑽石的華麗禮服參加宮廷舞會。",
+              "hint": "放在 gown 前修飾禮服。"
+            },
+            {
+              "id": "h2-mag-p1-v020",
+              "word": "fancy",
+              "part_of_speech": "動",
+              "marked": "Do you |fancy| some tea?",
+              "sentence": "Do you fancy some tea?",
+              "sentence_chinese": "你想喝點茶嗎？",
+              "hint": "疑問句中 Do 搭配原形，some tea 是受詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 4 項",
+          "id": "h2-mag-p1-v021",
+          "ref": "23.4",
+          "sequence": 0,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "The soup became thick after cooking for an hour.",
+              "translation": "這鍋湯煮了一小時後變得很濃稠。",
+              "source": "雜誌 p.23 第 4 項"
+            },
+            {
+              "en": "He wore a thick coat.",
+              "translation": "他穿了一件厚外套。",
+              "source": "AI A19"
+            }
+          ],
+          "note": "",
+          "word": "thick",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "（液體）稠的、濃的；厚的",
+              "en": "The soup became thick after cooking for an hour.",
+              "translation": "這鍋湯煮了一小時後變得很濃稠。",
+              "source": "雜誌 p.23 第 4 項",
+              "additional_examples": [
+                {
+                  "zh": "厚的",
+                  "en": "He wore a thick coat.",
+                  "translation": "他穿了一件厚外套。",
+                  "source": "AI A19"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "The sauce was so |thick| that it barely flowed off the spoon.",
+                  "zh": "醬汁濃稠得幾乎無法從湯匙上流下來。",
+                  "hint": "was 後由 so 加強程度。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "thick"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "（液體）稠的、濃的；厚的",
+          "sentence": "The soup became thick after cooking for an hour.",
+          "sentence_chinese": "這鍋湯煮了一小時後變得很濃稠。",
+          "patterns": [],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v021",
+              "word": "thick",
+              "part_of_speech": "形",
+              "marked": "The sauce was so |thick| that it barely flowed off the spoon.",
+              "sentence": "The sauce was so thick that it barely flowed off the spoon.",
+              "sentence_chinese": "醬汁濃稠得幾乎無法從湯匙上流下來。",
+              "hint": "was 後由 so 加強程度。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 4 項",
+          "id": "h2-mag-p1-v022",
+          "ref": "23.4",
+          "sequence": 1,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "The paint became thin because Kevin added too much water.",
+              "translation": "顏料因為凱文加入太多水而變稀了。",
+              "source": "雜誌 p.23 第 4 項"
+            },
+            {
+              "en": "The ice is too thin.",
+              "translation": "冰層太薄了。",
+              "source": "AI A20"
+            }
+          ],
+          "note": "",
+          "word": "thin",
+          "senses": [
+            {
+              "pos": "形",
+              "zh": "（液體）稀的；薄的、瘦的",
+              "en": "The paint became thin because Kevin added too much water.",
+              "translation": "顏料因為凱文加入太多水而變稀了。",
+              "source": "雜誌 p.23 第 4 項",
+              "additional_examples": [
+                {
+                  "zh": "薄的、瘦的",
+                  "en": "The ice is too thin.",
+                  "translation": "冰層太薄了。",
+                  "source": "AI A20"
+                }
+              ],
+              "questions": [
+                {
+                  "en": "Too much water made the paint so |thin| that it ran down the wall like water.",
+                  "zh": "加太多水讓油漆稀得像水一樣沿牆面流下。",
+                  "hint": "說明受詞 the paint 變成什麼狀態。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "thin"
+            }
+          ],
+          "part_of_speech": "形",
+          "chinese": "（液體）稀的；薄的、瘦的",
+          "sentence": "The paint became thin because Kevin added too much water.",
+          "sentence_chinese": "顏料因為凱文加入太多水而變稀了。",
+          "patterns": [],
+          "answers": [
+            "形"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v022",
+              "word": "thin",
+              "part_of_speech": "形",
+              "marked": "Too much water made the paint so |thin| that it ran down the wall like water.",
+              "sentence": "Too much water made the paint so thin that it ran down the wall like water.",
+              "sentence_chinese": "加太多水讓油漆稀得像水一樣沿牆面流下。",
+              "hint": "說明受詞 the paint 變成什麼狀態。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 5 項",
+          "id": "h2-mag-p1-v023",
+          "ref": "23.5",
+          "sequence": 1,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "The drink is a mixture of orange juice and green tea.",
+              "translation": "這杯飲料是柳橙汁和綠茶的混合物。",
+              "source": "雜誌 p.23 第 5 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-14",
+          "word": "mixture",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "混合（物）",
+              "en": "The drink is a mixture of orange juice and green tea.",
+              "translation": "這杯飲料是柳橙汁和綠茶的混合物。",
+              "source": "雜誌 p.23 第 5 項",
+              "questions": [
+                {
+                  "en": "Stir red and blue paint together. The resulting |mixture| is purple.",
+                  "zh": "把紅色與藍色顏料攪在一起，混合物是紫色的。",
+                  "hint": "整個 The resulting … 是 is 的主詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "mixture"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "混合（物）",
+          "sentence": "The drink is a mixture of orange juice and green tea.",
+          "sentence_chinese": "這杯飲料是柳橙汁和綠茶的混合物。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f033",
+              "links": [
+                "h2-mag-p1-v023"
+              ],
+              "source": "雜誌 p.23 第 5 項",
+              "display": "a mixture of A and B",
+              "zh": "柳橙汁和綠茶的混合飲料",
+              "cue": "這杯飲料是柳橙汁和綠茶的混合物。",
+              "en": "The drink is a mixture of orange juice and green tea.",
+              "translation": "這杯飲料是柳橙汁和綠茶的混合物。",
+              "frame": "The drink is |.",
+              "tokens": [
+                "a",
+                "mixture",
+                "of",
+                "orange",
+                "juice",
+                "and",
+                "green",
+                "tea"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The drink is a mixture of orange juice and green tea.",
+              "example_zh": "這杯飲料是柳橙汁和綠茶的混合物。",
+              "orders": [
+                [
+                  "a",
+                  "mixture",
+                  "of",
+                  "green",
+                  "tea",
+                  "and",
+                  "orange",
+                  "juice"
+                ]
+              ]
+            }
+          ],
+          "answers": [
+            "名"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v023",
+              "word": "mixture",
+              "part_of_speech": "名",
+              "marked": "Stir red and blue paint together. The resulting |mixture| is purple.",
+              "sentence": "Stir red and blue paint together. The resulting mixture is purple.",
+              "sentence_chinese": "把紅色與藍色顏料攪在一起，混合物是紫色的。",
+              "hint": "整個 The resulting … 是 is 的主詞。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 6 項",
+          "id": "h2-mag-p1-v024",
+          "ref": "23.6",
+          "sequence": 0,
+          "page": "23",
+          "star": false,
+          "examples": [
+            {
+              "en": "Rick poured the milk into a cup.",
+              "translation": "瑞克將牛奶倒入杯中。",
+              "source": "雜誌 p.23 第 6 項"
+            }
+          ],
+          "note": "",
+          "word": "pour",
+          "senses": [
+            {
+              "pos": "動",
+              "zh": "倒（液體）",
+              "en": "Rick poured the milk into a cup.",
+              "translation": "瑞克將牛奶倒入杯中。",
+              "source": "雜誌 p.23 第 6 項",
+              "questions": [
+                {
+                  "en": "Tilt the bottle slowly to |pour| the juice into my glass without spilling it.",
+                  "zh": "慢慢傾斜瓶子，把果汁倒進我的玻璃杯，不要灑出來。",
+                  "hint": "to 後的動作帶受詞 the juice。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "poured"
+            }
+          ],
+          "part_of_speech": "動",
+          "chinese": "倒（液體）",
+          "sentence": "Rick poured the milk into a cup.",
+          "sentence_chinese": "瑞克將牛奶倒入杯中。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f034",
+              "links": [
+                "h2-mag-p1-v024"
+              ],
+              "source": "雜誌 p.23 第 6 項",
+              "display": "pour A into B",
+              "zh": "把牛奶倒入杯子裡",
+              "cue": "瑞克將牛奶倒入杯中。",
+              "en": "Rick poured the milk into a cup.",
+              "translation": "瑞克將牛奶倒入杯中。",
+              "frame": "Rick |.",
+              "tokens": [
+                "poured",
+                "the",
+                "milk",
+                "into",
+                "a",
+                "cup"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "into",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "to"
+              ],
+              "alternatives": [
+                [
+                  "in"
+                ]
+              ],
+              "grammar": false,
+              "example": "Rick poured the milk into a cup.",
+              "example_zh": "瑞克將牛奶倒入杯中。"
+            },
+            {
+              "id": "h2-mag-p1-f037",
+              "links": [
+                "h2-mag-p1-v024"
+              ],
+              "source": "AI A21",
+              "display": "pour A over B",
+              "zh": "把 A 淋在 B 上",
+              "cue": "把牛奶淋在穀片上。",
+              "en": "Pour the milk over the cereal.",
+              "translation": "把牛奶淋在穀片上。",
+              "frame": "|.",
+              "tokens": [
+                "Pour",
+                "the",
+                "milk",
+                "over",
+                "the",
+                "cereal"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "over",
+                "on",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of"
+              ],
+              "alternatives": [
+                [
+                  "on"
+                ]
+              ],
+              "grammar": false,
+              "example": "Pour the milk over the cereal.",
+              "example_zh": "把牛奶淋在穀片上。"
+            }
+          ],
+          "answers": [
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v024",
+              "word": "pour",
+              "part_of_speech": "動",
+              "marked": "Tilt the bottle slowly to |pour| the juice into my glass without spilling it.",
+              "sentence": "Tilt the bottle slowly to pour the juice into my glass without spilling it.",
+              "sentence_chinese": "慢慢傾斜瓶子，把果汁倒進我的玻璃杯，不要灑出來。",
+              "hint": "to 後的動作帶受詞 the juice。"
+            }
+          ]
+        },
+        {
+          "source": "雜誌 p.23 第 8 項",
+          "id": "h2-mag-p1-v025",
+          "ref": "23.8",
+          "sequence": 0,
+          "page": "23",
+          "star": false,
+          "examples": [
+            {
+              "en": "This shop offers 20 different flavors of ice cream.",
+              "translation": "這家店提供二十種不同口味的冰淇淋。",
+              "source": "雜誌 p.23 第 8 項"
+            },
+            {
+              "en": "We flavored the soup with herbs.",
+              "translation": "我們用香草替湯調味。",
+              "source": "AI A22"
+            }
+          ],
+          "note": "",
+          "word": "flavor",
+          "senses": [
+            {
+              "pos": "名",
+              "zh": "（食物的）風味、味道",
+              "en": "This shop offers 20 different flavors of ice cream.",
+              "translation": "這家店提供二十種不同口味的冰淇淋。",
+              "source": "雜誌 p.23 第 8 項",
+              "questions": [
+                {
+                  "en": "I could taste the strong lemon |flavor| even with my eyes closed.",
+                  "zh": "就算閉著眼睛，我也能嚐到濃郁的檸檬味。",
+                  "hint": "lemon 修飾後面的名詞，整組作 taste 的受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "flavors"
+            },
+            {
+              "pos": "動",
+              "zh": "給⋯⋯調味",
+              "en": "We flavored the soup with herbs.",
+              "translation": "我們用香草替湯調味。",
+              "source": "AI A22",
+              "questions": [
+                {
+                  "en": "We |flavor| the milk with vanilla.",
+                  "zh": "我們用香草替牛奶調味。",
+                  "hint": "在 We 後表示動作，the milk 是受詞。",
+                  "source": "AI 句中練習"
+                }
+              ],
+              "target": "flavored"
+            }
+          ],
+          "part_of_speech": "名",
+          "chinese": "（食物的）風味、味道；給⋯⋯調味",
+          "sentence": "This shop offers 20 different flavors of ice cream.",
+          "sentence_chinese": "這家店提供二十種不同口味的冰淇淋。",
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f036",
+              "links": [
+                "h2-mag-p1-v025"
+              ],
+              "source": "雜誌 p.23 第 8 項",
+              "display": "different flavors of ...",
+              "zh": "不同口味的冰淇淋",
+              "cue": "這家店提供二十種不同口味的冰淇淋。",
+              "en": "This shop offers 20 different flavors of ice cream.",
+              "translation": "這家店提供二十種不同口味的冰淇淋。",
+              "frame": "This shop offers 20 |.",
+              "tokens": [
+                "different",
+                "flavors",
+                "of",
+                "ice",
+                "cream"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "of",
+                "in",
+                "by",
+                "with",
+                "for",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "This shop offers 20 different flavors of ice cream.",
+              "example_zh": "這家店提供二十種不同口味的冰淇淋。"
+            }
+          ],
+          "answers": [
+            "名",
+            "動"
+          ],
+          "context": [
+            {
+              "id": "h2-mag-p1-v025",
+              "word": "flavor",
+              "part_of_speech": "名",
+              "marked": "I could taste the strong lemon |flavor| even with my eyes closed.",
+              "sentence": "I could taste the strong lemon flavor even with my eyes closed.",
+              "sentence_chinese": "就算閉著眼睛，我也能嚐到濃郁的檸檬味。",
+              "hint": "lemon 修飾後面的名詞，整組作 taste 的受詞。"
+            },
+            {
+              "id": "h2-mag-p1-v025",
+              "word": "flavor",
+              "part_of_speech": "動",
+              "marked": "We |flavor| the milk with vanilla.",
+              "sentence": "We flavor the milk with vanilla.",
+              "sentence_chinese": "我們用香草替牛奶調味。",
+              "hint": "在 We 後表示動作，the milk 是受詞。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "source": "雜誌 p.11 第 3 項",
+          "id": "h2-mag-p1-p001",
+          "ref": "11.3",
+          "sequence": 0,
+          "page": "11",
+          "star": false,
+          "examples": [
+            {
+              "en": "The little girl longed to have a puppy of her own.",
+              "translation": "那名小女孩渴望擁有一隻自己的小狗。",
+              "source": "雜誌 p.11 第 3 項"
+            }
+          ],
+          "note": "to 引導不定詞，後接原形動詞。",
+          "option_group": null,
+          "phrase": "long to V",
+          "chinese": "渴望做⋯⋯",
+          "sentence": "The little girl longed to have a puppy of her own.",
+          "sentence_chinese": "那名小女孩渴望擁有一隻自己的小狗。",
+          "forms": [
+            "long to travel"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f001",
+              "links": [
+                "h2-mag-p1-p001"
+              ],
+              "source": "雜誌 p.11 第 3 項",
+              "display": "long to V",
+              "zh": "渴望做⋯⋯",
+              "cue": "渴望做⋯⋯",
+              "en": "The little girl longed to have a puppy of her own.",
+              "translation": "那名小女孩渴望擁有一隻自己的小狗。",
+              "frame": "The little girl | a puppy of her own.",
+              "tokens": [
+                "longed",
+                "to",
+                "have"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The little girl longed to have a puppy of her own.",
+              "example_zh": "那名小女孩渴望擁有一隻自己的小狗。"
+            },
+            {
+              "id": "h2-mag-p1-f005",
+              "links": [
+                "h2-mag-p1-p001"
+              ],
+              "source": "AI A02",
+              "display": "long for sth",
+              "zh": "渴望某事物",
+              "cue": "我渴望有個安靜的週末。",
+              "en": "I long for a quiet weekend.",
+              "translation": "我渴望有個安靜的週末。",
+              "frame": "I |.",
+              "tokens": [
+                "long",
+                "for",
+                "a",
+                "quiet",
+                "weekend"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "for",
+                "in",
+                "by",
+                "with",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "I long for a quiet weekend.",
+              "example_zh": "我渴望有個安靜的週末。"
+            }
+          ],
+          "accepted_forms": [
+            "long to travel"
+          ],
+          "spoken": "long to travel"
+        },
+        {
+          "source": "雜誌 p.11 第 4 項",
+          "id": "h2-mag-p1-p002",
+          "ref": "11.4",
+          "sequence": 0,
+          "page": "11",
+          "star": true,
+          "examples": [
+            {
+              "en": "It started to rain. Even worse, I didn’t have an umbrella.",
+              "translation": "開始下雨了。更糟的是，我沒有帶傘。",
+              "source": "雜誌 p.11 第 4 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "Even worse, ...",
+          "chinese": "更糟的是，⋯⋯",
+          "sentence": "It started to rain. Even worse, I didn’t have an umbrella.",
+          "sentence_chinese": "開始下雨了。更糟的是，我沒有帶傘。",
+          "forms": [
+            "even worse"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f002",
+              "links": [
+                "h2-mag-p1-p002"
+              ],
+              "source": "雜誌 p.11 第 4 項",
+              "display": "Even worse, ...",
+              "zh": "更糟的是，⋯⋯",
+              "cue": "更糟的是，⋯⋯",
+              "en": "It started to rain. Even worse, I didn’t have an umbrella.",
+              "translation": "開始下雨了。更糟的是，我沒有帶傘。",
+              "frame": "It started to rain. |, I didn’t have an umbrella.",
+              "tokens": [
+                "Even",
+                "worse"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "It started to rain. Even worse, I didn’t have an umbrella.",
+              "example_zh": "開始下雨了。更糟的是，我沒有帶傘。"
+            }
+          ],
+          "accepted_forms": [
+            "even worse"
+          ],
+          "spoken": "even worse"
+        },
+        {
+          "source": "雜誌 p.11 第 5 項",
+          "id": "h2-mag-p1-p003",
+          "ref": "11.5",
+          "sequence": 0,
+          "page": "11",
+          "star": true,
+          "examples": [
+            {
+              "en": "Jason promised to keep the news a secret.",
+              "translation": "傑森答應會將這個消息保密。",
+              "source": "雜誌 p.11 第 5 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "keep sth a secret",
+          "chinese": "將某事保密",
+          "sentence": "Jason promised to keep the news a secret.",
+          "sentence_chinese": "傑森答應會將這個消息保密。",
+          "forms": [
+            "keep a secret"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f003",
+              "links": [
+                "h2-mag-p1-p003"
+              ],
+              "source": "雜誌 p.11 第 5 項",
+              "display": "keep sth a secret",
+              "zh": "將某事保密",
+              "cue": "將某事保密",
+              "en": "Jason promised to keep the news a secret.",
+              "translation": "傑森答應會將這個消息保密。",
+              "frame": "Jason promised to |.",
+              "tokens": [
+                "keep",
+                "the",
+                "news",
+                "a",
+                "secret"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Jason promised to keep the news a secret.",
+              "example_zh": "傑森答應會將這個消息保密。"
+            }
+          ],
+          "accepted_forms": [
+            "keep a secret"
+          ],
+          "spoken": "keep a secret"
+        },
+        {
+          "source": "雜誌 p.11 第 6 項",
+          "id": "h2-mag-p1-p004",
+          "ref": "11.6",
+          "sequence": 0,
+          "page": "11",
+          "star": true,
+          "examples": [
+            {
+              "en": "The last bus had already left, so Nora had no choice but to walk home.",
+              "translation": "最後一班公車已經開走了，所以諾拉不得不走路回家。",
+              "source": "雜誌 p.11 第 6 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "have no choice but to V",
+          "chinese": "不得不做⋯⋯、除了⋯⋯外別無選擇",
+          "sentence": "The last bus had already left, so Nora had no choice but to walk home.",
+          "sentence_chinese": "最後一班公車已經開走了，所以諾拉不得不走路回家。",
+          "forms": [
+            "have no choice but to leave"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f004",
+              "links": [
+                "h2-mag-p1-p004"
+              ],
+              "source": "雜誌 p.11 第 6 項",
+              "display": "have no choice but to V",
+              "zh": "不得不做⋯⋯、除了⋯⋯外別無選擇",
+              "cue": "不得不做⋯⋯、除了⋯⋯外別無選擇",
+              "en": "The last bus had already left, so Nora had no choice but to walk home.",
+              "translation": "最後一班公車已經開走了，所以諾拉不得不走路回家。",
+              "frame": "The last bus had already left, so Nora | home.",
+              "tokens": [
+                "had",
+                "no",
+                "choice",
+                "but",
+                "to",
+                "walk"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The last bus had already left, so Nora had no choice but to walk home.",
+              "example_zh": "最後一班公車已經開走了，所以諾拉不得不走路回家。"
+            }
+          ],
+          "accepted_forms": [
+            "have no choice but to leave"
+          ],
+          "spoken": "have no choice but to leave"
+        },
+        {
+          "source": "雜誌 p.13 第 1 項",
+          "id": "h2-mag-p1-p005",
+          "ref": "13.1",
+          "sequence": 0,
+          "page": "13",
+          "star": true,
+          "examples": [
+            {
+              "en": "The symbol dates back to ancient times.",
+              "translation": "這個符號可追溯至古代。",
+              "source": "雜誌 p.13 第 1 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "date back to ...",
+          "chinese": "可追溯至⋯⋯",
+          "sentence": "The symbol dates back to ancient times.",
+          "sentence_chinese": "這個符號可追溯至古代。",
+          "forms": [
+            "date back to ancient times"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f014",
+              "links": [
+                "h2-mag-p1-p005"
+              ],
+              "source": "雜誌 p.13 第 1 項",
+              "display": "date back to ...",
+              "zh": "可追溯至⋯⋯",
+              "cue": "這個符號可追溯至古代。",
+              "en": "The symbol dates back to ancient times.",
+              "translation": "這個符號可追溯至古代。",
+              "frame": "The symbol |.",
+              "tokens": [
+                "dates",
+                "back",
+                "to",
+                "ancient",
+                "times"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The symbol dates back to ancient times.",
+              "example_zh": "這個符號可追溯至古代。"
+            }
+          ],
+          "accepted_forms": [
+            "date back to ancient times"
+          ],
+          "spoken": "date back to ancient times"
+        },
+        {
+          "source": "雜誌 p.13 第 7 項",
+          "id": "h2-mag-p1-p006",
+          "ref": "13.7",
+          "sequence": 0,
+          "page": "13",
+          "star": false,
+          "examples": [
+            {
+              "en": "The character draws on several figures from old stories.",
+              "translation": "這個角色取材於古老故事中的幾個人物。",
+              "source": "雜誌 p.13 第 7 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "draw on ...",
+          "chinese": "利用、運用（資訊）",
+          "sentence": "The character draws on several figures from old stories.",
+          "sentence_chinese": "這個角色取材於古老故事中的幾個人物。",
+          "forms": [
+            "draw on experience"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f018",
+              "links": [
+                "h2-mag-p1-p006"
+              ],
+              "source": "雜誌 p.13 第 7 項",
+              "display": "draw on ...",
+              "zh": "利用、運用（資訊）",
+              "cue": "這個角色取材於古老故事中的幾個人物。",
+              "en": "The character draws on several figures from old stories.",
+              "translation": "這個角色取材於古老故事中的幾個人物。",
+              "frame": "The character | from old stories.",
+              "tokens": [
+                "draws",
+                "on",
+                "several",
+                "figures"
+              ],
+              "prep": [
+                1
+              ],
+              "bank": [
+                "on",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "to"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The character draws on several figures from old stories.",
+              "example_zh": "這個角色取材於古老故事中的幾個人物。"
+            }
+          ],
+          "accepted_forms": [
+            "draw on experience"
+          ],
+          "spoken": "draw on experience"
+        },
+        {
+          "source": "雜誌 p.21 第 1 項",
+          "id": "h2-mag-p1-p007",
+          "ref": "21.1",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "This bird is native to Australia.",
+              "translation": "這隻鳥原產於澳洲。",
+              "source": "雜誌 p.21 第 1 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-0",
+          "phrase": "be native to + 地方",
+          "chinese": "原產於某地",
+          "sentence": "This bird is native to Australia.",
+          "sentence_chinese": "這隻鳥原產於澳洲。",
+          "forms": [
+            "be native to Australia"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f024",
+              "links": [
+                "h2-mag-p1-p007"
+              ],
+              "source": "雜誌 p.21 第 1 項",
+              "display": "be native to + 地方",
+              "zh": "原產於某地",
+              "cue": "這隻鳥原產於澳洲。",
+              "en": "This bird is native to Australia.",
+              "translation": "這隻鳥原產於澳洲。",
+              "frame": "This bird |.",
+              "tokens": [
+                "is",
+                "native",
+                "to",
+                "Australia"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "to",
+                "in",
+                "by",
+                "with",
+                "for",
+                "of",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "This bird is native to Australia.",
+              "example_zh": "這隻鳥原產於澳洲。"
+            }
+          ],
+          "accepted_forms": [
+            "be native to Australia"
+          ],
+          "spoken": "be native to Australia"
+        },
+        {
+          "source": "雜誌 p.21 第 8 項",
+          "id": "h2-mag-p1-p008",
+          "ref": "21.8",
+          "sequence": 0,
+          "page": "21",
+          "star": false,
+          "examples": [
+            {
+              "en": "The library is always packed with students before the final exams.",
+              "translation": "期末考前，圖書館總是充滿學生。",
+              "source": "雜誌 p.21 第 8 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "be packed with ...",
+          "chinese": "充滿⋯⋯",
+          "sentence": "The library is always packed with students before the final exams.",
+          "sentence_chinese": "期末考前，圖書館總是充滿學生。",
+          "forms": [
+            "be packed with people"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f028",
+              "links": [
+                "h2-mag-p1-p008"
+              ],
+              "source": "雜誌 p.21 第 8 項",
+              "display": "be packed with ...",
+              "zh": "充滿⋯⋯",
+              "cue": "期末考前，圖書館總是充滿學生。",
+              "en": "The library is always packed with students before the final exams.",
+              "translation": "期末考前，圖書館總是充滿學生。",
+              "frame": "The library | before the final exams.",
+              "tokens": [
+                "is",
+                "always",
+                "packed",
+                "with",
+                "students"
+              ],
+              "prep": [
+                3
+              ],
+              "bank": [
+                "with",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "The library is always packed with students before the final exams.",
+              "example_zh": "期末考前，圖書館總是充滿學生。"
+            }
+          ],
+          "accepted_forms": [
+            "be packed with people"
+          ],
+          "spoken": "be packed with people"
+        },
+        {
+          "source": "雜誌 p.23 第 5 項",
+          "id": "h2-mag-p1-p009",
+          "ref": "23.5",
+          "sequence": 0,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "You can create the color purple by mixing blue with red.",
+              "translation": "你可以藉由混合藍色與紅色來產生紫色。",
+              "source": "雜誌 p.23 第 5 項"
+            }
+          ],
+          "note": "",
+          "option_group": "mag-14",
+          "phrase": "mix A with B",
+          "chinese": "混合 A 與 B",
+          "sentence": "You can create the color purple by mixing blue with red.",
+          "sentence_chinese": "你可以藉由混合藍色與紅色來產生紫色。",
+          "forms": [
+            "mix blue with red"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f032",
+              "links": [
+                "h2-mag-p1-p009"
+              ],
+              "source": "雜誌 p.23 第 5 項",
+              "display": "mix A with B",
+              "zh": "混合 A 與 B",
+              "cue": "你可以藉由混合藍色與紅色來產生紫色。",
+              "en": "You can create the color purple by mixing blue with red.",
+              "translation": "你可以藉由混合藍色與紅色來產生紫色。",
+              "frame": "You can create the color purple by |.",
+              "tokens": [
+                "mixing",
+                "blue",
+                "with",
+                "red"
+              ],
+              "prep": [
+                2
+              ],
+              "bank": [
+                "with",
+                "in",
+                "by",
+                "for",
+                "of",
+                "to",
+                "on"
+              ],
+              "alternatives": [],
+              "grammar": false,
+              "example": "You can create the color purple by mixing blue with red.",
+              "example_zh": "你可以藉由混合藍色與紅色來產生紫色。"
+            }
+          ],
+          "accepted_forms": [
+            "mix blue with red"
+          ],
+          "spoken": "mix blue with red"
+        },
+        {
+          "source": "雜誌 p.23 第 7 項",
+          "id": "h2-mag-p1-p010",
+          "ref": "23.7",
+          "sequence": 0,
+          "page": "23",
+          "star": true,
+          "examples": [
+            {
+              "en": "Gina decided to give the new restaurant a try after work.",
+              "translation": "吉娜決定下班後去試試看那家新餐廳。",
+              "source": "雜誌 p.23 第 7 項"
+            }
+          ],
+          "note": "",
+          "option_group": null,
+          "phrase": "give ... a try",
+          "chinese": "試試看⋯⋯",
+          "sentence": "Gina decided to give the new restaurant a try after work.",
+          "sentence_chinese": "吉娜決定下班後去試試看那家新餐廳。",
+          "forms": [
+            "give it a try"
+          ],
+          "patterns": [
+            {
+              "id": "h2-mag-p1-f035",
+              "links": [
+                "h2-mag-p1-p010"
+              ],
+              "source": "雜誌 p.23 第 7 項",
+              "display": "give ... a try",
+              "zh": "試試看⋯⋯",
+              "cue": "試試看⋯⋯",
+              "en": "Gina decided to give the new restaurant a try after work.",
+              "translation": "吉娜決定下班後去試試看那家新餐廳。",
+              "frame": "Gina decided to | after work.",
+              "tokens": [
+                "give",
+                "the",
+                "new",
+                "restaurant",
+                "a",
+                "try"
+              ],
+              "prep": [],
+              "bank": [],
+              "alternatives": [],
+              "grammar": false,
+              "example": "Gina decided to give the new restaurant a try after work.",
+              "example_zh": "吉娜決定下班後去試試看那家新餐廳。"
+            }
+          ],
+          "accepted_forms": [
+            "give it a try"
+          ],
+          "spoken": "give it a try"
+        }
+      ],
+      "rounds": [
+        [
+          {
+            "pattern": "long _ a quiet weekend",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "我渴望有個安靜的週末。",
+            "en": "I long for a quiet weekend.",
+            "tr": "我渴望有個安靜的週末。",
+            "bank": [
+              "for",
+              "in",
+              "by",
+              "with",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "explored the possibility _ moving abroad",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "我們探討了搬到國外的可能性。",
+            "en": "We explored the possibility of moving abroad.",
+            "tr": "我們探討了搬到國外的可能性。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ my shock",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令我震驚的是，那家店不見了。",
+            "en": "To my shock, the shop was gone.",
+            "tr": "令我震驚的是，那家店不見了。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ her surprise",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令她意外的是，鬼魂笑了。",
+            "en": "To her surprise, the spirit smiled.",
+            "tr": "令她意外的是，鬼魂笑了。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ our joy",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令我們高興的是，走失的狗回來了。",
+            "en": "To our joy, the lost dog returned.",
+            "tr": "令我們高興的是，走失的狗回來了。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ his delight",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令他開心的是，樹結果了。",
+            "en": "To his delight, the tree bore fruit.",
+            "tr": "令他開心的是，樹結果了。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ my horror",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令我驚恐的是，出現了一條蛇。",
+            "en": "To my horror, a snake appeared.",
+            "tr": "令我驚恐的是，出現了一條蛇。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ Amy’s sorrow",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "令艾咪難過的是，朋友離開了。",
+            "en": "To Amy’s sorrow, her friend left.",
+            "tr": "令艾咪難過的是，朋友離開了。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "dates back _ ancient times",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "這個符號可追溯至古代。",
+            "en": "The symbol dates back to ancient times.",
+            "tr": "這個符號可追溯至古代。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ oral form",
+            "groups": [
+              [
+                "in"
+              ]
+            ],
+            "zh": "這些故事最初是以口述形式流傳下來的。",
+            "en": "These stories were first passed down in oral form.",
+            "tr": "這些故事最初是以口述形式流傳下來的。",
+            "bank": [
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "_ their teacher’s guidance",
+            "groups": [
+              [
+                "with"
+              ],
+              [
+                "under"
+              ]
+            ],
+            "zh": "學生們在老師的指引下完成了這項專題。",
+            "en": "The students completed the project with their teacher’s guidance.",
+            "tr": "學生們在老師的指引下完成了這項專題。",
+            "bank": [
+              "with",
+              "under",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to"
+            ]
+          },
+          {
+            "pattern": "is better known _ his nickname",
+            "groups": [
+              [
+                "by"
+              ]
+            ],
+            "zh": "這名球員的綽號比本名更廣為人知。",
+            "en": "The player is better known by his nickname than his real name.",
+            "tr": "這名球員的綽號比本名更廣為人知。",
+            "bank": [
+              "by",
+              "in",
+              "with",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "draws _ several figures",
+            "groups": [
+              [
+                "on"
+              ]
+            ],
+            "zh": "這個角色取材於古老故事中的幾個人物。",
+            "en": "The character draws on several figures from old stories.",
+            "tr": "這個角色取材於古老故事中的幾個人物。",
+            "bank": [
+              "on",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "to"
+            ]
+          },
+          {
+            "pattern": "_ her guidance",
+            "groups": [
+              [
+                "under"
+              ],
+              [
+                "with"
+              ]
+            ],
+            "zh": "我在她的指導下學畫畫。",
+            "en": "I learned to draw under her guidance.",
+            "tr": "我在她的指導下學畫畫。",
+            "bank": [
+              "under",
+              "with",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to"
+            ]
+          },
+          {
+            "pattern": "was greedy _ power",
+            "groups": [
+              [
+                "for"
+              ]
+            ],
+            "zh": "國王貪求權力。",
+            "en": "The king was greedy for power.",
+            "tr": "國王貪求權力。",
+            "bank": [
+              "for",
+              "in",
+              "by",
+              "with",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "is appealing _ kids",
+            "groups": [
+              [
+                "to"
+              ],
+              [
+                "for"
+              ]
+            ],
+            "zh": "這個遊戲對孩子很有吸引力。",
+            "en": "The game is appealing to kids.",
+            "tr": "這個遊戲對孩子很有吸引力。",
+            "bank": [
+              "to",
+              "for",
+              "in",
+              "by",
+              "with",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "is native _ Australia",
+            "groups": [
+              [
+                "to"
+              ]
+            ],
+            "zh": "這隻鳥原產於澳洲。",
+            "en": "This bird is native to Australia.",
+            "tr": "這隻鳥原產於澳洲。",
+            "bank": [
+              "to",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "on"
+            ]
+          },
+          {
+            "pattern": "is always packed _ students",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "期末考前，圖書館總是充滿學生。",
+            "en": "The library is always packed with students before the final exams.",
+            "tr": "期末考前，圖書館總是充滿學生。",
+            "bank": [
+              "with",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "a native _ Taipei",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "他是臺北人。",
+            "en": "He is a native of Taipei.",
+            "tr": "他是臺北人。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "mixing blue _ red",
+            "groups": [
+              [
+                "with"
+              ]
+            ],
+            "zh": "你可以藉由混合藍色與紅色來產生紫色。",
+            "en": "You can create the color purple by mixing blue with red.",
+            "tr": "你可以藉由混合藍色與紅色來產生紫色。",
+            "bank": [
+              "with",
+              "in",
+              "by",
+              "for",
+              "of",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "a mixture _ orange juice and green tea",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "這杯飲料是柳橙汁和綠茶的混合物。",
+            "en": "The drink is a mixture of orange juice and green tea.",
+            "tr": "這杯飲料是柳橙汁和綠茶的混合物。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "poured the milk _ a cup",
+            "groups": [
+              [
+                "into"
+              ],
+              [
+                "in"
+              ]
+            ],
+            "zh": "瑞克將牛奶倒入杯中。",
+            "en": "Rick poured the milk into a cup.",
+            "tr": "瑞克將牛奶倒入杯中。",
+            "bank": [
+              "into",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of",
+              "to"
+            ]
+          },
+          {
+            "pattern": "different flavors _ ice cream",
+            "groups": [
+              [
+                "of"
+              ]
+            ],
+            "zh": "這家店提供二十種不同口味的冰淇淋。",
+            "en": "This shop offers 20 different flavors of ice cream.",
+            "tr": "這家店提供二十種不同口味的冰淇淋。",
+            "bank": [
+              "of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "to",
+              "on"
+            ]
+          },
+          {
+            "pattern": "Pour the milk _ the cereal",
+            "groups": [
+              [
+                "over"
+              ],
+              [
+                "on"
+              ]
+            ],
+            "zh": "把牛奶淋在穀片上。",
+            "en": "Pour the milk over the cereal.",
+            "tr": "把牛奶淋在穀片上。",
+            "bank": [
+              "over",
+              "on",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ the heat",
+            "groups": [
+              [
+                "despite"
+              ],
+              [
+                "in spite of"
+              ]
+            ],
+            "zh": "儘管天氣炎熱，我們還是在外面玩。",
+            "en": "We played outside despite the heat.",
+            "tr": "儘管天氣炎熱，我們還是在外面玩。",
+            "bank": [
+              "despite",
+              "in spite of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          },
+          {
+            "pattern": "_ feeling tired",
+            "groups": [
+              [
+                "in spite of"
+              ],
+              [
+                "despite"
+              ]
+            ],
+            "zh": "儘管覺得累，我還是做了晚餐。",
+            "en": "I cooked dinner in spite of feeling tired.",
+            "tr": "儘管覺得累，我還是做了晚餐。",
+            "bank": [
+              "in spite of",
+              "despite",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          },
+          {
+            "pattern": "_ the fact that",
+            "groups": [
+              [
+                "despite"
+              ],
+              [
+                "in spite of"
+              ]
+            ],
+            "zh": "儘管在下雨，我們還是出門了。",
+            "en": "We went out despite the fact that it was raining.",
+            "tr": "儘管在下雨，我們還是出門了。",
+            "bank": [
+              "despite",
+              "in spite of",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          }
+        ],
+        [
+          {
+            "pattern": "_ the fact that",
+            "groups": [
+              [
+                "in spite of"
+              ],
+              [
+                "despite"
+              ]
+            ],
+            "zh": "儘管她很痛，還是笑了。",
+            "en": "She smiled in spite of the fact that she was in pain.",
+            "tr": "儘管她很痛，還是笑了。",
+            "bank": [
+              "in spite of",
+              "despite",
+              "in",
+              "by",
+              "with",
+              "for",
+              "of"
+            ]
+          }
+        ]
+      ],
+      "puzzles": [
+        {
+          "id": "h2-mag-p1-f001",
+          "tokens": [
+            "longed",
+            "to",
+            "have"
+          ],
+          "x": [
+            "longed to have",
+            "渴望做⋯⋯",
+            "The little girl | a puppy of her own.",
+            "那名小女孩渴望擁有一隻自己的小狗。"
+          ],
+          "orders": [
+            "longed to have"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f002",
+          "tokens": [
+            "Even",
+            "worse"
+          ],
+          "x": [
+            "Even worse",
+            "更糟的是，⋯⋯",
+            "It started to rain. |, I didn’t have an umbrella.",
+            "開始下雨了。更糟的是，我沒有帶傘。"
+          ],
+          "orders": [
+            "Even worse"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f003",
+          "tokens": [
+            "keep",
+            "the",
+            "news",
+            "a",
+            "secret"
+          ],
+          "x": [
+            "keep the news a secret",
+            "將某事保密",
+            "Jason promised to |.",
+            "傑森答應會將這個消息保密。"
+          ],
+          "orders": [
+            "keep the news a secret"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f004",
+          "tokens": [
+            "had",
+            "no",
+            "choice",
+            "but",
+            "to",
+            "walk"
+          ],
+          "x": [
+            "had no choice but to walk",
+            "不得不做⋯⋯、除了⋯⋯外別無選擇",
+            "The last bus had already left, so Nora | home.",
+            "最後一班公車已經開走了，所以諾拉不得不走路回家。"
+          ],
+          "orders": [
+            "had no choice but to walk"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f005",
+          "tokens": [
+            "long",
+            "for",
+            "a",
+            "quiet",
+            "weekend"
+          ],
+          "x": [
+            "long for a quiet weekend",
+            "渴望某事物",
+            "I |.",
+            "我渴望有個安靜的週末。"
+          ],
+          "orders": [
+            "long for a quiet weekend"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f006",
+          "tokens": [
+            "a",
+            "frightening",
+            "experience"
+          ],
+          "x": [
+            "a frightening experience",
+            "令人害怕的經歷",
+            "It was |.",
+            "那是一次令人害怕的經歷。"
+          ],
+          "orders": [
+            "a frightening experience"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f007",
+          "tokens": [
+            "explored",
+            "the",
+            "possibility",
+            "of",
+            "moving",
+            "abroad"
+          ],
+          "x": [
+            "explored the possibility of moving abroad",
+            "探討做某事的可能性",
+            "We |.",
+            "我們探討了搬到國外的可能性。"
+          ],
+          "orders": [
+            "explored the possibility of moving abroad"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f008",
+          "tokens": [
+            "To",
+            "my",
+            "shock"
+          ],
+          "x": [
+            "To my shock",
+            "令我震驚的是",
+            "|, the shop was gone.",
+            "令我震驚的是，那家店不見了。"
+          ],
+          "orders": [
+            "To my shock"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f009",
+          "tokens": [
+            "To",
+            "her",
+            "surprise"
+          ],
+          "x": [
+            "To her surprise",
+            "令她意外的是",
+            "|, the spirit smiled.",
+            "令她意外的是，鬼魂笑了。"
+          ],
+          "orders": [
+            "To her surprise"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f010",
+          "tokens": [
+            "To",
+            "our",
+            "joy"
+          ],
+          "x": [
+            "To our joy",
+            "令我們高興的是",
+            "|, the lost dog returned.",
+            "令我們高興的是，走失的狗回來了。"
+          ],
+          "orders": [
+            "To our joy"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f011",
+          "tokens": [
+            "To",
+            "his",
+            "delight"
+          ],
+          "x": [
+            "To his delight",
+            "令他開心的是",
+            "|, the tree bore fruit.",
+            "令他開心的是，樹結果了。"
+          ],
+          "orders": [
+            "To his delight"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f012",
+          "tokens": [
+            "To",
+            "my",
+            "horror"
+          ],
+          "x": [
+            "To my horror",
+            "令我驚恐的是",
+            "|, a snake appeared.",
+            "令我驚恐的是，出現了一條蛇。"
+          ],
+          "orders": [
+            "To my horror"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f013",
+          "tokens": [
+            "To",
+            "Amy’s",
+            "sorrow"
+          ],
+          "x": [
+            "To Amy’s sorrow",
+            "令艾咪難過的是",
+            "|, her friend left.",
+            "令艾咪難過的是，朋友離開了。"
+          ],
+          "orders": [
+            "To Amy’s sorrow"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f014",
+          "tokens": [
+            "dates",
+            "back",
+            "to",
+            "ancient",
+            "times"
+          ],
+          "x": [
+            "dates back to ancient times",
+            "可追溯至⋯⋯",
+            "The symbol |.",
+            "這個符號可追溯至古代。"
+          ],
+          "orders": [
+            "dates back to ancient times"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f015",
+          "tokens": [
+            "in",
+            "oral",
+            "form"
+          ],
+          "x": [
+            "in oral form",
+            "以口述形式",
+            "These stories were first passed down |.",
+            "這些故事最初是以口述形式流傳下來的。"
+          ],
+          "orders": [
+            "in oral form"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f016",
+          "tokens": [
+            "with",
+            "their",
+            "teacher’s",
+            "guidance"
+          ],
+          "x": [
+            "with their teacher’s guidance",
+            "在老師的指導下",
+            "The students completed the project |.",
+            "學生們在老師的指引下完成了這項專題。"
+          ],
+          "orders": [
+            "with their teacher’s guidance"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f017",
+          "tokens": [
+            "is",
+            "better",
+            "known",
+            "by",
+            "his",
+            "nickname"
+          ],
+          "x": [
+            "is better known by his nickname",
+            "以綽號較為人熟知",
+            "The player | than his real name.",
+            "這名球員的綽號比本名更廣為人知。"
+          ],
+          "orders": [
+            "is better known by his nickname"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f018",
+          "tokens": [
+            "draws",
+            "on",
+            "several",
+            "figures"
+          ],
+          "x": [
+            "draws on several figures",
+            "利用、運用（資訊）",
+            "The character | from old stories.",
+            "這個角色取材於古老故事中的幾個人物。"
+          ],
+          "orders": [
+            "draws on several figures"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f019",
+          "tokens": [
+            "an",
+            "oral",
+            "report"
+          ],
+          "x": [
+            "an oral report",
+            "口頭報告",
+            "I gave | today.",
+            "我今天做了口頭報告。"
+          ],
+          "orders": [
+            "an oral report"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f020",
+          "tokens": [
+            "threatened",
+            "to",
+            "leave"
+          ],
+          "x": [
+            "threatened to leave",
+            "威脅要做某事",
+            "He |.",
+            "他威脅要離開。"
+          ],
+          "orders": [
+            "threatened to leave"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f021",
+          "tokens": [
+            "under",
+            "her",
+            "guidance"
+          ],
+          "x": [
+            "under her guidance",
+            "在某人的指導下",
+            "I learned to draw |.",
+            "我在她的指導下學畫畫。"
+          ],
+          "orders": [
+            "under her guidance"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f022",
+          "tokens": [
+            "was",
+            "greedy",
+            "for",
+            "power"
+          ],
+          "x": [
+            "was greedy for power",
+            "貪求某事物",
+            "The king |.",
+            "國王貪求權力。"
+          ],
+          "orders": [
+            "was greedy for power"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f023",
+          "tokens": [
+            "is",
+            "appealing",
+            "to",
+            "kids"
+          ],
+          "x": [
+            "is appealing to kids",
+            "對某人有吸引力",
+            "The game |.",
+            "這個遊戲對孩子很有吸引力。"
+          ],
+          "orders": [
+            "is appealing to kids"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f024",
+          "tokens": [
+            "is",
+            "native",
+            "to",
+            "Australia"
+          ],
+          "x": [
+            "is native to Australia",
+            "原產於某地",
+            "This bird |.",
+            "這隻鳥原產於澳洲。"
+          ],
+          "orders": [
+            "is native to Australia"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f025",
+          "tokens": [
+            "tropical",
+            "fruit"
+          ],
+          "x": [
+            "tropical fruit",
+            "熱帶水果",
+            "We tried several kinds of | on the island.",
+            "我們在島上品嚐了好幾種熱帶水果。"
+          ],
+          "orders": [
+            "tropical fruit"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f026",
+          "tokens": [
+            "harvest",
+            "rice"
+          ],
+          "x": [
+            "harvest rice",
+            "收割稻米",
+            "Many farmers | twice a year.",
+            "許多農夫每年採收兩次稻子。"
+          ],
+          "orders": [
+            "harvest rice"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f027",
+          "tokens": [
+            "damaged",
+            "cells"
+          ],
+          "x": [
+            "damaged cells",
+            "受損的細胞",
+            "Healthy food helps repair | inside the body.",
+            "健康的食物有助於修復體內受損的細胞。"
+          ],
+          "orders": [
+            "damaged cells"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f028",
+          "tokens": [
+            "is",
+            "always",
+            "packed",
+            "with",
+            "students"
+          ],
+          "x": [
+            "is always packed with students",
+            "充滿⋯⋯",
+            "The library | before the final exams.",
+            "期末考前，圖書館總是充滿學生。"
+          ],
+          "orders": [
+            "is always packed with students"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f029",
+          "tokens": [
+            "a",
+            "native",
+            "of",
+            "Taipei"
+          ],
+          "x": [
+            "a native of Taipei",
+            "某地出生的人",
+            "He is |.",
+            "他是臺北人。"
+          ],
+          "orders": [
+            "a native of Taipei"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f030",
+          "tokens": [
+            "colorful",
+            "clothes"
+          ],
+          "x": [
+            "colorful clothes",
+            "色彩繽紛的衣服",
+            "Tom likes to wear |.",
+            "湯姆喜歡穿色彩繽紛的衣服。"
+          ],
+          "orders": [
+            "colorful clothes"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f031",
+          "tokens": [
+            "snapped",
+            "lots",
+            "of",
+            "pictures"
+          ],
+          "x": [
+            "snapped lots of pictures",
+            "拍了很多照片",
+            "Lily | with her friends during the trip.",
+            "莉莉在旅行的時候和朋友們拍很多照片。"
+          ],
+          "orders": [
+            "snapped lots of pictures"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f032",
+          "tokens": [
+            "mixing",
+            "blue",
+            "with",
+            "red"
+          ],
+          "x": [
+            "mixing blue with red",
+            "混合 A 與 B",
+            "You can create the color purple by |.",
+            "你可以藉由混合藍色與紅色來產生紫色。"
+          ],
+          "orders": [
+            "mixing blue with red"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f033",
+          "tokens": [
+            "a",
+            "mixture",
+            "of",
+            "orange",
+            "juice",
+            "and",
+            "green",
+            "tea"
+          ],
+          "x": [
+            "a mixture of orange juice and green tea",
+            "柳橙汁和綠茶的混合飲料",
+            "The drink is |.",
+            "這杯飲料是柳橙汁和綠茶的混合物。"
+          ],
+          "orders": [
+            "a mixture of orange juice and green tea",
+            "a mixture of green tea and orange juice"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f034",
+          "tokens": [
+            "poured",
+            "the",
+            "milk",
+            "into",
+            "a",
+            "cup"
+          ],
+          "x": [
+            "poured the milk into a cup",
+            "把牛奶倒入杯子裡",
+            "Rick |.",
+            "瑞克將牛奶倒入杯中。"
+          ],
+          "orders": [
+            "poured the milk into a cup"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f035",
+          "tokens": [
+            "give",
+            "the",
+            "new",
+            "restaurant",
+            "a",
+            "try"
+          ],
+          "x": [
+            "give the new restaurant a try",
+            "試試看⋯⋯",
+            "Gina decided to | after work.",
+            "吉娜決定下班後去試試看那家新餐廳。"
+          ],
+          "orders": [
+            "give the new restaurant a try"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f036",
+          "tokens": [
+            "different",
+            "flavors",
+            "of",
+            "ice",
+            "cream"
+          ],
+          "x": [
+            "different flavors of ice cream",
+            "不同口味的冰淇淋",
+            "This shop offers 20 |.",
+            "這家店提供二十種不同口味的冰淇淋。"
+          ],
+          "orders": [
+            "different flavors of ice cream"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f037",
+          "tokens": [
+            "Pour",
+            "the",
+            "milk",
+            "over",
+            "the",
+            "cereal"
+          ],
+          "x": [
+            "Pour the milk over the cereal",
+            "把 A 淋在 B 上",
+            "|.",
+            "把牛奶淋在穀片上。"
+          ],
+          "orders": [
+            "Pour the milk over the cereal"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f038",
+          "tokens": [
+            "despite",
+            "the",
+            "heat"
+          ],
+          "x": [
+            "despite the heat",
+            "儘管天氣炎熱",
+            "We played outside |.",
+            "儘管天氣炎熱，我們還是在外面玩。"
+          ],
+          "orders": [
+            "despite the heat"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f039",
+          "tokens": [
+            "in spite of",
+            "feeling",
+            "tired"
+          ],
+          "x": [
+            "in spite of feeling tired",
+            "儘管覺得累",
+            "I cooked dinner |.",
+            "儘管覺得累，我還是做了晚餐。"
+          ],
+          "orders": [
+            "in spite of feeling tired"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f040",
+          "tokens": [
+            "despite",
+            "the",
+            "fact",
+            "that"
+          ],
+          "x": [
+            "despite the fact that",
+            "儘管在下雨",
+            "We went out | it was raining.",
+            "儘管在下雨，我們還是出門了。"
+          ],
+          "orders": [
+            "despite the fact that"
+          ]
+        },
+        {
+          "id": "h2-mag-p1-f041",
+          "tokens": [
+            "in spite of",
+            "the",
+            "fact",
+            "that"
+          ],
+          "x": [
+            "in spite of the fact that",
+            "儘管她很痛",
+            "She smiled | she was in pain.",
+            "儘管她很痛，還是笑了。"
+          ],
+          "orders": [
+            "in spite of the fact that"
+          ]
+        }
+      ],
+      "grammar": {
+        "quiz": [
+          {
+            "question": "To ______ surprise, the witch knew my name.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "名詞 surprise 前要用形容詞性所有格。",
+            "options": [
+              "A. my",
+              "B. me",
+              "C. mine",
+              "D. I"
+            ],
+            "id": "h2-mag-p1-q001",
+            "sentence_chinese": "令我驚訝的是，女巫知道我的名字。"
+          },
+          {
+            "question": "To ______ shock, we found the gate locked.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "shock 前面要用表示「我們的」的所有格。",
+            "options": [
+              "A. us",
+              "B. ours",
+              "C. our",
+              "D. we"
+            ],
+            "id": "h2-mag-p1-q002",
+            "sentence_chinese": "令我們震驚的是，門上了鎖。"
+          },
+          {
+            "question": "Ben opened the box. To ______ joy, his missing watch was inside.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "joy 前要用所有格，he 的所有格是 his。",
+            "options": [
+              "A. his",
+              "B. himself",
+              "C. he",
+              "D. him"
+            ],
+            "id": "h2-mag-p1-q003",
+            "sentence_chinese": "班打開盒子，令他開心的是，遺失的錶就在裡面。"
+          },
+          {
+            "question": "Mia entered the contest. To ______ delight, she won.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "delight 是名詞，要用 her 修飾。",
+            "options": [
+              "A. herself",
+              "B. her",
+              "C. hers",
+              "D. she"
+            ],
+            "id": "h2-mag-p1-q004",
+            "sentence_chinese": "米雅參加比賽，令她高興的是，她贏了。"
+          },
+          {
+            "question": "To ______ horror, the children saw a ghost.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "horror 前須放所有格，對應 the children。",
+            "options": [
+              "A. their",
+              "B. them",
+              "C. they",
+              "D. theirs"
+            ],
+            "id": "h2-mag-p1-q005",
+            "sentence_chinese": "令孩子們驚恐的是，他們看見了鬼。"
+          },
+          {
+            "question": "To ______ sorrow, her pet bird died.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "人名後加 ’s 表所有格，後面才接 sorrow。",
+            "options": [
+              "A. Amy",
+              "B. Amy is",
+              "C. Amys",
+              "D. Amy’s"
+            ],
+            "id": "h2-mag-p1-q006",
+            "sentence_chinese": "令艾咪難過的是，她的寵物鳥死了。"
+          },
+          {
+            "question": "Did the bird speak, much to ______ surprise?",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "surprise 前用形容詞性所有格 your。",
+            "options": [
+              "A. yourself",
+              "B. you",
+              "C. your",
+              "D. yours"
+            ],
+            "id": "h2-mag-p1-q007",
+            "sentence_chinese": "那隻鳥開口說話，讓你很意外嗎？"
+          },
+          {
+            "question": "Both boys guessed wrong. To ______ surprise, the answer was zero.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "boys 已是以 s 結尾的複數，所有格只加撇號。",
+            "options": [
+              "A. the boys’",
+              "B. the boys’s",
+              "C. the boys",
+              "D. the boy is"
+            ],
+            "id": "h2-mag-p1-q008",
+            "sentence_chinese": "兩個男孩都猜錯了。令他們驚訝的是，答案是零。"
+          },
+          {
+            "question": "To the ______ joy, the library opened early.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "children 是不規則複數，所有格仍加 ’s。",
+            "options": [
+              "A. children",
+              "B. children’s",
+              "C. childrens’",
+              "D. childrens"
+            ],
+            "id": "h2-mag-p1-q009",
+            "sentence_chinese": "令孩子們高興的是，圖書館提早開門。"
+          },
+          {
+            "question": "The little fox looked up. To ______ surprise, the tree could talk.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "指小狐狸的驚訝，所有格 its 沒有撇號。",
+            "options": [
+              "A. itself",
+              "B. it’s",
+              "C. its",
+              "D. it"
+            ],
+            "id": "h2-mag-p1-q010",
+            "sentence_chinese": "小狐狸抬起頭，驚訝地發現樹會說話。"
+          },
+          {
+            "question": "To my ______, the fruit was sweet.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "my 後需要情緒名詞，不能用分詞或副詞。",
+            "options": [
+              "A. surprisingly",
+              "B. surprising",
+              "C. surprise",
+              "D. surprised"
+            ],
+            "id": "h2-mag-p1-q011",
+            "sentence_chinese": "令我驚訝的是，水果很甜。"
+          },
+          {
+            "question": "To our ______, all the food had spoiled.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "our 後需要名詞 shock 表示震驚。",
+            "options": [
+              "A. shocked",
+              "B. shockingly",
+              "C. shocking",
+              "D. shock"
+            ],
+            "id": "h2-mag-p1-q012",
+            "sentence_chinese": "令我們震驚的是，食物全壞了。"
+          },
+          {
+            "question": "To her ______, the store had her favorite flavor.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "her 後要放情緒名詞 delight。",
+            "options": [
+              "A. delight",
+              "B. delightfully",
+              "C. delightful",
+              "D. delighted"
+            ],
+            "id": "h2-mag-p1-q013",
+            "sentence_chinese": "令她開心的是，店裡有她最愛的口味。"
+          },
+          {
+            "question": "To his ______, his team won the final.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "his 已是所有格，後面要用表示喜悅的名詞。",
+            "options": [
+              "A. joy",
+              "B. joyful",
+              "C. joyfully",
+              "D. joyous"
+            ],
+            "id": "h2-mag-p1-q014",
+            "sentence_chinese": "令他高興的是，他的隊伍贏得決賽。"
+          },
+          {
+            "question": "To their ______, the ice began to crack.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "their 後接名詞 horror，表示驚恐。",
+            "options": [
+              "A. horrible",
+              "B. horrified",
+              "C. horribly",
+              "D. horror"
+            ],
+            "id": "h2-mag-p1-q015",
+            "sentence_chinese": "令他們驚恐的是，冰開始裂開。"
+          },
+          {
+            "question": "To Ken’s ______, his best friend moved away.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "所有格後放情緒名詞，sorrow 表悲傷。",
+            "options": [
+              "A. sorrowful",
+              "B. sorrow",
+              "C. sorrowfully",
+              "D. saddened"
+            ],
+            "id": "h2-mag-p1-q016",
+            "sentence_chinese": "令肯難過的是，他最好的朋友搬走了。"
+          },
+          {
+            "question": "Much to our ______, the tiny tree bore fruit.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "much 加強程度，所有格 our 後仍須接名詞。",
+            "options": [
+              "A. surprise",
+              "B. surprised",
+              "C. surprising",
+              "D. surprisingly"
+            ],
+            "id": "h2-mag-p1-q017",
+            "sentence_chinese": "大大出乎我們意料的是，小樹結果了。"
+          },
+          {
+            "question": "The puppy came home, much to Lily’s ______.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "所有格後需要名詞，即使整個片語在句尾也一樣。",
+            "options": [
+              "A. delighted",
+              "B. delightful",
+              "C. delighting",
+              "D. delight"
+            ],
+            "id": "h2-mag-p1-q018",
+            "sentence_chinese": "小狗回家了，莉莉很開心。"
+          },
+          {
+            "question": "The lights went out, much to their ______.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "their 後接情緒名詞，整個片語修飾主句。",
+            "options": [
+              "A. shock",
+              "B. shocked",
+              "C. shockingly",
+              "D. shocking"
+            ],
+            "id": "h2-mag-p1-q019",
+            "sentence_chinese": "燈熄滅了，他們大為震驚。"
+          },
+          {
+            "question": "______, our guide spoke five languages.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "to 後要用所有格 our 加名詞 surprise。",
+            "options": [
+              "A. To our surprised",
+              "B. To our surprise",
+              "C. To us surprise",
+              "D. To ours surprise"
+            ],
+            "id": "h2-mag-p1-q020",
+            "sentence_chinese": "令我們驚訝的是，導遊會說五種語言。"
+          },
+          {
+            "question": "______, a spider fell into his soup.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "his 是所有格，horror 是情緒名詞。",
+            "options": [
+              "A. To he horror",
+              "B. To his horrible",
+              "C. To him horror",
+              "D. To his horror"
+            ],
+            "id": "h2-mag-p1-q021",
+            "sentence_chinese": "令他驚恐的是，蜘蛛掉進他的湯裡。"
+          },
+          {
+            "question": "______, the chef gave me a free sample.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "表達令我高興時，my 後面接名詞 delight。",
+            "options": [
+              "A. To my delightful",
+              "B. To mine delight",
+              "C. To my delight",
+              "D. To me delighted"
+            ],
+            "id": "h2-mag-p1-q022",
+            "sentence_chinese": "令我開心的是，主廚讓我免費試吃。"
+          },
+          {
+            "question": "The doctor said she could go home, much ______.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "位於句尾仍是 to 加所有格與情緒名詞。",
+            "options": [
+              "A. to her joyful",
+              "B. to she joy",
+              "C. to her joy",
+              "D. to hers joy"
+            ],
+            "id": "h2-mag-p1-q023",
+            "sentence_chinese": "醫生說她可以回家，令她很高興。"
+          },
+          {
+            "question": "______, the lake had frozen overnight.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "人名用所有格，shock 作名詞。",
+            "options": [
+              "A. To Leo shock",
+              "B. To Leo’s shock",
+              "C. To Leos shocking",
+              "D. To Leo’s shocked"
+            ],
+            "id": "h2-mag-p1-q024",
+            "sentence_chinese": "令里歐震驚的是，湖一夜間結冰了。"
+          },
+          {
+            "question": "______, the visitors had to leave the island.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "their 修飾情緒名詞 sorrow。",
+            "options": [
+              "A. To their sorrowful",
+              "B. To them sorrow",
+              "C. To their sorrow",
+              "D. To theirs sorrow"
+            ],
+            "id": "h2-mag-p1-q025",
+            "sentence_chinese": "令遊客難過的是，他們得離開小島了。"
+          },
+          {
+            "question": "______ the rain, we explored the old town.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "the rain 是名詞片語，需要介系詞 despite，後面不加 of。",
+            "options": [
+              "A. Even though",
+              "B. Although",
+              "C. Despite",
+              "D. Despite of"
+            ],
+            "id": "h2-mag-p1-q026",
+            "sentence_chinese": "儘管下雨，我們還是探索了老城。"
+          },
+          {
+            "question": "______ the cold wind, the leaves stayed green.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "the cold wind 沒有動詞，須用完整的介系詞片語 in spite of。",
+            "options": [
+              "A. Although",
+              "B. In spite",
+              "C. Even though",
+              "D. In spite of"
+            ],
+            "id": "h2-mag-p1-q027",
+            "sentence_chinese": "儘管有冷風，葉子依然翠綠。"
+          },
+          {
+            "question": "______ the juice was thick, it was easy to pour.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "the juice was thick 有主詞和動詞，前面用連接詞。",
+            "options": [
+              "A. Despite",
+              "B. In spite of",
+              "C. Although",
+              "D. Despite of"
+            ],
+            "id": "h2-mag-p1-q028",
+            "sentence_chinese": "儘管果汁很濃稠，還是很容易倒出來。"
+          },
+          {
+            "question": "______ the road was long, we kept walking.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "the road was long 是完整子句，須用連接詞。",
+            "options": [
+              "A. Despite",
+              "B. Even though",
+              "C. In spite of",
+              "D. In spite"
+            ],
+            "id": "h2-mag-p1-q029",
+            "sentence_chinese": "雖然路很長，我們還是繼續走。"
+          },
+          {
+            "question": "Despite ______ tired, she finished the report.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "despite 是介系詞，後面可用動名詞 being。",
+            "options": [
+              "A. was",
+              "B. being",
+              "C. to be",
+              "D. be"
+            ],
+            "id": "h2-mag-p1-q030",
+            "sentence_chinese": "儘管累了，她還是完成了報告。"
+          },
+          {
+            "question": "In spite of ______ nervous, I spoke clearly.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "in spite of 後接動名詞，不能直接放過去式。",
+            "options": [
+              "A. felt",
+              "B. feeling",
+              "C. to feel",
+              "D. feel"
+            ],
+            "id": "h2-mag-p1-q031",
+            "sentence_chinese": "儘管緊張，我仍說得很清楚。"
+          },
+          {
+            "question": "Despite ______ little money, he bought a gift.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "despite 後沒有另起子句，用 having 引導動名詞片語。",
+            "options": [
+              "A. had",
+              "B. to have",
+              "C. have",
+              "D. having"
+            ],
+            "id": "h2-mag-p1-q032",
+            "sentence_chinese": "儘管錢不多，他仍買了禮物。"
+          },
+          {
+            "question": "In spite of ______ the bus, we arrived on time.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "in spite of 後接動名詞 missing。",
+            "options": [
+              "A. missing",
+              "B. to miss",
+              "C. missed",
+              "D. miss"
+            ],
+            "id": "h2-mag-p1-q033",
+            "sentence_chinese": "儘管錯過公車，我們還是準時到了。"
+          },
+          {
+            "question": "Despite not ______ the answer, I raised my hand.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "not 放在動名詞前，表示不知道。",
+            "options": [
+              "A. knowing",
+              "B. to know",
+              "C. knew",
+              "D. know"
+            ],
+            "id": "h2-mag-p1-q034",
+            "sentence_chinese": "儘管不知道答案，我仍舉手。"
+          },
+          {
+            "question": "In spite of ______ all night, he was still alert.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "of 是介系詞，後面用 working 表示工作這件事。",
+            "options": [
+              "A. to work",
+              "B. working",
+              "C. work",
+              "D. worked"
+            ],
+            "id": "h2-mag-p1-q035",
+            "sentence_chinese": "儘管工作一整晚，他仍很清醒。"
+          },
+          {
+            "question": "Despite ______ she was afraid, she entered the cave.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "she was afraid 是完整子句，despite 後用 the fact that 銜接。",
+            "options": [
+              "A. what",
+              "B. the fact that",
+              "C. that",
+              "D. the fact of"
+            ],
+            "id": "h2-mag-p1-q036",
+            "sentence_chinese": "儘管害怕，她還是進了洞穴。"
+          },
+          {
+            "question": "In spite of ______ it was late, we stayed.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "in spite of 後要用名詞 fact 承接 it was late 這個事實。",
+            "options": [
+              "A. that",
+              "B. the fact that",
+              "C. which",
+              "D. the fact of"
+            ],
+            "id": "h2-mag-p1-q037",
+            "sentence_chinese": "雖然很晚了，我們還是留下來。"
+          },
+          {
+            "question": "Despite the fact ______ I dislike tea, I tried it.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "後方子句不缺成分，that 引出 fact 的內容。",
+            "options": [
+              "A. which",
+              "B. of",
+              "C. that",
+              "D. what"
+            ],
+            "id": "h2-mag-p1-q038",
+            "sentence_chinese": "雖然我不喜歡茶，還是試喝了。"
+          },
+          {
+            "question": "In spite of the fact ______ the fruit was expensive, it sold out.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "the fruit was expensive 是完整敘述，用 that 說明事實。",
+            "options": [
+              "A. what",
+              "B. of",
+              "C. which",
+              "D. that"
+            ],
+            "id": "h2-mag-p1-q039",
+            "sentence_chinese": "雖然水果很貴，仍賣光了。"
+          },
+          {
+            "question": "Despite ______, he went to class.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "despite 後可接名詞片語，不能直接接有時態的子句。",
+            "options": [
+              "A. he was ill",
+              "B. he is ill",
+              "C. his illness",
+              "D. he fell ill"
+            ],
+            "id": "h2-mag-p1-q040",
+            "sentence_chinese": "儘管生病，他仍去上課。"
+          },
+          {
+            "question": "In spite of ______, the baby slept well.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "in spite of 後接名詞片語，其他選項都是完整子句。",
+            "options": [
+              "A. it was noisy",
+              "B. people shouted",
+              "C. the loud noise",
+              "D. the dog barked"
+            ],
+            "id": "h2-mag-p1-q041",
+            "sentence_chinese": "儘管很吵，寶寶還是睡得很好。"
+          },
+          {
+            "question": "Despite the fact that ______, she shared her lunch.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "the fact that 後需要有主詞及限定動詞的子句。",
+            "options": [
+              "A. her hunger",
+              "B. being hungry",
+              "C. to be hungry",
+              "D. she was hungry"
+            ],
+            "id": "h2-mag-p1-q042",
+            "sentence_chinese": "雖然餓了，她還是分享午餐。"
+          },
+          {
+            "question": "In spite of the fact that ______, the match continued.",
+            "answer": "B",
+            "answer_index": 1,
+            "hint": "that 引出的子句要有主詞 it 和動詞 was。",
+            "options": [
+              "A. the rain",
+              "B. it was raining",
+              "C. to rain",
+              "D. raining"
+            ],
+            "id": "h2-mag-p1-q043",
+            "sentence_chinese": "雖然在下雨，比賽仍繼續。"
+          },
+          {
+            "question": "______ his slow start, he won the race.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "his slow start 是名詞片語，despite 直接接名詞。",
+            "options": [
+              "A. Despite of",
+              "B. Although",
+              "C. Even though",
+              "D. Despite"
+            ],
+            "id": "h2-mag-p1-q044",
+            "sentence_chinese": "雖然起步較慢，他仍贏得比賽。"
+          },
+          {
+            "question": "______ her careful planning, the trip went wrong.",
+            "answer": "C",
+            "answer_index": 2,
+            "hint": "her careful planning 是名詞片語，in spite 後須加 of。",
+            "options": [
+              "A. Even though",
+              "B. In spite",
+              "C. In spite of",
+              "D. Although"
+            ],
+            "id": "h2-mag-p1-q045",
+            "sentence_chinese": "雖然她仔細規劃，旅行還是出了差錯。"
+          },
+          {
+            "question": "He tried the dessert ______ he was full.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "he was full 有主詞和動詞，要用連接詞。",
+            "options": [
+              "A. although",
+              "B. in spite of",
+              "C. despite",
+              "D. despite of"
+            ],
+            "id": "h2-mag-p1-q046",
+            "sentence_chinese": "雖然飽了，他還是試了甜點。"
+          },
+          {
+            "question": "The drink tasted good ______ its strange color.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "its strange color 是名詞片語，句尾也可放 despite 片語。",
+            "options": [
+              "A. even though",
+              "B. despite of",
+              "C. although",
+              "D. despite"
+            ],
+            "id": "h2-mag-p1-q047",
+            "sentence_chinese": "儘管顏色奇怪，飲料味道不錯。"
+          },
+          {
+            "question": "They kept running in spite of ______ wet.",
+            "answer": "D",
+            "answer_index": 3,
+            "hint": "in spite of 後以動名詞表示淋濕這件事。",
+            "options": [
+              "A. to get",
+              "B. got",
+              "C. get",
+              "D. getting"
+            ],
+            "id": "h2-mag-p1-q048",
+            "sentence_chinese": "儘管淋濕了，他們仍繼續跑。"
+          },
+          {
+            "question": "Despite ______ his map, Ben found his way home.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "despite 後用完成式動名詞，表示先遺失再回家。",
+            "options": [
+              "A. having lost",
+              "B. have lost",
+              "C. to lose",
+              "D. has lost"
+            ],
+            "id": "h2-mag-p1-q049",
+            "sentence_chinese": "雖然弄丟地圖，班還是找到了回家的路。"
+          },
+          {
+            "question": "They welcomed us despite ______ we were late.",
+            "answer": "A",
+            "answer_index": 0,
+            "hint": "we were late 是完整子句，需用 the fact that 接在介系詞後。",
+            "options": [
+              "A. the fact that",
+              "B. the fact of",
+              "C. that",
+              "D. what"
+            ],
+            "id": "h2-mag-p1-q050",
+            "sentence_chinese": "雖然我們遲到了，他們仍歡迎我們。"
+          }
+        ],
+        "tips": [
+          {
+            "label": "p. 11",
+            "text": "shock 震驚、surprise 驚訝、joy 和 delight 高興、horror 驚恐、sorrow 難過。介系詞後要用情緒名詞，如 surprise。"
+          },
+          {
+            "label": "p. 23",
+            "text": "despite 後面不加 of。兩種說法都成立，出題時要給定起始字或接受兩種答案。"
+          }
+        ],
+        "notes": [
+          {
+            "title": "to ＋ 所有格 ＋ 情緒名詞",
+            "rule": "to one’s shock\nto one’s surprise\nto one’s joy\nto one’s delight\nto one’s horror\nto one’s sorrow",
+            "description": "表示「令某人⋯⋯的是」。放在句首時，用逗號與主要子句隔開。所有格可用 my、his 或 Amy’s 等。",
+            "examples": [
+              "To my shock, the store suddenly closed down. 令我震驚的是，那家店突然倒閉了。",
+              "To my surprise, Kevin arrived early. 令我驚訝的是，凱文提早抵達。",
+              "To Amy’s sorrow, her best friend moved away. 令艾咪難過的是，她最好的朋友搬走了。"
+            ]
+          },
+          {
+            "title": "despite 與 in spite of",
+            "rule": "despite N / V-ing\nin spite of N / V-ing\ndespite the fact that S + V\nin spite of the fact that S + V",
+            "description": "兩者都表示「儘管」。可以接名詞或動名詞。要保留完整子句時，可用 the fact that ＋ S ＋ V。",
+            "examples": [
+              "Despite the heavy traffic, we arrived at the airport on time. 儘管交通繁忙，我們還是準時抵達機場。",
+              "In spite of the heavy traffic, we arrived at the airport on time. 儘管交通繁忙，我們還是準時抵達機場。",
+              "Despite the fact that the phone was expensive, Patty decided to buy it. 儘管這支手機很貴，蓓蒂還是決定買下它。"
+            ]
+          }
+        ]
+      },
+      "grammar_tags": [
+        "to ＋ 所有格 ＋ 情緒名詞",
+        "despite 與 in spite of"
+      ],
+      "cloze_quiz": [
+        {
+          "question": "A ghost is the ___ of a dead person.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "ghost 指死者的靈魂，所以選 spirit。",
+          "options": [
+            "spirit",
+            "height",
+            "birthday",
+            "nickname"
+          ],
+          "id": "h2-mag-p1-cq001",
+          "sentence_chinese": "鬼魂是死者的靈魂。",
+          "vocab_id": "h2-mag-p1-v001"
+        },
+        {
+          "question": "The tap drips ___, day and night without a break.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "without a break 指沒有停過，所以選 constantly。",
+          "options": [
+            "briefly",
+            "constantly",
+            "occasionally",
+            "rarely"
+          ],
+          "id": "h2-mag-p1-cq002",
+          "sentence_chinese": "水龍頭日夜不停地滴水。",
+          "vocab_id": "h2-mag-p1-v002"
+        },
+        {
+          "question": "That movie was so ___ that I slept with the lights on.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "開燈才敢睡，表示電影嚇人，所以選 frightening。",
+          "options": [
+            "peaceful",
+            "relaxing",
+            "frightening",
+            "ordinary"
+          ],
+          "id": "h2-mag-p1-cq003",
+          "sentence_chinese": "那部電影嚇得我開著燈睡覺。",
+          "vocab_id": "h2-mag-p1-v003"
+        },
+        {
+          "question": "In our report, we ___ why students lose sleep by examining three possible causes.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "檢視三種可能原因就是深入探討，所以選 explore。",
+          "options": [
+            "explore",
+            "pour",
+            "harvest",
+            "freeze"
+          ],
+          "id": "h2-mag-p1-cq004",
+          "sentence_chinese": "報告中我們檢視三種可能原因，探討學生睡眠不足的理由。",
+          "vocab_id": "h2-mag-p1-v004"
+        },
+        {
+          "question": "The exam is ___. You answer every question by speaking, without writing a word.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "只開口回答，不寫字，表示口試，所以選 oral。",
+          "options": [
+            "silent",
+            "oral",
+            "paper-based",
+            "written"
+          ],
+          "id": "h2-mag-p1-cq005",
+          "sentence_chinese": "這是口試。每題都要開口回答，一個字也不用寫。",
+          "vocab_id": "h2-mag-p1-v005"
+        },
+        {
+          "question": "The robber used a knife to ___ the clerk into opening the safe.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "持刀迫使店員開保險箱，表示威脅，所以選 threaten。",
+          "options": [
+            "threaten",
+            "thank",
+            "welcome",
+            "invite"
+          ],
+          "id": "h2-mag-p1-cq006",
+          "sentence_chinese": "搶匪拿刀威脅店員打開保險箱。",
+          "vocab_id": "h2-mag-p1-v006"
+        },
+        {
+          "question": "I needed my coach’s ___, so I asked her to show me how to hold the bat.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "請教練示範就是尋求指導，所以選 guidance。",
+          "options": [
+            "nickname",
+            "guidance",
+            "harvest",
+            "flavor"
+          ],
+          "id": "h2-mag-p1-cq007",
+          "sentence_chinese": "我需要教練指導，所以請她示範怎麼握球棒。",
+          "vocab_id": "h2-mag-p1-v007"
+        },
+        {
+          "question": "The ___ king wanted every coin for himself and left his people nothing.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "獨吞所有金幣顯出貪心，所以選 greedy。",
+          "options": [
+            "honest",
+            "generous",
+            "helpful",
+            "greedy"
+          ],
+          "id": "h2-mag-p1-cq008",
+          "sentence_chinese": "貪心的國王想獨吞所有金幣，什麼都沒留給人民。",
+          "vocab_id": "h2-mag-p1-v008"
+        },
+        {
+          "question": "My real name is Elizabeth, but my friends call me by my ___, Liz.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "Liz 是朋友替本名取的簡稱，所以選 nickname。",
+          "options": [
+            "password",
+            "address",
+            "guidance",
+            "nickname"
+          ],
+          "id": "h2-mag-p1-cq009",
+          "sentence_chinese": "我的本名是伊莉莎白，但朋友叫我的暱稱莉茲。",
+          "vocab_id": "h2-mag-p1-v009"
+        },
+        {
+          "question": "The job looked ___ because it offered high pay and short hours.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "高薪、短工時讓人想應徵，所以選 appealing。",
+          "options": [
+            "hopeless",
+            "appealing",
+            "frightening",
+            "terrible"
+          ],
+          "id": "h2-mag-p1-cq010",
+          "sentence_chinese": "這份工作薪水高、工時短，看來很吸引人。",
+          "vocab_id": "h2-mag-p1-v010"
+        },
+        {
+          "question": "This frog is ___ to Taiwan and lives nowhere else in the wild.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "野外只在臺灣出現，指出原產地，所以選 native。",
+          "options": [
+            "oral",
+            "frozen",
+            "native",
+            "greedy"
+          ],
+          "id": "h2-mag-p1-cq011",
+          "sentence_chinese": "這種蛙原產於臺灣，野外其他地方都沒有。",
+          "vocab_id": "h2-mag-p1-v011"
+        },
+        {
+          "question": "The island has a ___ climate, with heat and heavy rain all year near the equator.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "赤道附近全年炎熱多雨是熱帶氣候的特徵，所以選 tropical。",
+          "options": [
+            "freezing",
+            "tropical",
+            "polar",
+            "dry"
+          ],
+          "id": "h2-mag-p1-cq012",
+          "sentence_chinese": "島嶼靠近赤道，全年炎熱多雨，屬於熱帶氣候。",
+          "vocab_id": "h2-mag-p1-v012"
+        },
+        {
+          "question": "When the rice is ripe, farmers ___ it with a machine that cuts the stalks.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "稻米已成熟，要割下稻稈收成，所以選 harvest。",
+          "options": [
+            "spoil",
+            "water",
+            "plant",
+            "harvest"
+          ],
+          "id": "h2-mag-p1-cq013",
+          "sentence_chinese": "稻米成熟時，農人用割稻機收割。",
+          "vocab_id": "h2-mag-p1-v013"
+        },
+        {
+          "question": "The tree has a ___ trunk, so narrow that I can wrap one hand around it.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "單手能環握表示很細，所以選 slender。",
+          "options": [
+            "wide",
+            "thick",
+            "slender",
+            "huge"
+          ],
+          "id": "h2-mag-p1-cq014",
+          "sentence_chinese": "這棵樹的樹幹很細，一隻手就能握住。",
+          "vocab_id": "h2-mag-p1-v014"
+        },
+        {
+          "question": "Keep the fish cold or it will ___ and smell bad.",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "沒有冷藏就會發臭，指出食物變質，所以選 spoil。",
+          "options": [
+            "swim",
+            "bloom",
+            "grow",
+            "spoil"
+          ],
+          "id": "h2-mag-p1-cq015",
+          "sentence_chinese": "魚要冷藏，否則會腐敗發臭。",
+          "vocab_id": "h2-mag-p1-v015"
+        },
+        {
+          "question": "The extreme cold can ___ water, turning it into solid ice.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "turning it into solid ice 指使水結冰，所以選 freeze。",
+          "options": [
+            "boil",
+            "heat",
+            "freeze",
+            "melt"
+          ],
+          "id": "h2-mag-p1-cq016",
+          "sentence_chinese": "嚴寒能讓水結成固態的冰。",
+          "vocab_id": "h2-mag-p1-v016"
+        },
+        {
+          "question": "Under a microscope, we saw a single ___ divide into two identical living units.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "顯微鏡下分裂成兩個生命單位的是細胞，所以選 cell。",
+          "options": [
+            "cell",
+            "seed",
+            "leaf",
+            "bone"
+          ],
+          "id": "h2-mag-p1-cq017",
+          "sentence_chinese": "我們在顯微鏡下看到一個細胞分裂成兩個相同的生命單位。",
+          "vocab_id": "h2-mag-p1-v017"
+        },
+        {
+          "question": "The flags were ___, with bright red, yellow, green and blue stripes.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "列出多種鮮豔顏色，所以選 colorful。",
+          "options": [
+            "invisible",
+            "colorless",
+            "colorful",
+            "plain"
+          ],
+          "id": "h2-mag-p1-cq018",
+          "sentence_chinese": "旗子有鮮紅、黃、綠、藍的條紋，色彩繽紛。",
+          "vocab_id": "h2-mag-p1-v018"
+        },
+        {
+          "question": "May I use your camera to ___ a photo of the waterfall?",
+          "answer": "D",
+          "answer_index": 3,
+          "hint": "camera 和 photo 提示拍照，所以選 snap。",
+          "options": [
+            "taste",
+            "harvest",
+            "pour",
+            "snap"
+          ],
+          "id": "h2-mag-p1-cq019",
+          "sentence_chinese": "我可以用你的相機拍張瀑布照嗎？",
+          "vocab_id": "h2-mag-p1-v019"
+        },
+        {
+          "question": "She wore a ___ gown covered in gold and diamonds to the royal ball.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "黃金和鑽石裝飾顯出華麗，所以選 fancy。",
+          "options": [
+            "simple",
+            "fancy",
+            "plain",
+            "basic"
+          ],
+          "id": "h2-mag-p1-cq020",
+          "sentence_chinese": "她穿著鑲滿黃金和鑽石的華麗禮服參加宮廷舞會。",
+          "vocab_id": "h2-mag-p1-v020"
+        },
+        {
+          "question": "The sauce was so ___ that it barely flowed off the spoon.",
+          "answer": "A",
+          "answer_index": 0,
+          "hint": "幾乎流不下來表示濃稠，所以選 thick。",
+          "options": [
+            "thick",
+            "thin",
+            "runny",
+            "watery"
+          ],
+          "id": "h2-mag-p1-cq021",
+          "sentence_chinese": "醬汁濃稠得幾乎無法從湯匙上流下來。",
+          "vocab_id": "h2-mag-p1-v021"
+        },
+        {
+          "question": "Too much water made the paint so ___ that it ran down the wall like water.",
+          "answer": "B",
+          "answer_index": 1,
+          "hint": "加水後像水一樣流動，表示變稀，所以選 thin。",
+          "options": [
+            "dry",
+            "thin",
+            "solid",
+            "thick"
+          ],
+          "id": "h2-mag-p1-cq022",
+          "sentence_chinese": "加太多水讓油漆稀得像水一樣沿牆面流下。",
+          "vocab_id": "h2-mag-p1-v022"
+        },
+        {
+          "question": "Stir red and blue paint together. The resulting ___ is purple.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "兩種顏料攪在一起形成混合物，所以選 mixture。",
+          "options": [
+            "harvest",
+            "nickname",
+            "mixture",
+            "spirit"
+          ],
+          "id": "h2-mag-p1-cq023",
+          "sentence_chinese": "把紅色與藍色顏料攪在一起，混合物是紫色的。",
+          "vocab_id": "h2-mag-p1-v023"
+        },
+        {
+          "question": "Tilt the bottle slowly to ___ the juice into my glass without spilling it.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "傾斜瓶身使果汁流入杯子，所以選 pour。",
+          "options": [
+            "chew",
+            "freeze",
+            "pour",
+            "pick"
+          ],
+          "id": "h2-mag-p1-cq024",
+          "sentence_chinese": "慢慢傾斜瓶子，把果汁倒進我的玻璃杯，不要灑出來。",
+          "vocab_id": "h2-mag-p1-v024"
+        },
+        {
+          "question": "I could taste the strong lemon ___ even with my eyes closed.",
+          "answer": "C",
+          "answer_index": 2,
+          "hint": "taste 指的是能嚐出的味道，所以選 flavor。",
+          "options": [
+            "size",
+            "shape",
+            "flavor",
+            "color"
+          ],
+          "id": "h2-mag-p1-cq025",
+          "sentence_chinese": "就算閉著眼睛，我也能嚐到濃郁的檸檬味。",
+          "vocab_id": "h2-mag-p1-v025"
+        }
+      ],
+      "pages": [
+        "11",
+        "13",
+        "21",
+        "23"
+      ],
+      "advanced": [
+        {
+          "word": "fantasy",
+          "pos": "名",
+          "zh": "奇幻、幻想",
+          "page": "11"
+        },
+        {
+          "word": "afterlife",
+          "pos": "名",
+          "zh": "來世",
+          "page": "11"
+        },
+        {
+          "word": "inspiration",
+          "pos": "名",
+          "zh": "靈感",
+          "page": "11"
+        },
+        {
+          "word": "inspire",
+          "pos": "動",
+          "zh": "激發靈感",
+          "page": "11"
+        },
+        {
+          "word": "witch",
+          "pos": "名",
+          "zh": "女巫",
+          "page": "11"
+        },
+        {
+          "word": "insecurity",
+          "pos": "名",
+          "zh": "不安",
+          "page": "11"
+        },
+        {
+          "word": "grammar",
+          "pos": "名",
+          "zh": "文法",
+          "page": "13"
+        },
+        {
+          "word": "contrast",
+          "pos": "名",
+          "zh": "對比",
+          "page": "13"
+        },
+        {
+          "word": "sharply",
+          "pos": "副",
+          "zh": "明顯地、清楚地",
+          "page": "13"
+        },
+        {
+          "word": "mysterious",
+          "pos": "形",
+          "zh": "神祕的",
+          "page": "13"
+        },
+        {
+          "word": "ingredient",
+          "pos": "名",
+          "zh": "食材、原料",
+          "page": "21"
+        },
+        {
+          "word": "substance",
+          "pos": "名",
+          "zh": "物質",
+          "page": "21"
+        },
+        {
+          "word": "fiber",
+          "pos": "名",
+          "zh": "纖維",
+          "page": "21"
+        },
+        {
+          "word": "nutrient",
+          "pos": "名",
+          "zh": "營養（物）",
+          "page": "21"
+        },
+        {
+          "word": "nutritional",
+          "pos": "形",
+          "zh": "營養的",
+          "page": "23"
+        },
+        {
+          "word": "yogurt",
+          "pos": "名",
+          "zh": "優格",
+          "page": "23"
+        },
+        {
+          "word": "texture",
+          "pos": "名",
+          "zh": "口感",
+          "page": "23"
+        },
+        {
+          "word": "creamy",
+          "pos": "形",
+          "zh": "奶油般的",
+          "page": "23"
+        }
+      ],
+      "supplements": [
+        {
+          "page": "11",
+          "title": "芭芭雅嘎與奇幻故事",
+          "note": "from place to place 各處、四處 · Slavic 斯拉夫的 · folklore 民間傳說（不可數）· human nature 人性 · self-reflection 自我反省 · the recently dead 最近過世的人"
+        },
+        {
+          "page": "13",
+          "title": "民間傳說與流行文化",
+          "note": "Russian 俄羅斯的 · Hayao Miyazaki 宮崎駿 · Spirited Away《神隱少女》· Yubaba 湯婆婆 · Zeniba 錢婆婆 · franchise 系列作品 · folktale 民間故事 · speak to sb 引起某人的共鳴"
+        },
+        {
+          "page": "21",
+          "title": "巴西莓的產地與營養",
+          "note": "三態 freeze → froze → frozen。Amazon rainforest 亞馬遜雨林 · anthocyanin 花青素 · fat 脂肪 · omega-6、omega-9 脂肪酸 · health-conscious 注重健康的。圖解另列 berry 莓果、blueberry 藍莓、açaí 巴西莓、trunk 樹幹、palm 棕櫚樹、pulp 果肉、purée 果泥或菜泥、powder 粉末、pigment 色素。"
+        },
+        {
+          "page": "23",
+          "title": "巴西莓碗與配料",
+          "note": "base 基底 · topping 配料 · granola 格蘭諾拉麥片 · spoonful 一匙（的量）"
+        }
+      ],
+      "scrambles": {
+        "vocab": [
+          {
+            "id": "h2-mag-p1-sv001",
+            "vocab_id": "h2-mag-p1-v001",
+            "sentence": "In the novel, the girl can see and talk to spirits.",
+            "sentence_chinese": "在這本小說中，那名女孩可以看見亡靈並與其交談。"
+          },
+          {
+            "id": "h2-mag-p1-sv002",
+            "vocab_id": "h2-mag-p1-v002",
+            "sentence": "The baby was constantly crying during the night.",
+            "sentence_chinese": "那個寶寶整晚不斷地哭泣。"
+          },
+          {
+            "id": "h2-mag-p1-sv003",
+            "vocab_id": "h2-mag-p1-v003",
+            "sentence": "The loud noise outside was frightening.",
+            "sentence_chinese": "外面的巨大聲響令人害怕。"
+          },
+          {
+            "id": "h2-mag-p1-sv004",
+            "vocab_id": "h2-mag-p1-v004",
+            "sentence": "The study explores the effects of stress on our health.",
+            "sentence_chinese": "這項研究探討壓力對健康的影響。"
+          },
+          {
+            "id": "h2-mag-p1-sv005",
+            "vocab_id": "h2-mag-p1-v005",
+            "sentence": "These stories were first passed down in oral form.",
+            "sentence_chinese": "這些故事最初是以口述形式流傳下來的。"
+          },
+          {
+            "id": "h2-mag-p1-sv006",
+            "vocab_id": "h2-mag-p1-v006",
+            "sentence": "The thief threatened the driver and then took his car.",
+            "sentence_chinese": "那名小偷威脅司機後搶走他的車。"
+          },
+          {
+            "id": "h2-mag-p1-sv007",
+            "vocab_id": "h2-mag-p1-v007",
+            "sentence": "The students completed the project with their teacher’s guidance.",
+            "sentence_chinese": "學生們在老師的指引下完成了這項專題。"
+          },
+          {
+            "id": "h2-mag-p1-sv008",
+            "vocab_id": "h2-mag-p1-v008",
+            "sentence": "The greedy man wanted to keep all the money for himself.",
+            "sentence_chinese": "那名貪婪的男子想要將所有的錢都留給自己。"
+          },
+          {
+            "id": "h2-mag-p1-sv009",
+            "vocab_id": "h2-mag-p1-v009",
+            "sentence": "The player is better known by his nickname than his real name.",
+            "sentence_chinese": "這名球員的綽號比本名更廣為人知。"
+          },
+          {
+            "id": "h2-mag-p1-sv010",
+            "vocab_id": "h2-mag-p1-v010",
+            "sentence": "The book has an appealing cover.",
+            "sentence_chinese": "這本書有一個吸引人的封面。"
+          },
+          {
+            "id": "h2-mag-p1-sv011",
+            "vocab_id": "h2-mag-p1-v011",
+            "sentence": "This bird is native to Australia.",
+            "sentence_chinese": "這隻鳥原產於澳洲。"
+          },
+          {
+            "id": "h2-mag-p1-sv012",
+            "vocab_id": "h2-mag-p1-v012",
+            "sentence": "We tried several kinds of tropical fruit on the island.",
+            "sentence_chinese": "我們在島上品嚐了好幾種熱帶水果。"
+          },
+          {
+            "id": "h2-mag-p1-sv013",
+            "vocab_id": "h2-mag-p1-v013",
+            "sentence": "Many farmers harvest rice twice a year.",
+            "sentence_chinese": "許多農夫每年採收兩次稻子。"
+          },
+          {
+            "id": "h2-mag-p1-sv014",
+            "vocab_id": "h2-mag-p1-v014",
+            "sentence": "The plant’s leaves are slender and have smooth edges.",
+            "sentence_chinese": "這株植物的葉子細長且邊緣平滑。"
+          },
+          {
+            "id": "h2-mag-p1-sv015",
+            "vocab_id": "h2-mag-p1-v015",
+            "sentence": "Food spoils easily in summer.",
+            "sentence_chinese": "食物在夏天容易壞掉。"
+          },
+          {
+            "id": "h2-mag-p1-sv016",
+            "vocab_id": "h2-mag-p1-v016",
+            "sentence": "The cold weather froze the lake.",
+            "sentence_chinese": "寒冷的天氣使湖水結冰了。"
+          },
+          {
+            "id": "h2-mag-p1-sv017",
+            "vocab_id": "h2-mag-p1-v017",
+            "sentence": "Healthy food helps repair damaged cells inside the body.",
+            "sentence_chinese": "健康的食物有助於修復體內受損的細胞。"
+          },
+          {
+            "id": "h2-mag-p1-sv018",
+            "vocab_id": "h2-mag-p1-v018",
+            "sentence": "Tom likes to wear colorful clothes.",
+            "sentence_chinese": "湯姆喜歡穿色彩繽紛的衣服。"
+          },
+          {
+            "id": "h2-mag-p1-sv019",
+            "vocab_id": "h2-mag-p1-v019",
+            "sentence": "Lily snapped lots of pictures with her friends during the trip.",
+            "sentence_chinese": "莉莉在旅行的時候和朋友們拍很多照片。"
+          },
+          {
+            "id": "h2-mag-p1-sv020",
+            "vocab_id": "h2-mag-p1-v020",
+            "sentence": "Ella wore a fancy dress to the party.",
+            "sentence_chinese": "艾拉穿著一件華麗的洋裝參加派對。"
+          },
+          {
+            "id": "h2-mag-p1-sv021",
+            "vocab_id": "h2-mag-p1-v021",
+            "sentence": "The soup became thick after cooking for an hour.",
+            "sentence_chinese": "這鍋湯煮了一小時後變得很濃稠。"
+          },
+          {
+            "id": "h2-mag-p1-sv022",
+            "vocab_id": "h2-mag-p1-v022",
+            "sentence": "The paint became thin because Kevin added too much water.",
+            "sentence_chinese": "顏料因為凱文加入太多水而變稀了。"
+          },
+          {
+            "id": "h2-mag-p1-sv023",
+            "vocab_id": "h2-mag-p1-v023",
+            "sentence": "The drink is a mixture of orange juice and green tea.",
+            "sentence_chinese": "這杯飲料是柳橙汁和綠茶的混合物。"
+          },
+          {
+            "id": "h2-mag-p1-sv024",
+            "vocab_id": "h2-mag-p1-v024",
+            "sentence": "Rick poured the milk into a cup.",
+            "sentence_chinese": "瑞克將牛奶倒入杯中。"
+          },
+          {
+            "id": "h2-mag-p1-sv025",
+            "vocab_id": "h2-mag-p1-v025",
+            "sentence": "This shop offers 20 different flavors of ice cream.",
+            "sentence_chinese": "這家店提供二十種不同口味的冰淇淋。"
+          }
+        ],
+        "phrases": [
+          {
+            "id": "h2-mag-p1-sp001",
+            "phrase_id": "h2-mag-p1-p001",
+            "sentence": "The little girl longed to have a puppy of her own.",
+            "sentence_chinese": "那名小女孩渴望擁有一隻自己的小狗。"
+          },
+          {
+            "id": "h2-mag-p1-sp002",
+            "phrase_id": "h2-mag-p1-p002",
+            "sentence": "It started to rain. Even worse, I didn’t have an umbrella.",
+            "sentence_chinese": "開始下雨了。更糟的是，我沒有帶傘。"
+          },
+          {
+            "id": "h2-mag-p1-sp003",
+            "phrase_id": "h2-mag-p1-p003",
+            "sentence": "Jason promised to keep the news a secret.",
+            "sentence_chinese": "傑森答應會將這個消息保密。"
+          },
+          {
+            "id": "h2-mag-p1-sp004",
+            "phrase_id": "h2-mag-p1-p004",
+            "sentence": "The last bus had already left, so Nora had no choice but to walk home.",
+            "sentence_chinese": "最後一班公車已經開走了，所以諾拉不得不走路回家。"
+          },
+          {
+            "id": "h2-mag-p1-sp005",
+            "phrase_id": "h2-mag-p1-p005",
+            "sentence": "The symbol dates back to ancient times.",
+            "sentence_chinese": "這個符號可追溯至古代。"
+          },
+          {
+            "id": "h2-mag-p1-sp006",
+            "phrase_id": "h2-mag-p1-p006",
+            "sentence": "The character draws on several figures from old stories.",
+            "sentence_chinese": "這個角色取材於古老故事中的幾個人物。"
+          },
+          {
+            "id": "h2-mag-p1-sp007",
+            "phrase_id": "h2-mag-p1-p007",
+            "sentence": "This bird is native to Australia.",
+            "sentence_chinese": "這隻鳥原產於澳洲。"
+          },
+          {
+            "id": "h2-mag-p1-sp008",
+            "phrase_id": "h2-mag-p1-p008",
+            "sentence": "The library is always packed with students before the final exams.",
+            "sentence_chinese": "期末考前，圖書館總是充滿學生。"
+          },
+          {
+            "id": "h2-mag-p1-sp009",
+            "phrase_id": "h2-mag-p1-p009",
+            "sentence": "You can create the color purple by mixing blue with red.",
+            "sentence_chinese": "你可以藉由混合藍色與紅色來產生紫色。"
+          },
+          {
+            "id": "h2-mag-p1-sp010",
+            "phrase_id": "h2-mag-p1-p010",
+            "sentence": "Gina decided to give the new restaurant a try after work.",
+            "sentence_chinese": "吉娜決定下班後去試試看那家新餐廳。"
+          }
+        ],
+        "grammar": [
+          {
+            "id": "h2-mag-p1-sg001",
+            "sentence": "To my surprise, the ghost waved at me.",
+            "sentence_chinese": "令我驚訝的是，鬼魂向我揮手。"
+          },
+          {
+            "id": "h2-mag-p1-sg002",
+            "sentence": "To our delight, the rain stopped.",
+            "sentence_chinese": "令我們開心的是，雨停了。"
+          },
+          {
+            "id": "h2-mag-p1-sg003",
+            "sentence": "To his horror, a monster appeared.",
+            "sentence_chinese": "令他驚恐的是，怪物出現了。"
+          },
+          {
+            "id": "h2-mag-p1-sg004",
+            "sentence": "To her joy, her wish came true.",
+            "sentence_chinese": "令她欣喜的是，願望實現了。"
+          },
+          {
+            "id": "h2-mag-p1-sg005",
+            "sentence": "To their shock, the bridge collapsed.",
+            "sentence_chinese": "令他們震驚的是，橋塌了。"
+          },
+          {
+            "id": "h2-mag-p1-sg006",
+            "sentence": "To my sorrow, the old tree died.",
+            "sentence_chinese": "令我難過的是，老樹死了。"
+          },
+          {
+            "id": "h2-mag-p1-sg007",
+            "sentence": "To Emma’s surprise, the soup was cold.",
+            "sentence_chinese": "令艾瑪意外的是，湯是冷的。"
+          },
+          {
+            "id": "h2-mag-p1-sg008",
+            "sentence": "To our horror, the door opened by itself.",
+            "sentence_chinese": "令我們驚恐的是，門自己開了。"
+          },
+          {
+            "id": "h2-mag-p1-sg009",
+            "sentence": "To his delight, the harvest was good.",
+            "sentence_chinese": "令他欣喜的是，收成很好。"
+          },
+          {
+            "id": "h2-mag-p1-sg010",
+            "sentence": "To my shock, the river froze overnight.",
+            "sentence_chinese": "令我震驚的是，河一夜之間結冰了。"
+          },
+          {
+            "id": "h2-mag-p1-sg011",
+            "sentence": "To their joy, everyone arrived safely.",
+            "sentence_chinese": "令他們高興的是，大家都平安抵達。"
+          },
+          {
+            "id": "h2-mag-p1-sg012",
+            "sentence": "To her sorrow, the shop closed forever.",
+            "sentence_chinese": "令她難過的是，商店永久歇業了。"
+          },
+          {
+            "id": "h2-mag-p1-sg013",
+            "sentence": "The bird returned, much to my delight.",
+            "sentence_chinese": "令我非常開心的是，那隻鳥回來了。"
+          },
+          {
+            "id": "h2-mag-p1-sg014",
+            "sentence": "The ice cracked, much to our horror.",
+            "sentence_chinese": "冰裂開了，令我們非常驚恐。"
+          },
+          {
+            "id": "h2-mag-p1-sg015",
+            "sentence": "The key worked, much to his surprise.",
+            "sentence_chinese": "鑰匙能用，令他非常意外。"
+          },
+          {
+            "id": "h2-mag-p1-sg016",
+            "sentence": "Despite the cold, we ate ice cream.",
+            "sentence_chinese": "儘管天冷，我們還是吃了冰淇淋。"
+          },
+          {
+            "id": "h2-mag-p1-sg017",
+            "sentence": "In spite of the storm, the boat returned.",
+            "sentence_chinese": "儘管有暴風雨，船仍然回來了。"
+          },
+          {
+            "id": "h2-mag-p1-sg018",
+            "sentence": "Despite feeling nervous, I gave my report.",
+            "sentence_chinese": "雖然緊張，我還是做了報告。"
+          },
+          {
+            "id": "h2-mag-p1-sg019",
+            "sentence": "In spite of being hungry, she waited.",
+            "sentence_chinese": "雖然餓了，她還是等著。"
+          },
+          {
+            "id": "h2-mag-p1-sg020",
+            "sentence": "Despite the noise, the baby fell asleep.",
+            "sentence_chinese": "儘管吵鬧，寶寶還是睡著了。"
+          },
+          {
+            "id": "h2-mag-p1-sg021",
+            "sentence": "We played outside despite the rain.",
+            "sentence_chinese": "儘管下雨，我們還是在外面玩。"
+          },
+          {
+            "id": "h2-mag-p1-sg022",
+            "sentence": "He smiled in spite of the pain.",
+            "sentence_chinese": "儘管疼痛，他還是笑了。"
+          },
+          {
+            "id": "h2-mag-p1-sg023",
+            "sentence": "Despite having little time, we finished early.",
+            "sentence_chinese": "儘管時間不多，我們仍提早完成。"
+          },
+          {
+            "id": "h2-mag-p1-sg024",
+            "sentence": "In spite of the heat, the fruit stayed fresh.",
+            "sentence_chinese": "儘管炎熱，水果依然新鮮。"
+          },
+          {
+            "id": "h2-mag-p1-sg025",
+            "sentence": "Despite the fact that it snowed, we traveled.",
+            "sentence_chinese": "雖然下雪，我們仍然旅行。"
+          },
+          {
+            "id": "h2-mag-p1-sg026",
+            "sentence": "She ran despite the fact that she was tired.",
+            "sentence_chinese": "儘管累了，她還是跑了。"
+          },
+          {
+            "id": "h2-mag-p1-sg027",
+            "sentence": "In spite of the fact that I fell, I won.",
+            "sentence_chinese": "儘管跌倒，我還是贏了。"
+          },
+          {
+            "id": "h2-mag-p1-sg028",
+            "sentence": "We tried it despite its strange flavor.",
+            "sentence_chinese": "儘管味道奇怪，我們還是試了。"
+          },
+          {
+            "id": "h2-mag-p1-sg029",
+            "sentence": "Despite missing lunch, he kept working.",
+            "sentence_chinese": "雖然錯過午餐，他還是繼續工作。"
+          },
+          {
+            "id": "h2-mag-p1-sg030",
+            "sentence": "In spite of losing twice, they tried again.",
+            "sentence_chinese": "儘管輸了兩次，他們仍再次嘗試。"
+          }
+        ]
+      }
+    }
+  }
+}
